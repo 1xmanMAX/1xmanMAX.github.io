@@ -12,7 +12,7 @@ Si usas Flow Launcher, el plugin de PinDesk te deja buscar en tus chats, tareas,
 2. Abre Flow Launcher y escribe `p` y un espacio. Sin nada más, salen las funciones y tus últimos proyectos.
 3. Sigue escribiendo para buscar en todo PinDesk, o usa una letra rápida (abajo).
 4. Pulsa `Enter` para abrir o hacer lo elegido.
-   (vídeo: en Flow, «p t comprar sellador» apunta la tarea y «p plano» encuentra el plano)
+   (vídeo: en Flow, «p t llamar al fontanero» apunta la tarea y «p plano» encuentra el plano)
    (captura: Flow Launcher con resultados de PinDesk)
 
 ## Letras rápidas
@@ -21,7 +21,7 @@ Escribe `p`, la letra y un espacio:
 
 | Escribes | Qué hace |
 |---|---|
-| `p t comprar sellador` | Apunta la tarea en el Inbox |
+| `p t llamar al fontanero` | Apunta la tarea en el Inbox |
 | `p n idea` | Nueva nota |
 | `p l plano` | Nuevo lienzo |
 | `p g muro` | Galería de capturas, buscando «muro» dentro |

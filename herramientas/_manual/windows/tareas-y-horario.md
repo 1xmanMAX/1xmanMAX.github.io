@@ -9,7 +9,7 @@ Escribe la tarea en una frase y el aviso sale solo; y tu horario de clases, con 
 ## Cómo se usa: Tareas
 
 1. Abre **Funciones → Tareas** (o **Tareas** en la bandeja).
-2. Escribe en «Nueva tarea…», por ejemplo «comprar sellador urgente mañana 9».
+2. Escribe en «Nueva tarea…», por ejemplo «revisar el presupuesto urgente mañana 9».
 3. Elige la lista o la asignatura («Lista o asignatura de la tarea»). Sin elegir nada, va al **Inbox**.
 4. Pulsa `Enter`. Si tenía hora, verás «⏰ Te lo recordaré…».
 5. Márcala al terminar con **Marcar como hecha**.

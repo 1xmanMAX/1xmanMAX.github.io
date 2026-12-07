@@ -36,7 +36,7 @@ Este recorrido te enseña lo que más vas a usar de PinDesk en Windows en unos c
    (vídeo: abrir PinDesk, entrar en el proyecto y cambiar a Funciones)
    (captura: la ventana del chat con la lista de proyectos y el interruptor Chat · Funciones)
 
-8. **Encuéntralo todo.** En el chat abre **Buscar en PinDesk…** y escribe una palabra: busca en archivos, tareas, lecciones y capturas, también en el texto de dentro de las capturas. Prueba también una letra y un espacio: `t comprar pan` apunta una tarea en el Inbox.
+8. **Encuéntralo todo.** En el chat abre **Buscar en PinDesk…** y escribe una palabra: busca en archivos, tareas, lecciones y capturas, también en el texto de dentro de las capturas. Prueba también una letra y un espacio: `t regar las plantas` apunta una tarea en el Inbox.
    (vídeo: buscar una palabra y apuntar una tarea con «t»)
    (captura: la ventana «Buscar en PinDesk» con sus pestañas Todo, Archivos, Tareas, Lecciones, Capturas y Acciones)
 

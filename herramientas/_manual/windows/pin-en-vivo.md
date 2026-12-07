@@ -35,4 +35,4 @@ La imagen solo se pinta en tu pantalla: no se graba ni se guarda en ningún siti
 
 ## Cómo funciona por dentro
 
-PinDesk pide a Windows los fotogramas de esa zona y el pin solo se repinta cuando llega uno nuevo, así una zona quieta casi no gasta nada. Al hacer clic en el pin, PinDesk calcula a qué punto de la zona corresponde (teniendo en cuenta el tamaño y el zoom del pin) y envía allí el clic.
+PinDesk pide a Windows los fotogramas de esa zona y el pin solo se repinta cuando llega uno nuevo, así una zona quieta casi no gasta nada. No hay un temporizador que copie la pantalla cada poco: es Windows quien avisa cuando algo cambia. Al hacer clic en el pin, PinDesk calcula a qué punto de la zona corresponde (teniendo en cuenta el tamaño y el zoom del pin) y envía allí el clic.

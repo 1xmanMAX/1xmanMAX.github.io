@@ -11,6 +11,7 @@ Antes de descargar, comprueba que tu equipo es compatible. PinDesk está hecho p
 1. Abre **Configuración → Sistema → Información** en Windows.
 2. Mira **Tipo de sistema**: tiene que decir «sistema operativo de 64 bits, procesador x64».
 3. Mira **Especificaciones de Windows → Versión**: Windows 10 21H2 o posterior, o cualquier Windows 11.
+   (vídeo: abrir Configuración → Sistema → Información y leer el tipo de sistema y la versión)
    (captura: la pantalla «Información» de Windows con el tipo de sistema y la versión)
 
 ## Lo que hace falta

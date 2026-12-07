@@ -23,7 +23,7 @@ Escribe una letra y un espacio para hacer algo al momento:
 
 | Letra | Qué hace | Ejemplo |
 |---|---|---|
-| `t` | Nueva tarea, al Inbox | `t comprar cemento` |
+| `t` | Nueva tarea, al Inbox | `t pedir cemento` |
 | `n` | Nueva nota, en Mensajes guardados | `n idea @proyecto` |
 | `l` | Nuevo lienzo en blanco | `l plano @proyecto` |
 | `g` | Galería de capturas (busca dentro) | `g muro` |
