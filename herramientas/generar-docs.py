@@ -123,9 +123,11 @@ def importar_apps(datos):
         prev = previas.get(ident, {})
         estado = str(primero(a, 'estado', defecto='')).lower()
         privado = bool(primero(a, 'privado', defecto=False))
-        repo = a['repo_publico'] if 'repo_publico' in a else primero(a, 'repo', 'url', 'repositorio')
-        if 'repo_publico' in a and a['repo_publico'] is None and a.get('repo'):
-            privado = True  # repo conocido pero no público
+        repo = primero(a, 'repo_url', 'repo', 'url', 'repositorio')
+        if isinstance(a.get('repo_publico'), str):
+            repo = repo or a['repo_publico']
+        elif 'repo_publico' in a and repo and a['repo_publico'] is not True:
+            privado = True  # repo conocido, pero privado o sin confirmar que sea público: sin enlace
         if repo and not str(repo).startswith('http'):
             repo = 'https://github.com/1xmanMAX/' + str(repo).strip('/')
         icono = primero(a, 'icono', defecto=prev.get('icono'))
@@ -140,7 +142,7 @@ def importar_apps(datos):
             'privado': privado,
             'en_integracion': bool(primero(a, 'en_integracion', defecto=False)) or 'integraci' in estado,
             'orbita': int(primero(a, 'orbita', defecto=prev.get('orbita', 1 if i % 2 == 0 else 2))),
-            'que_hace': primero(a, 'que_hace', 'descripcion', 'description', defecto=prev.get('que_hace', '')),
+            'que_hace': primero(a, 'que_hace', 'descripcion_corta', 'descripcion', 'description', defecto=prev.get('que_hace', '')),
             'integracion': primero(a, 'integracion', 'como_se_integra', 'conexion', defecto=prev.get('integracion', '')),
         })
     if apps != datos.get('apps'):
@@ -279,16 +281,25 @@ def enlace(ctx, href):
     ruta, _, ancla = href.partition('#')
     if ruta.endswith('.md'):
         partes = os.path.normpath(os.path.join(ctx.plat, ruta)).replace('\\', '/').split('/')
+        if partes == ['estado-plataformas.md']:
+            return ('../' if ctx.plat else '') + 'index.html#' + (ancla or 'estado-de-las-plataformas')
         if len(partes) == 2 and partes[0] in ctx.todas:
             plat, md = partes
             if md not in ctx.todas[plat]:
                 aviso('%s/%s: enlace roto a %s' % (ctx.plat, ctx.nombre, href))
             destino = md[:-3] + '.html'
             destino = 'index.html' if md == 'indice.md' else destino
-            rel = destino if plat == ctx.plat else '../%s/%s' % (plat, destino)
+            rel = destino if plat == ctx.plat else ('%s/%s' if not ctx.plat else '../%s/%s') % (plat, destino)
             return rel + ('#' + ancla if ancla else '')
         aviso('%s/%s: enlace a %s fuera del manual' % (ctx.plat, ctx.nombre, href))
         return href
+    sitio = os.path.normpath(os.path.join(ctx.dir_fuente, ruta))
+    if sitio.startswith(RAIZ + os.sep) and not sitio.startswith(HERR + os.sep) and re.search(r'\.html?$|/$', ruta + ('/' if ruta.endswith('/') else '')):
+        # Una página del sitio (p. ej. ../../pindesk-android.html): enlace relativo desde el HTML generado.
+        if not os.path.exists(sitio):
+            aviso('%s/%s: enlace roto a %s' % (ctx.plat, ctx.nombre, href))
+        rel = os.path.relpath(sitio, ctx.dir_salida).replace('\\', '/')
+        return rel + ('#' + ancla if ancla else '')
     medio = copiar_medio(ctx, ruta)
     if medio is None:
         aviso('%s/%s: enlace roto a %s' % (ctx.plat, ctx.nombre, href))
@@ -667,9 +678,9 @@ def titulo_de(ruta):
 REGLAS_DIAGRAMA = [
     (r'sincroni', None, 'sincronizacion'),
     (r'(sin-internet|sin-conexion|offline|internet)', None, 'sin-internet'),
-    (r'(google-play|instalar|descargar|ediciones|versiones)', 'android', 'completa-vs-play'),
+    (r'(google-play|instalar|descargar|ediciones|versiones)', ('android',), 'completa-vs-play'),
     (r'(apps-conectadas|conectad|integraci|otras-apps)', None, 'apps-conectadas'),
-    (r'(captur|pin|anotar)', None, 'captura-pin-anotar'),
+    (r'^captur', ('windows', 'android'), 'captura-pin-anotar'),
 ]
 
 
@@ -678,7 +689,7 @@ def insertar_diagrama_auto(texto, plat, nombre):
         return texto
     base = nombre[:-3]
     for patron, solo, diag in REGLAS_DIAGRAMA:
-        if solo and plat != solo:
+        if solo and plat not in solo:
             continue
         if re.search(patron, base) and os.path.isfile(os.path.join(DIAGRAMAS, diag + '.svg')):
             lineas = texto.split('\n')
@@ -959,7 +970,7 @@ def generar():
                  '<body class="docs portada-man" data-raiz="">\n' + barra_superior('../', None, plataformas, []) +
                  '<main id="contenido" class="man-inicio wrap"><nav class="migas" aria-label="Ruta"><ol><li><a href="../index.html">PinDesk</a></li><li aria-current="page">Manual</li></ol></nav>'
                  '<h1>Manual de PinDesk</h1><p class="subtitulo">Elige tu aparato. Cada manual empieza con un tutorial rápido y sigue con guías paso a paso.</p>'
-                 '<ul class="plats-man">%s</ul></main>\n' % tarjetas + pie('../') + guiones('../', '') + '</body>\n</html>\n')
+                 '<ul class="plats-man">%s</ul>%s</main>\n' % (tarjetas, estado_html(todas)) + pie('../') + guiones('../', '') + '</body>\n</html>\n')
     escribir(os.path.join(SALIDA, 'index.html'), html_home)
 
     escribir(os.path.join(SALIDA, 'busqueda.js'),
@@ -968,6 +979,16 @@ def generar():
 
     sitemap_y_robots(['/pindesk/', '/pindesk/docs/'] + urls_sitemap)
     print('Manual generado: %d páginas en %d plataformas. Avisos: %d' % (len(indice_busqueda), len(resumen_plats), len(AVISOS)))
+
+
+def estado_html(todas):
+    """herramientas/_manual/estado-plataformas.md, si existe, como sección de la portada del manual."""
+    ruta = os.path.join(MANUAL, 'estado-plataformas.md')
+    if not os.path.isfile(ruta):
+        return ''
+    ctx = Pagina('', 'estado-plataformas.md', MANUAL, SALIDA, set(), todas)
+    lineas = [('#' + l) if re.match(r'^#{1,5}\s', l) else l for l in leer(ruta).splitlines()]
+    return '<section class="estado prosa">%s</section>' % bloques(ctx, lineas)
 
 
 def sitemap_y_robots(urls_pindesk):

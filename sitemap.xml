@@ -9,8 +9,31 @@
   <url><loc>https://mairumax.me/pindesk/docs/</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/windows/</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/windows/tutorial-rapido.html</loc></url>
-  <url><loc>https://mairumax.me/pindesk/docs/windows/capturar-y-pinear.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/requisitos.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/instalar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/atajos-y-gestos.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/captura.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/anotar-pantalla.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/pines-flotantes.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/pin-en-vivo.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/galeria-capturas.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/bandeja.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/proyectos-y-chat.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/tareas-y-horario.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/timeline-y-lecciones.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/buscar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/lienzo.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/grabar-clase.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/abrir-archivos.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/lector-documentos.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/planos-cad.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/modelos-3d.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/asistente.html</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/windows/sincronizar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/compartir-y-arrastrar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/flow-launcher.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/cuenta.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/windows/ajustes.html</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/android/</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/android/tutorial-rapido.html</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/android/instalar.html</loc></url>
@@ -18,11 +41,38 @@
   <url><loc>https://mairumax.me/pindesk/docs/android/sin-internet.html</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/ios/</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/ios/tutorial-rapido.html</loc></url>
-  <url><loc>https://mairumax.me/pindesk/docs/ios/compartir.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/estado-y-novedades.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/instalar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/pantalla-principal.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/capturar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/pines.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/grabar-clases.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/proyectos-y-chat.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/tareas-galeria-y-timeline.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/lienzo-y-apple-pencil.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/lectores.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/planos-y-3d.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/asistente.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/sincronizar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/ios/widgets-siri-y-compartir.html</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/mac/</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/mac/tutorial-rapido.html</loc></url>
-  <url><loc>https://mairumax.me/pindesk/docs/mac/atajos.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/estado-y-novedades.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/instalar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/barra-de-menus-y-atajos.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/capturar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/pines.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/grabar-pantalla-y-clases.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/proyectos-y-chat.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/tareas-y-horario.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/galeria-timeline-y-buscar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/lienzo.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/lectores.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/planos-y-3d.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/asistente.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/sincronizar.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/mac/siri-compartir-y-vista-rapida.html</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/linux/</loc></url>
   <url><loc>https://mairumax.me/pindesk/docs/linux/tutorial-rapido.html</loc></url>
-  <url><loc>https://mairumax.me/pindesk/docs/linux/mientras-tanto.html</loc></url>
+  <url><loc>https://mairumax.me/pindesk/docs/linux/proximamente.html</loc></url>
 </urlset>

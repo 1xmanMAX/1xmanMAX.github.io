@@ -18,8 +18,15 @@ window.PINDESK = /*DATOS:INICIO*/{
       "estado_texto": "Disponible",
       "requisito": "Windows 10 (21H2 o posterior) y Windows 11, de 64 bits",
       "descargas": [
-        { "texto": "Descargar", "url": "https://github.com/1xmanMAX/PINDESK-/releases/latest/download/PinDesk-Windows-x64-Setup.exe", "principal": true },
-        { "texto": "Microsoft Store", "url": null }
+        {
+          "texto": "Descargar",
+          "url": "https://github.com/1xmanMAX/PINDESK-/releases/latest/download/PinDesk-Windows-x64-Setup.exe",
+          "principal": true
+        },
+        {
+          "texto": "Microsoft Store",
+          "url": null
+        }
       ]
     },
     {
@@ -30,8 +37,15 @@ window.PINDESK = /*DATOS:INICIO*/{
       "estado_texto": "Beta",
       "requisito": "Android 10 o posterior",
       "descargas": [
-        { "texto": "Descargar APK", "url": "https://github.com/1xmanMAX/PINDESK-/releases/latest/download/PinDesk-Android.apk", "principal": true },
-        { "texto": "Google Play (prueba cerrada)", "url": "https://play.google.com/apps/testing/com.mairumax.pindesk" }
+        {
+          "texto": "Descargar APK",
+          "url": "https://github.com/1xmanMAX/PINDESK-/releases/latest/download/PinDesk-Android.apk",
+          "principal": true
+        },
+        {
+          "texto": "Google Play (prueba cerrada)",
+          "url": "https://play.google.com/apps/testing/com.mairumax.pindesk"
+        }
       ]
     },
     {
@@ -42,7 +56,10 @@ window.PINDESK = /*DATOS:INICIO*/{
       "estado_texto": "En desarrollo",
       "requisito": "iPadOS 18 o posterior; el iPhone usa la misma app",
       "descargas": [
-        { "texto": "App Store", "url": null }
+        {
+          "texto": "App Store",
+          "url": null
+        }
       ]
     },
     {
@@ -53,8 +70,14 @@ window.PINDESK = /*DATOS:INICIO*/{
       "estado_texto": "En desarrollo",
       "requisito": "macOS 15 o posterior, Apple Silicon o Intel",
       "descargas": [
-        { "texto": "App Store", "url": null },
-        { "texto": "Descargar", "url": null }
+        {
+          "texto": "App Store",
+          "url": null
+        },
+        {
+          "texto": "Descargar",
+          "url": null
+        }
       ]
     },
     {
@@ -65,7 +88,10 @@ window.PINDESK = /*DATOS:INICIO*/{
       "estado_texto": "Próximamente",
       "requisito": "Requisitos por anunciar",
       "descargas": [
-        { "texto": "Descargar", "url": null }
+        {
+          "texto": "Descargar",
+          "url": null
+        }
       ]
     }
   ],
@@ -78,8 +104,8 @@ window.PINDESK = /*DATOS:INICIO*/{
       "privado": false,
       "en_integracion": false,
       "orbita": 1,
-      "que_hace": "Escanea documentos con la cámara del teléfono.",
-      "integracion": "Un botón en PinDesk abre el escáner y el documento vuelve al chat con su marca «Escaneado»."
+      "que_hace": "Escáner de documentos para Android que entrega PDF de varias páginas.",
+      "integracion": "«Escanear» en la hoja de adjuntar del chat abre su cámara y el PDF escaneado entra solo en el chat, listo para leer y anotar."
     },
     {
       "id": "universal-editor",
@@ -89,8 +115,8 @@ window.PINDESK = /*DATOS:INICIO*/{
       "privado": true,
       "en_integracion": false,
       "orbita": 1,
-      "que_hace": "Suite de oficina local: documentos, hojas de cálculo y presentaciones.",
-      "integracion": "«Editar en Universal Editor» abre el Word, Excel o Markdown del chat; lo que guardas vuelve a PinDesk con la marca «Editado»."
+      "que_hace": "Editor de documentos: edita lo que PinDesk enseña y lleva el historial de cambios.",
+      "integracion": "«Editar en Universal Editor» abre el archivo del chat allí; cada cambio que guardas vuelve a PinDesk con la marca «Editado»."
     },
     {
       "id": "calculator-promax",
@@ -100,19 +126,19 @@ window.PINDESK = /*DATOS:INICIO*/{
       "privado": true,
       "en_integracion": false,
       "orbita": 2,
-      "que_hace": "Calculadora científica y algebraica con resultados exactos y decimales.",
-      "integracion": "Forma parte del ecosistema de PinDesk; su conexión se detalla en el manual."
+      "que_hace": "Calculadora científica y algebraica al estilo de la Casio ClassPad.",
+      "integracion": "Su motor de álgebra va dentro de PinDesk: una nota del chat que empieza por «=» sale con su resultado debajo."
     },
     {
       "id": "letrasync-pro",
       "nombre": "LetraSync Pro",
       "icono": "letras",
-      "repo": "https://github.com/1xmanMAX/letrasync-pro",
+      "repo": "https://github.com/1xmanMAX/LetraSync-Pro",
       "privado": false,
       "en_integracion": false,
       "orbita": 1,
-      "que_hace": "Sincroniza la letra de una canción con su audio, sin conexión.",
-      "integracion": "En Android, PinDesk le pasa la canción y la letra sincronizada vuelve sola a PinDesk."
+      "que_hace": "Sincroniza la letra de una canción con su audio, línea a línea.",
+      "integracion": "PinDesk le manda la canción y su letra; vuelve la letra con sus tiempos y, si la retocas allí, llega sola a la misma canción."
     },
     {
       "id": "lectura-veloz",
@@ -122,8 +148,8 @@ window.PINDESK = /*DATOS:INICIO*/{
       "privado": false,
       "en_integracion": false,
       "orbita": 1,
-      "que_hace": "Lectura rápida con varios modos, ejercicios y estadísticas.",
-      "integracion": "«Lectura veloz» abre el documento ya cargado, y el punto de lectura va y vuelve entre las dos apps."
+      "que_hace": "Lectura rápida palabra a palabra para leer documentos más deprisa.",
+      "integracion": "«Lectura veloz» abre el documento ya cargado en el punto de la voz de PinDesk, y su avance vuelve a PinDesk mientras lees."
     },
     {
       "id": "flow-launcher-android",
@@ -133,52 +159,52 @@ window.PINDESK = /*DATOS:INICIO*/{
       "privado": false,
       "en_integracion": false,
       "orbita": 2,
-      "que_hace": "Buscador universal y ligero para Android, con burbuja flotante y plugins.",
-      "integracion": "Escribe «p …» y busca en PinDesk, o apunta una tarea o una nota sin abrir la app."
+      "que_hace": "Lanzador y buscador para Android.",
+      "integracion": "Escribir «p» y algo en Flow enseña archivos, tareas y chats de PinDesk, y deja apuntar tareas o mandar mensajes sin abrir PinDesk."
     },
     {
       "id": "plugin-flow-launcher",
-      "nombre": "Plugin Flow Launcher",
+      "nombre": "Plugin de PinDesk para Flow Launcher",
       "icono": "plugin",
-      "repo": null,
+      "repo": "https://github.com/1xmanMAX/PIXPIN_PRO_PLUGIN_FLOWLAUNCHER",
       "privado": false,
       "en_integracion": false,
       "orbita": 2,
-      "que_hace": "Complemento de PinDesk para Flow Launcher en Windows.",
-      "integracion": "«p t comprar sellador» apunta la tarea en PinDesk; «p n» crea una nota y «p g» busca en la galería."
+      "que_hace": "Complemento de PinDesk para el lanzador Flow Launcher de Windows.",
+      "integracion": "Con la palabra clave «p» busca en tus proyectos, tareas y archivos de PinDesk desde Flow Launcher y actúa sobre ellos."
     },
     {
       "id": "anki",
-      "nombre": "Anki",
+      "nombre": "Anki (ANKI-MAXPRO)",
       "icono": "tarjetas",
       "repo": "https://github.com/1xmanMAX/ANKI-MAXPRO",
       "privado": false,
       "en_integracion": false,
       "orbita": 1,
-      "que_hace": "Tarjetas de estudio con repaso espaciado.",
-      "integracion": "PinDesk envía mensajes y lecciones como tarjetas para repasarlas en Anki."
+      "que_hace": "Tarjetas de repaso espaciado. Funciona con Anki y con la versión ANKI-MAXPRO.",
+      "integracion": "«Enviar a Anki» convierte una nota, una foto o una clase grabada en tarjetas y las mete en su mazo, o prepara el archivo para importar."
     },
     {
       "id": "pixagent",
       "nombre": "PixAgent",
       "icono": "agente",
-      "repo": null,
-      "privado": true,
+      "repo": "https://github.com/1xmanMAX/agente-ia-avanzado-",
+      "privado": false,
       "en_integracion": false,
       "orbita": 2,
-      "que_hace": "Agente de inteligencia artificial.",
-      "integracion": "Forma parte del ecosistema de PinDesk; su conexión se detalla en el manual."
+      "que_hace": "Agente de IA para trabajos de varios pasos: informes, diagramas, planos con fotos.",
+      "integracion": "PinDesk le pasa lo que necesita varios pasos y el resultado vuelve al chat y, si quieres, fijado en pantalla."
     },
     {
       "id": "rusty-files",
       "nombre": "Rusty Files",
       "icono": "archivos",
-      "repo": "https://github.com/1xmanMAX/RustyFiles",
+      "repo": "https://github.com/1xmanMAX/rustyfiles",
       "privado": false,
       "en_integracion": true,
       "orbita": 2,
-      "que_hace": "Gestor de archivos.",
-      "integracion": "En integración con PinDesk."
+      "que_hace": "Explorador de archivos para Windows y macOS que nunca se congela, escrito en Rust.",
+      "integracion": "Su página de Inicio enseña las acciones rápidas, las tareas abiertas y los últimos chats de PinDesk, leídos de sus propios archivos."
     },
     {
       "id": "canvas-de-citas",
@@ -188,8 +214,8 @@ window.PINDESK = /*DATOS:INICIO*/{
       "privado": false,
       "en_integracion": true,
       "orbita": 2,
-      "que_hace": "Organiza citas y referencias académicas en un lienzo.",
-      "integracion": "En integración con PinDesk."
+      "que_hace": "Organiza y verifica citas académicas; en integración con PinDesk",
+      "integracion": "Tu tesis en un tablero de fuentes y citas. Ya trae un receptor para pasar archivos desde PixPin; la integración con PinDesk está en curso."
     }
   ]
 }/*DATOS:FIN*/;
