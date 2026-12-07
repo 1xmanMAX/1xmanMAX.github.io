@@ -894,7 +894,7 @@ def generar():
         for q in plataformas:
             if q['id'] not in fuentes:
                 continue
-            opciones.append((q['id'], q['nombre'] + (' (%s)' % q['subtitulo'] if q['id'] == 'ios' and q.get('subtitulo') else ''), q['id']))
+            opciones.append((q['id'], q['nombre'], q['id']))
 
         def opciones_para(f):
             res = []

@@ -157,6 +157,8 @@ function sinAncla(u) { return u.split('#')[0]; }
       ['web-mac-aviso.png', '/pindesk/docs/mac/instalar.html', 1440, 'light', false],
       ['web-manual-inicio.png', '/pindesk/docs/', 1440, 'dark', true],
       ['web-index-mairumax.png', '/', 1440, 'light', false],
+      ['web-manual-sin-internet-oscuro.png', '/pindesk/docs/android/requisitos.html#sin-internet', 1440, 'dark', false],
+      ['web-ios-aviso-390.png', '/pindesk/docs/ios/tutorial-rapido.html', 390, 'dark', false],
     ];
     for (const [nombre, ruta, ancho, tema, que] of fotos) {
       const c = await nav.newContext({ viewport: { width: ancho, height: 900 }, colorScheme: tema, deviceScaleFactor: 2 });
