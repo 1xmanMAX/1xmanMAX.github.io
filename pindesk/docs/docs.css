@@ -208,6 +208,8 @@ kbd{display:inline-block;min-width:1.7em;padding:1px 6px;border-radius:6px;borde
   .buscador .atajo{display:none}
   .selplat select{max-width:104px;padding-right:28px;background-position:right 9px center}
   .prosa{font-size:17px}
+  .diagrama{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .diagrama svg{min-width:620px}
   .pasos.linea>li{padding-left:64px;font-size:17.5px}
   .pasos.linea>li::before{width:44px;height:44px;font-size:20px}
   .pasos.linea>li::after{left:21px;top:52px}
