@@ -8,7 +8,7 @@ Para dejar PinDesk a tu gusto: cómo captura, cómo se ve, qué funciones salen,
 
 ## Cómo se usa
 
-1. Toca el engranaje (**Ajustes**) en la cabecera de la pantalla principal. (captura: la portada de Ajustes con el buscador, las piezas de arriba y las secciones)
+1. Toca **Ajustes** (el icono de controles deslizantes, arriba a la derecha) en la pantalla principal. (captura: la portada de Ajustes con el buscador, las piezas de arriba y las secciones)
 2. Escribe en **Buscar en los ajustes** lo que quieres cambiar («noche», «bateria», «voz»): sale la opción exacta, aunque no escribas tildes. (vídeo: buscar «oled» y activar Negro OLED, 6–8 s)
 3. O entra en una sección: **Capturar**, **PDF**, **Dibujar**, **Pinear**, **Voz**, **Asistente**, **Aspecto** o **Rendimiento**.
 4. Los cambios se aplican al momento; no hay botón de guardar.

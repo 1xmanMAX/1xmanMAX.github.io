@@ -12,7 +12,7 @@ Para resolver dudas sin salir de tus chats: resumir un PDF, explicar una zona de
 2. Escribe o dicta tu pregunta y envíala. Puedes adjuntar fotos, PDF y otros archivos con el clip.
 3. La respuesta llega en el chat. Debajo tienes **🔊 Escuchar** y **Reportar respuesta**; en el menú del mensaje, **Guardar como receta**.
 4. Para empezar de cero, toca **Conversación nueva**.
-5. Para usar el agente desde cualquier pantalla, toca la píldora de abajo a la izquierda: el micrófono para hablarle o «…» para escribirle. (vídeo: decirle al agente «apunta comprar cemento mañana a las 10» y ver la tarea creada, 8–10 s)
+5. Para usar el agente desde cualquier pantalla, toca la píldora de abajo a la izquierda: el micrófono para hablarle o «…» para escribirle. (vídeo: decirle al agente «apunta pedir cemento mañana a las 10» y ver la tarea creada, 8–10 s)
 
 ## Quién contesta
 

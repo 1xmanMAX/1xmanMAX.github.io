@@ -4,7 +4,7 @@ Deja imágenes, textos, notas, PDF y mini-apps flotando encima de cualquier app.
 
 ## Para qué sirve
 
-Un **pin** es una ventanita que se queda encima de lo que estés usando: la foto de un horario mientras rellenas un formulario, una lista de la compra mientras miras ofertas, un plano mientras hablas por teléfono. La **bola flotante** es el mando de todo esto: está siempre a mano en el borde de la pantalla.
+Un **pin** es una ventanita que se queda encima de lo que estés usando: la foto de un horario mientras rellenas un formulario, una lista de materiales mientras hablas con el proveedor, un plano mientras hablas por teléfono. La **bola flotante** es el mando de todo esto: está siempre a mano en el borde de la pantalla.
 
 ## Cómo se usa
 
@@ -61,7 +61,7 @@ Si pineas una palabra sola de esta lista, en lugar de un pin de texto se abre un
 |---|---|
 | time, timer, pomodoro, temporizador | Temporizador |
 | crono, cronometro, cronómetro, stopwatch | Cronómetro |
-| todo, checklist, compras, tareas | Lista de tareas |
+| todo, checklist, tareas | Lista de tareas |
 | count, contador | Contador |
 | gastos, cuentas, money | Cuentas (gastos con su total) |
 | board, pizarra | Pizarra |

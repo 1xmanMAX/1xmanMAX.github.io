@@ -4,13 +4,13 @@ Apunta tareas escribiendo como hablas, ordénalas en listas y Kanban, y haz que 
 
 ## Para qué sirve
 
-Para no olvidar nada: lo que tienes que hacer hoy, las entregas de la semana, la compra. Las tareas viven en listas dentro de tus chats, y la pantalla **Tareas** las junta todas. Un recordatorio puede ser una tarjeta que vibra, una llamada o un aviso escalonado.
+Para no olvidar nada: lo que tienes que hacer hoy, las entregas de la semana, los materiales de la obra. Las tareas viven en listas dentro de tus chats, y la pantalla **Tareas** las junta todas. Un recordatorio puede ser una tarjeta que vibra, una llamada o un aviso escalonado.
 
 ## Cómo se usa
 
 1. Toca el mosaico **Tareas** en Funciones (o el atajo **Tarea** del icono de la app). (captura: la pantalla Tareas con varias listas y una tarea con su hora)
 2. Escribe en **Nueva tarea…** y pulsa Intro. Va al **Inbox**; desde ahí la pasas a su lista con **Mover a…**.
-3. Escribe la fecha como la dirías: «comprar cemento mañana a las 10», «entrega viernes 15:30», «examen el 20 a las 9». PinDesk reconoce la hora y te la recuerda. (vídeo: escribir «llamar al proveedor mañana a las 9 !» y ver la hora y la urgencia reconocidas, 6–8 s)
+3. Escribe la fecha como la dirías: «pedir cemento mañana a las 10», «entrega viernes 15:30», «examen el 20 a las 9». PinDesk reconoce la hora y te la recuerda. (vídeo: escribir «llamar al proveedor mañana a las 9 !» y ver la hora y la urgencia reconocidas, 6–8 s)
 4. Marca una tarea como hecha tocando su casilla. Las hechas se pliegan abajo (**Hechas (N)**); **Deshacer** la devuelve.
 5. Toca **Más** en una tarea para **Mover a…**, **Recordar…**, **Otra hora…**, **No recordar** o **Quitar**.
 
