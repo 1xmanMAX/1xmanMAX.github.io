@@ -682,7 +682,9 @@ def titulo_de(ruta):
 
 
 # ---------------------------------------------------------------- diagramas automáticos
+# (patrón del nombre de página, plataformas o None, diagrama[, título antes del que se inserta])
 REGLAS_DIAGRAMA = [
+    (r'^requisitos$', ('windows', 'android'), 'sin-internet', r'^##\s+Sin internet'),
     (r'sincroni', None, 'sincronizacion'),
     (r'(sin-internet|sin-conexion|offline|internet)', None, 'sin-internet'),
     (r'(google-play|instalar|descargar|ediciones|versiones)', ('android',), 'completa-vs-play'),
@@ -695,7 +697,8 @@ def insertar_diagrama_auto(texto, plat, nombre):
     if '```diagrama' in texto:
         return texto
     base = nombre[:-3]
-    for patron, solo, diag in REGLAS_DIAGRAMA:
+    for regla in REGLAS_DIAGRAMA:
+        patron, solo, diag = regla[:3]
         if solo and plat not in solo:
             continue
         if re.search(patron, base) and os.path.isfile(os.path.join(DIAGRAMAS, diag + '.svg')):
@@ -703,6 +706,10 @@ def insertar_diagrama_auto(texto, plat, nombre):
             h2 = [k for k, l in enumerate(lineas) if re.match(r'^##\s', l)]
             bloque = ['', '```diagrama ' + diag, '```', '']
             pos = h2[1] if len(h2) > 1 else len(lineas)
+            if len(regla) > 3:
+                destino = [k for k, l in enumerate(lineas) if re.match(regla[3], l, re.I)]
+                if destino:
+                    pos = destino[0]
             return '\n'.join(lineas[:pos] + bloque + lineas[pos:])
     return texto
 
