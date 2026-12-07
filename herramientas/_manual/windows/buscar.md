@@ -8,7 +8,7 @@ Para encontrar cualquier cosa sin acordarte de en qué chat estaba, y para apunt
 
 ## Cómo se usa
 
-1. Abre **Buscar en PinDesk…**: desde el chat, desde el panel de la bandeja o con el atajo que le pongas en **Ajustes → Atajos**.
+1. Abre **Buscar en PinDesk…**: desde el chat, desde el clic derecho en el icono de la bandeja o con el atajo que le pongas en **Ajustes → Atajos**.
 2. Escribe lo que buscas («Busca archivos, tareas, lecciones, capturas… o una letra»).
 3. Cambia de pestaña con `Tab`: **Todo**, **Archivos**, **Tareas**, **Lecciones**, **Capturas** y **Acciones**.
 4. Muévete con las flechas y pulsa `Enter` para abrir. **Más acciones** enseña lo demás que se puede hacer con el resultado (**Pinear**, **Copiar**, **Ver en el chat**, **Abrir con…**, **Borrar (se puede deshacer)**…).
