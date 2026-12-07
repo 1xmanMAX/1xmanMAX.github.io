@@ -1,0 +1,123 @@
+[
+  {
+    "id": "escaner-pro-max",
+    "nombre": "Escáner Pro Max",
+    "descripcion_corta": "Escáner de documentos para Android que entrega PDF de varias páginas.",
+    "como_se_integra": "«Escanear» en la hoja de adjuntar del chat abre su cámara y el PDF escaneado entra solo en el chat, listo para leer y anotar.",
+    "evidencia": "PIXPIN_PRO_ANDROID: app/src/main/java/com/forge/pixpin/guardados/EscanerProMax.kt",
+    "repo_url": null,
+    "repo_publico": null,
+    "en_integracion": false,
+    "plataformas": ["android"]
+  },
+  {
+    "id": "universal-editor",
+    "nombre": "Universal Editor",
+    "descripcion_corta": "Editor de documentos: edita lo que PinDesk enseña y lleva el historial de cambios.",
+    "como_se_integra": "«Editar en Universal Editor» abre el archivo del chat allí; cada cambio que guardas vuelve a PinDesk con la marca «Editado».",
+    "evidencia": "PIXPIN_PRO_ANDROID: app/src/main/java/com/forge/pixpin/guardados/UniversalEditor.kt",
+    "repo_url": "https://github.com/1xmanMAX/UNIVERSAL-EDITOR",
+    "repo_publico": false,
+    "en_integracion": false,
+    "plataformas": ["android", "windows"]
+  },
+  {
+    "id": "calculator-promax",
+    "nombre": "Calculator PROMAX",
+    "descripcion_corta": "Calculadora científica y algebraica al estilo de la Casio ClassPad.",
+    "como_se_integra": "Su motor de álgebra va dentro de PinDesk: una nota del chat que empieza por «=» sale con su resultado debajo.",
+    "evidencia": "pixpin_pro_windows: crates/pindesk-calculadora",
+    "repo_url": "https://github.com/1xmanMAX/calculator-PROMAX",
+    "repo_publico": false,
+    "en_integracion": false,
+    "plataformas": ["windows", "android", "mac", "ios"]
+  },
+  {
+    "id": "letrasync-pro",
+    "nombre": "LetraSync Pro",
+    "descripcion_corta": "Sincroniza la letra de una canción con su audio, línea a línea.",
+    "como_se_integra": "PinDesk le manda la canción y su letra; vuelve la letra con sus tiempos y, si la retocas allí, llega sola a la misma canción.",
+    "evidencia": "PIXPIN_PRO_ANDROID: app/src/main/java/com/forge/pixpin/guardados/LetraSyncPro.kt",
+    "repo_url": "https://github.com/1xmanMAX/LetraSync-Pro",
+    "repo_publico": true,
+    "en_integracion": false,
+    "plataformas": ["android", "windows"]
+  },
+  {
+    "id": "lectura-veloz",
+    "nombre": "Lectura Veloz",
+    "descripcion_corta": "Lectura rápida palabra a palabra para leer documentos más deprisa.",
+    "como_se_integra": "«Lectura veloz» abre el documento ya cargado en el punto de la voz de PinDesk, y su avance vuelve a PinDesk mientras lees.",
+    "evidencia": "PIXPIN_PRO_ANDROID: app/src/main/java/com/forge/pixpin/guardados/LecturaVeloz.kt",
+    "repo_url": "https://github.com/1xmanMAX/Speed-Reading-Tool",
+    "repo_publico": true,
+    "en_integracion": false,
+    "plataformas": ["android", "windows"]
+  },
+  {
+    "id": "flow-launcher-android",
+    "nombre": "Flow Launcher Android",
+    "descripcion_corta": "Lanzador y buscador para Android.",
+    "como_se_integra": "Escribir «p» y algo en Flow enseña archivos, tareas y chats de PinDesk, y deja apuntar tareas o mandar mensajes sin abrir PinDesk.",
+    "evidencia": "PIXPIN_PRO_ANDROID: app/src/main/java/com/forge/pixpin/atajos/ProveedorDeFlow.kt",
+    "repo_url": "https://github.com/1xmanMAX/Flow-Launcher-Android",
+    "repo_publico": true,
+    "en_integracion": false,
+    "plataformas": ["android"]
+  },
+  {
+    "id": "plugin-flow-launcher",
+    "nombre": "Plugin de PinDesk para Flow Launcher",
+    "descripcion_corta": "Complemento de PinDesk para el lanzador Flow Launcher de Windows.",
+    "como_se_integra": "Con la palabra clave «p» busca en tus proyectos, tareas y archivos de PinDesk desde Flow Launcher y actúa sobre ellos.",
+    "evidencia": "pixpin_pro_windows: apps/pindesk-lanzador",
+    "repo_url": "https://github.com/1xmanMAX/PIXPIN_PRO_PLUGIN_FLOWLAUNCHER",
+    "repo_publico": null,
+    "en_integracion": false,
+    "plataformas": ["windows"]
+  },
+  {
+    "id": "anki",
+    "nombre": "Anki (ANKI-MAXPRO)",
+    "descripcion_corta": "Tarjetas de repaso espaciado. Funciona con Anki y con la versión ANKI-MAXPRO.",
+    "como_se_integra": "«Enviar a Anki» convierte una nota, una foto o una clase grabada en tarjetas y las mete en su mazo, o prepara el archivo para importar.",
+    "evidencia": "pixpin_pro_windows: crates/pindesk-anki; PIXPIN_PRO_ANDROID: app/src/main/java/com/forge/pixpin/anki/AnkiDroid.kt",
+    "repo_url": "https://github.com/1xmanMAX/ANKI-MAXPRO",
+    "repo_publico": true,
+    "en_integracion": false,
+    "plataformas": ["windows", "android", "mac", "ios"]
+  },
+  {
+    "id": "pixagent",
+    "nombre": "PixAgent",
+    "descripcion_corta": "Agente de IA para trabajos de varios pasos: informes, diagramas, planos con fotos.",
+    "como_se_integra": "PinDesk le pasa lo que necesita varios pasos y el resultado vuelve al chat y, si quieres, fijado en pantalla.",
+    "evidencia": "pixpin_pro_windows: crates/pindesk-pixagent",
+    "repo_url": "https://github.com/1xmanMAX/agente-ia-avanzado-",
+    "repo_publico": null,
+    "en_integracion": false,
+    "plataformas": ["windows"]
+  },
+  {
+    "id": "rusty-files",
+    "nombre": "Rusty Files",
+    "descripcion_corta": "Explorador de archivos para Windows y macOS que nunca se congela, escrito en Rust.",
+    "como_se_integra": "Su página de Inicio enseña las acciones rápidas, las tareas abiertas y los últimos chats de PinDesk, leídos de sus propios archivos.",
+    "evidencia": "Lado de Rusty Files (PinDesk no tiene código propio): crates/rf-app/src/folder_view/pindesk_home.rs",
+    "repo_url": "https://github.com/1xmanMAX/rustyfiles",
+    "repo_publico": null,
+    "en_integracion": true,
+    "plataformas": ["windows", "mac"]
+  },
+  {
+    "id": "canvas-de-citas",
+    "nombre": "Canvas de citas",
+    "descripcion_corta": "Organiza y verifica citas académicas; en integración con PinDesk",
+    "como_se_integra": "Tu tesis en un tablero de fuentes y citas. Ya trae un receptor para pasar archivos desde PixPin; la integración con PinDesk está en curso.",
+    "evidencia": "Lado de Canvas de citas (PinDesk no tiene código propio): app/src/views/Hub.svelte y receptor/",
+    "repo_url": "https://github.com/1xmanMAX/canvas-de-citas",
+    "repo_publico": null,
+    "en_integracion": true,
+    "plataformas": ["windows", "android"]
+  }
+]
