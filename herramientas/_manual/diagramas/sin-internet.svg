@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" role="img" aria-labelledby="dsin-t" class="dg" font-family="Barlow, system-ui, sans-serif">
+<title id="dsin-t">Qué funciona sin internet y qué necesita conexión</title>
+<style>.dg{--bg:#F6F8FD;--box:#FFFFFF;--line:#C9D2E6;--t:#0F1733;--t2:#55607A;--acc:#2F5BFF;--ok:#14804F;--no:#B4451F;--soft:#E8EEFF}@media (prefers-color-scheme:dark){.dg{--bg:#0B1126;--box:#121B3A;--line:#2B3868;--t:#E9EDFF;--t2:#A3ADCB;--acc:#8EA6FF;--ok:#5EDB9E;--no:#FF9C7A;--soft:#18224A}}.dg .d-bg{fill:var(--bg)}.dg .d-box{fill:var(--box);stroke:var(--line);stroke-width:1.5}.dg .d-soft{fill:var(--soft)}.dg .d-t{fill:var(--t)}.dg .d-t2{fill:var(--t2)}.dg .d-acc{stroke:var(--acc);fill:none}.dg .d-accf{fill:var(--acc)}.dg .d-line{stroke:var(--line);fill:none}.dg .d-ok{fill:var(--ok)}.dg .d-no{fill:var(--no)}.dg .d-oks{stroke:var(--ok);fill:none}.dg .d-nos{stroke:var(--no);fill:none}</style>
+<rect class="d-bg" width="880" height="400" rx="20"/>
+<!-- columna: sin internet -->
+<g>
+  <rect class="d-box" x="32" y="32" width="490" height="336" rx="18"/>
+  <g class="d-oks" stroke-width="2.4" stroke-linecap="round"><path d="M60 72a30 30 0 0 1 40 0"/><path d="M68 82a17 17 0 0 1 24 0"/><path d="M56 58l48 40"/></g>
+  <circle cx="80" cy="92" r="3.5" class="d-ok"/>
+  <text class="d-t" x="122" y="78" font-size="21" font-weight="700">Funciona sin internet</text>
+  <text class="d-t2" x="122" y="98" font-size="13.5">todo pasa en tu aparato</text>
+  <g font-size="15.5">
+    <g transform="translate(60 136)"><circle r="11" class="d-ok"/><path d="M-5 0l3.5 3.5L5-4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><text class="d-t" x="24" y="5">Capturar, pinear y anotar</text></g>
+    <g transform="translate(60 172)"><circle r="11" class="d-ok"/><path d="M-5 0l3.5 3.5L5-4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><text class="d-t" x="24" y="5">Proyectos en chat, notas y lienzos</text></g>
+    <g transform="translate(60 208)"><circle r="11" class="d-ok"/><path d="M-5 0l3.5 3.5L5-4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><text class="d-t" x="24" y="5">Tareas, horario y timeline, con sus avisos</text></g>
+    <g transform="translate(60 244)"><circle r="11" class="d-ok"/><path d="M-5 0l3.5 3.5L5-4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><text class="d-t" x="24" y="5">Leer PDF, Word, Excel y PowerPoint</text></g>
+    <g transform="translate(60 280)"><circle r="11" class="d-ok"/><path d="M-5 0l3.5 3.5L5-4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><text class="d-t" x="24" y="5">Voz a texto con el reconocedor del aparato</text></g>
+    <g transform="translate(60 316)"><circle r="11" class="d-ok"/><path d="M-5 0l3.5 3.5L5-4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><text class="d-t" x="24" y="5">Sincronizar por la Wi‑Fi de casa (red local)</text></g>
+  </g>
+</g>
+<!-- columna: necesita conexión -->
+<g>
+  <rect class="d-soft" x="542" y="32" width="306" height="336" rx="18"/>
+  <g class="d-acc" stroke-width="2.2" stroke-linejoin="round"><path d="M566 90a14 14 0 0 1 12-16 18 18 0 0 1 34-3 13 13 0 0 1 4 26h-40a10 10 0 0 1-10-7z"/></g>
+  <text class="d-t" x="632" y="78" font-size="19" font-weight="700">Necesita conexión</text>
+  <text class="d-t2" x="632" y="98" font-size="13.5">solo al usarlo</text>
+  <g font-size="14.5">
+    <g transform="translate(570 136)"><circle r="5" class="d-accf"/><text class="d-t" x="16" y="5">Iniciar sesión (opcional)</text></g>
+    <g transform="translate(570 172)"><circle r="5" class="d-accf"/><text class="d-t" x="16" y="5">El asistente con IA en la nube</text></g>
+    <g transform="translate(570 208)"><circle r="5" class="d-accf"/><text class="d-t" x="16" y="5">Figuras de la comunidad</text></g>
+    <g transform="translate(570 244)"><circle r="5" class="d-accf"/><text class="d-t" x="16" y="5">Saber si hay versión nueva</text></g>
+    <g transform="translate(570 280)"><circle r="5" class="d-accf"/><text class="d-t" x="16" y="5">Sincronizar por la nube</text></g>
+    <text class="d-t2" x="570" y="330" font-size="12.5">Sin red, PinDesk lo dice y sigue</text>
+    <text class="d-t2" x="570" y="347" font-size="12.5">funcionando con lo que tienes.</text>
+  </g>
+</g>
+</svg>

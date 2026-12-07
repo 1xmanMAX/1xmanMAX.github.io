@@ -171,6 +171,8 @@ a.astro{cursor:pointer}
 .leyenda i.p{border-top-style:dashed}
 @media (max-width:640px){
   .sistema{--tam:min(440px,94vw)}
+  .sistema .orbita.o2,.sistema .giro.g2{inset:8%}
+  .sistema .orbita.o1,.sistema .giro.g1{inset:23%}
   .astro{--p:42px}
   .astro .rotulo{font-size:13px}
   .nucleo{width:27%}

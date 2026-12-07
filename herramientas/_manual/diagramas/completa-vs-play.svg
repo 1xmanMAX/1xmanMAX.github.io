@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" aria-labelledby="dplay-t" class="dg" font-family="Barlow, system-ui, sans-serif">
+<title id="dplay-t">Android: la versión completa (APK de la web) y la de Google Play tienen las mismas funciones; cambian las actualizaciones, los APK recibidos y el atajo de los botones de volumen</title>
+<style>.dg{--bg:#F6F8FD;--box:#FFFFFF;--line:#C9D2E6;--t:#0F1733;--t2:#55607A;--acc:#2F5BFF;--ok:#14804F;--no:#B4451F;--soft:#E8EEFF}@media (prefers-color-scheme:dark){.dg{--bg:#0B1126;--box:#121B3A;--line:#2B3868;--t:#E9EDFF;--t2:#A3ADCB;--acc:#8EA6FF;--ok:#5EDB9E;--no:#FF9C7A;--soft:#18224A}}.dg .d-bg{fill:var(--bg)}.dg .d-box{fill:var(--box);stroke:var(--line);stroke-width:1.5}.dg .d-soft{fill:var(--soft)}.dg .d-t{fill:var(--t)}.dg .d-t2{fill:var(--t2)}.dg .d-acc{stroke:var(--acc);fill:none}.dg .d-accf{fill:var(--acc)}.dg .d-line{stroke:var(--line);fill:none}.dg .d-ok{fill:var(--ok)}.dg .d-no{fill:var(--no)}.dg .d-oks{stroke:var(--ok);fill:none}.dg .d-nos{stroke:var(--no);fill:none}</style>
+<defs><linearGradient id="dplay-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19D3F5"/><stop offset=".5" stop-color="#2F5BFF"/><stop offset="1" stop-color="#8A2BFF"/></linearGradient></defs>
+<rect class="d-bg" width="880" height="420" rx="20"/>
+<!-- lo común -->
+<rect x="32" y="28" width="816" height="58" rx="16" fill="url(#dplay-g)"/>
+<text x="440" y="54" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">Las mismas funciones en las dos</text>
+<text x="440" y="74" text-anchor="middle" fill="#fff" font-size="13.5" opacity=".92">pines, capturas, proyectos, lienzos, tareas, lector y sincronización · la cuenta es opcional</text>
+<!-- cabeceras -->
+<rect class="d-box" x="292" y="104" width="268" height="62" rx="14"/>
+<g class="d-acc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M312 122v14M306 131l6 6 6-6M304 144h16"/></g>
+<text class="d-t" x="334" y="131" font-size="16" font-weight="700">Versión completa</text>
+<text class="d-t2" x="334" y="150" font-size="12.5">APK descargado de la web</text>
+<rect class="d-box" x="580" y="104" width="268" height="62" rx="14"/>
+<path d="M600 120v26l22-13z" class="d-accf"/>
+<text class="d-t" x="632" y="131" font-size="16" font-weight="700">Google Play</text>
+<text class="d-t2" x="632" y="150" font-size="12.5">prueba cerrada</text>
+<!-- filas -->
+<g font-size="14.5">
+  <line class="d-line" x1="32" y1="186" x2="848" y2="186"/>
+  <text class="d-t" x="40" y="214" font-weight="600">Actualizaciones</text>
+  <text class="d-t" x="300" y="214">La app baja el APK nuevo</text>
+  <text class="d-t" x="588" y="214">Llegan por Google Play</text>
+  <line class="d-line" x1="32" y1="240" x2="848" y2="240"/>
+  <text class="d-t" x="40" y="268" font-weight="600">Un APK recibido</text>
+  <text class="d-t" x="40" y="286" font-weight="600">en un chat</text>
+  <text class="d-t" x="300" y="276">Se puede instalar</text>
+  <text class="d-t" x="588" y="276">Se comparte o se guarda</text>
+  <line class="d-line" x1="32" y1="306" x2="848" y2="306"/>
+  <text class="d-t" x="40" y="334" font-weight="600">Menú rápido con los</text>
+  <text class="d-t" x="40" y="352" font-weight="600">botones de volumen</text>
+  <g transform="translate(310 338)"><circle r="10" class="d-ok"/><path d="M-4.5 0l3 3L4.5-3.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+  <text class="d-t" x="328" y="343">Sí</text>
+  <g transform="translate(598 338)"><circle r="10" class="d-no"/><path d="M-4 -4l8 8M4 -4l-8 8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>
+  <text class="d-t" x="616" y="343">No (sigue en ajustes rápidos)</text>
+  <line class="d-line" x1="32" y1="372" x2="848" y2="372"/>
+</g>
+<text class="d-t2" x="40" y="398" font-size="12.5">Puedes usar cualquiera de las dos; tus datos se quedan en el teléfono en ambas.</text>
+</svg>

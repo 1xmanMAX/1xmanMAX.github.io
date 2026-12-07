@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-labelledby="dsinc-t" class="dg" font-family="Barlow, system-ui, sans-serif">
+<title id="dsinc-t">Tus aparatos se sincronizan por la Wi‑Fi de casa, directamente entre ellos; la nube de tu grupo es opcional</title>
+<style>.dg{--bg:#F6F8FD;--box:#FFFFFF;--line:#C9D2E6;--t:#0F1733;--t2:#55607A;--acc:#2F5BFF;--ok:#14804F;--no:#B4451F;--soft:#E8EEFF}@media (prefers-color-scheme:dark){.dg{--bg:#0B1126;--box:#121B3A;--line:#2B3868;--t:#E9EDFF;--t2:#A3ADCB;--acc:#8EA6FF;--ok:#5EDB9E;--no:#FF9C7A;--soft:#18224A}}.dg .d-bg{fill:var(--bg)}.dg .d-box{fill:var(--box);stroke:var(--line);stroke-width:1.5}.dg .d-soft{fill:var(--soft)}.dg .d-t{fill:var(--t)}.dg .d-t2{fill:var(--t2)}.dg .d-acc{stroke:var(--acc);fill:none}.dg .d-accf{fill:var(--acc)}.dg .d-line{stroke:var(--line);fill:none}.dg .d-ok{fill:var(--ok)}.dg .d-no{fill:var(--no)}.dg .d-oks{stroke:var(--ok);fill:none}.dg .d-nos{stroke:var(--no);fill:none}</style>
+<defs>
+  <linearGradient id="dsinc-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19D3F5"/><stop offset=".5" stop-color="#2F5BFF"/><stop offset="1" stop-color="#8A2BFF"/></linearGradient>
+  <marker id="dsinc-m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-accf"/></marker>
+</defs>
+<rect class="d-bg" width="880" height="460" rx="20"/>
+<!-- nube opcional -->
+<g>
+  <rect class="d-box" x="330" y="52" width="220" height="64" rx="32" stroke-dasharray="6 5"/>
+  <text class="d-t" x="440" y="82" text-anchor="middle" font-size="15" font-weight="600">Nube de tu grupo</text>
+  <text class="d-t2" x="440" y="100" text-anchor="middle" font-size="12.5">opcional, con su propia dirección</text>
+  <path class="d-acc" d="M440 118v52" stroke-width="2" stroke-dasharray="5 5" marker-start="url(#dsinc-m)" marker-end="url(#dsinc-m)"/>
+</g>
+<!-- centro: wifi de casa -->
+<g>
+  <circle cx="440" cy="226" r="54" fill="url(#dsinc-g)"/>
+  <g fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"><path d="M414 218a37 37 0 0 1 52 0"/><path d="M423 229a24 24 0 0 1 34 0"/></g>
+  <circle cx="440" cy="241" r="4.5" fill="#fff"/>
+  <text class="d-t" x="440" y="304" text-anchor="middle" font-size="15" font-weight="600">Wi‑Fi de casa</text>
+  <text class="d-t2" x="440" y="322" text-anchor="middle" font-size="12.5">misma red, sin servidor</text>
+</g>
+<!-- líneas a cada aparato -->
+<g stroke-width="2">
+  <path class="d-acc" d="M384 206 228 150" marker-start="url(#dsinc-m)" marker-end="url(#dsinc-m)"/>
+  <path class="d-acc" d="M496 206 652 150" marker-start="url(#dsinc-m)" marker-end="url(#dsinc-m)"/>
+  <path class="d-acc" d="M388 250 228 318" marker-start="url(#dsinc-m)" marker-end="url(#dsinc-m)"/>
+  <path class="d-acc" d="M492 250 652 318" marker-start="url(#dsinc-m)" marker-end="url(#dsinc-m)"/>
+</g>
+<!-- aparatos -->
+<g font-size="15" font-weight="600">
+  <rect class="d-box" x="60" y="104" width="170" height="80" rx="14"/>
+  <g class="d-acc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="80" y="124" width="40" height="27" rx="3"/><path d="M92 160h16M100 151v9"/></g>
+  <text class="d-t" x="132" y="140">Windows</text><text class="d-t2" x="132" y="158" font-size="12.5" font-weight="400">PC</text>
+
+  <rect class="d-box" x="650" y="104" width="170" height="80" rx="14"/>
+  <g class="d-acc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="676" y="118" width="24" height="44" rx="5"/><path d="M684 155h8"/></g>
+  <text class="d-t" x="716" y="140">Android</text><text class="d-t2" x="716" y="158" font-size="12.5" font-weight="400">móvil o tableta</text>
+
+  <rect class="d-box" x="60" y="290" width="170" height="80" rx="14"/>
+  <g class="d-acc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="76" y="304" width="34" height="46" rx="4"/><rect x="104" y="318" width="18" height="32" rx="3"/></g>
+  <text class="d-t" x="134" y="326">iPad e iPhone</text><text class="d-t2" x="134" y="344" font-size="12.5" font-weight="400">en desarrollo</text>
+
+  <rect class="d-box" x="650" y="290" width="170" height="80" rx="14"/>
+  <g class="d-acc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="672" y="310" width="36" height="24" rx="3"/><path d="M666 342h48l-4-8h-40z"/></g>
+  <text class="d-t" x="724" y="326">Mac</text><text class="d-t2" x="724" y="344" font-size="12.5" font-weight="400">en desarrollo</text>
+</g>
+<!-- pasos -->
+<g font-size="13.5">
+  <circle cx="120" cy="420" r="12" fill="url(#dsinc-g)"/><text x="120" y="425" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+  <text class="d-t" x="140" y="425">Empareja con un código o un QR</text>
+  <circle cx="378" cy="420" r="12" fill="url(#dsinc-g)"/><text x="378" y="425" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+  <text class="d-t" x="398" y="425">Los cambios viajan entre tus aparatos</text>
+  <circle cx="660" cy="420" r="12" fill="url(#dsinc-g)"/><text x="660" y="425" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+  <text class="d-t" x="680" y="425">Se juntan, no se pisan</text>
+</g>
+</svg>
