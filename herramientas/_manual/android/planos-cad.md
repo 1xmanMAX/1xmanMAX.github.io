@@ -20,6 +20,7 @@ Para consultar un plano en obra o en clase sin ordenador: ampliar un detalle, me
 |---|---|
 | Luna / sol (**Fondo claro u oscuro**) | Cambia el fondo del plano. |
 | **Letras del plano** (Aa) | Muestra si faltan tipos de letra del plano y te deja **Añadir letras…** (los archivos .shx o .ttf de tu ordenador). Sin ellas, los textos salen con letras parecidas. |
+| **3D** | Abre el plano en el [visor 3D](modelos-3d-bim.md) para verlo en tres dimensiones. |
 | **Preguntar al asistente sobre esta zona** | Arrastra sobre una parte del plano y escribe tu pregunta («¿Qué hay en esta zona del plano?»). Ver [Asistente de IA](asistente-ia.md). |
 | **Coordenadas** | En planos con coordenadas reales. Ver [Planos georreferenciados](planos-georreferenciados.md). |
 | **Acotar plano** | Medir sobre el plano. **Quitar el último punto**, **Borrar las cotas**, **Dejar de acotar**. |
