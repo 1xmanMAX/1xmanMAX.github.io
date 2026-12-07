@@ -1,0 +1,76 @@
+# Capturar la pantalla
+
+Recorta cualquier parte de la pantalla, anótala, cópiala o déjala fija encima de otras apps.
+
+## Para qué sirve
+
+Para guardar al momento lo que ves en cualquier app (un dato, un mapa, un horario, un error), sin pasar por la galería ni por otra app de edición. La captura se puede convertir en un pin flotante, anotar con el lápiz, copiar, compartir o leer su texto.
+
+## Cómo se usa
+
+1. Ten la bola flotante en pantalla (ver [Pines y bola flotante](pines-y-bola-flotante.md)).
+2. Toca dos veces seguidas la bola. También puedes tocarla una vez y pulsar el botón de recortar del menú, usar el botón **PinDesk** de los ajustes rápidos o el atajo **Capturar** del icono de la app.
+3. La primera vez, Android pregunta si dejas a PinDesk capturar la pantalla. Acepta. (captura: el diálogo de Android para permitir la captura de pantalla)
+4. Arrastra el dedo para recortar la zona que quieres, o toca una vez para quedarte con la pantalla entera. (vídeo: doble toque en la bola, recortar una zona y pulsar Pin, 6–8 s)
+5. En la barra que aparece, elige qué hacer:
+   - **Pin**: la deja flotando encima de todo, en el mismo sitio.
+   - **Anotar**: dibuja encima antes de decidir.
+   - **Captura larga**: sigue capturando mientras desplazas la pantalla (ver abajo).
+   - **Copiar**: la copia al portapapeles para pegarla en otra app.
+   - **Leer el texto**: reconoce el texto de la imagen y lo copia (solo si tienes el lector de texto descargado).
+   - **Compartir**: la manda a otra app o a un chat de PinDesk.
+   - **Cerrar**: la descarta. (captura: la barra de la captura con Pin, Anotar, Captura larga, Copiar, Compartir y Cerrar)
+
+## Captura larga
+
+Toca **Captura larga** y desplaza la pantalla despacio con el dedo: PinDesk va cosiendo las partes y te enseña cuántas pantallas lleva. Si vas demasiado rápido te avisa («Vas muy rápido: desplaza más despacio»). Para la captura larga hace falta tener la sesión de captura abierta (modo **Rápido**, ver abajo) y una zona lo bastante alta.
+
+## Modo de captura: Rápido o Discreto
+
+En **Ajustes › Capturar › Modo de captura**:
+
+| Modo | Cómo se comporta |
+|---|---|
+| **Rápido** | Android pide permiso una vez y las siguientes capturas son instantáneas. Mientras dura, hay una notificación «Sesión de captura activa» con el botón **Detener**, y gasta como una grabación de pantalla. |
+| **Discreto** | La sesión se cierra tras cada captura: sin icono fijo ni gasto de batería, pero Android pide permiso cada vez. |
+
+## Leer el texto de una captura (OCR)
+
+En **Ajustes › Capturar › Leer texto (OCR)** puedes descargar **Indra** (26 MB), el lector de texto que funciona en el teléfono, sin red. Con él aparece **Leer el texto** en la captura y **Copiar texto** en los pines de imagen. Opciones:
+
+- **Corregir con el diccionario**: arregla palabras mal leídas.
+- **Mi vocabulario**: nombres, siglas o términos que el lector debe preferir (por ejemplo, códigos de normas o nombres de ciudades).
+- **Borrar Indra**: libera el espacio.
+
+## La galería de capturas
+
+Toca el mosaico **Capturas** en Funciones (o el atajo **Capturas** del icono). Verás todas tus capturas, la más nueva primero, agrupadas por día. (captura: la galería de capturas con los filtros arriba y los colores de caducidad)
+
+- Filtros arriba con su número: **Todas**, **Hoy**, **Esta semana**, **Conservadas**, **Se borran pronto** y, si hay, GIF y vídeos.
+- Un buscador por nombre y fecha.
+- **Elegir todo el día** para seleccionar las de un día de golpe; mantén pulsada una para elegir varias.
+- **Conservar** una captura para que no se borre sola, o **Dar 7 días más**.
+- El color de cada una avisa de cuánto le queda: gris, naranja (2–3 días), rojo (hoy o mañana) y verde si está conservada.
+
+Las capturas se guardan en la carpeta **Pictures/PixPin** del teléfono, así que la galería del sistema también las ve. En **Ajustes › Capturar › Días hasta borrar** eliges cuántos días se quedan antes de irse a la papelera del teléfono (o **Nunca**).
+
+## Formato al copiar
+
+En **Ajustes › Capturar › Formato al copiar**: **Tamaño completo (PNG)**, que lo abre cualquier app, o **Comprimida sin pérdida (WebP)**, la misma imagen ocupando cerca de la mitad.
+
+## Lo que Android no deja
+
+- Las apps con contenido protegido (algunas de bancos o de vídeo) salen en negro en la captura.
+- No hay atajos de teclado globales para capturar como en el ordenador.
+
+## Sin internet
+
+Capturar, anotar, copiar y pinear funcionan sin conexión. Leer el texto también, una vez descargado Indra.
+
+## Privacidad
+
+Las capturas y su texto se quedan en tu teléfono. El reconocimiento de texto se hace en el aparato; no se manda la imagen a ningún sitio.
+
+## Cómo funciona por dentro
+
+PinDesk usa la función de proyección de pantalla de Android, la misma que usan las apps de grabar la pantalla. En modo rápido mantiene esa sesión abierta para que cada captura sea instantánea; en modo discreto la abre y la cierra cada vez. La captura larga compara cada fotograma con el anterior para saber cuánto has desplazado y los une sin costuras.
