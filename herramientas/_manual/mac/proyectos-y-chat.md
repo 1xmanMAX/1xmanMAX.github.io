@@ -14,7 +14,7 @@ En lugar de carpetas sueltas, PinDesk organiza tu trabajo como conversaciones co
 3. Escribe en la caja («Escribe algo…») y pulsa Intro para enviarlo.
 4. Pulsa el clip (**Adjuntar**) para añadir **Foto o vídeo**, **Archivo**, **Lienzo**, **Nota**, **Lista de tareas**, **Tabla**, **Captura**, **Proyecto entero**, **Página de un proyecto**, **Figura**, **Carpeta de páginas**, **Levantamiento** y, en **MÁS**, Contador, Ruleta, Gastos, Cronómetro, Temporizador, Alarma, **Conversación**, **Teleprónter** y **Pronunciar**.
    (captura: la hoja de Adjuntar abierta)
-5. Mantén el micrófono para **Grabar una nota de voz**; pulsa ■ para mandarla. Con **Dictar en la caja** escribes hablando.
+5. Pulsa **Grabar una nota de voz** y luego ■ para mandarla. Con **Dictar en la caja** escribes hablando.
 
 ## Lo que puedes hacer con un mensaje
 
