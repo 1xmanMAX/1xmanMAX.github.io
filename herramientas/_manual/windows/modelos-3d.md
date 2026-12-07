@@ -11,7 +11,7 @@ Para revisar un edificio o una estructura en 3D sin tener Revit: girarlo, ver un
 1. Abre el `.ifc`, `.rvt` o `.rfa` (o un modelo de estructuras) desde un chat, desde el Explorador o con **Funciones → Abrir un archivo**.
 2. **Arrastra** para girar, **botón derecho** para mover y **rueda** para acercar. **Ver todo el modelo** (`F`) lo encaja.
 3. Haz **clic** en un elemento para ver qué es, y otro clic para **aislarlo**.
-4. Pulsa **Caja de sección** (`C`) y arrastra sus caras para cortar el modelo. **Quitar corte** (`Mayús` + `C`) lo deja entero.
+4. Pulsa **Caja de sección** (`C`) para cortar el modelo y ver su interior. Otra `C` esconde la caja sin quitar el corte; **Quitar corte** (`Mayús` + `C`) lo deja entero.
 5. Pulsa **Aristas** (`E`) para ver u ocultar los bordes, y **Vista en planta** (`P`) para mirarlo desde arriba.
    (vídeo: abrir un modelo IFC, cortarlo con la caja de sección y pasar a vista en planta)
    (captura: un modelo con la caja de sección puesta y el panel de niveles abierto)
