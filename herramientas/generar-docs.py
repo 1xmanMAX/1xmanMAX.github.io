@@ -66,6 +66,13 @@ def slug(texto):
     return t or 'seccion'
 
 
+def texto_busqueda(h):
+    h = re.sub(r'<svg.*?</svg>', ' ', h, flags=re.S)
+    h = re.sub(r'<a class="ancla"[^>]*>#</a>', '', h)
+    h = re.sub(r'<figure class="(hueco|diagrama).*?</figure>', ' ', h, flags=re.S)
+    return texto_plano(h)
+
+
 def texto_plano(h):
     t = re.sub(r'<[^>]+>', ' ', h)
     return re.sub(r'\s+', ' ', html.unescape(t)).strip()
@@ -895,7 +902,7 @@ def generar():
             titulo, subtitulo, cuerpo, ctx = paginas_html[f]
             url = f[:-3] + '.html'
             canonica = '%s/pindesk/docs/%s/%s' % (SITIO, p['id'], url)
-            desc = subtitulo or texto_plano(cuerpo)[:155]
+            desc = subtitulo or texto_busqueda(cuerpo)[:155]
             anterior = orden[idx - 1] if idx > 0 else None
             siguiente = orden[idx + 1] if idx + 1 < len(orden) else None
             nav = '<nav class="ant-sig" aria-label="Anterior y siguiente">'
@@ -928,7 +935,7 @@ def generar():
             urls_sitemap.append('/pindesk/docs/%s/%s' % (p['id'], url))
             indice_busqueda.append({'p': p['id'], 'pn': p['nombre'], 's': sec, 't': titulo, 'd': subtitulo,
                                     'u': '%s/%s' % (p['id'], url), 'h': [[i, t] for n, i, t in ctx.toc],
-                                    'x': texto_plano(cuerpo)[:1200]})
+                                    'x': texto_busqueda(cuerpo)[:1200]})
 
         # Índice de la plataforma
         tarjetas = []

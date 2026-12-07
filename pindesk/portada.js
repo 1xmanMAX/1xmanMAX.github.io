@@ -3,6 +3,8 @@
   'use strict';
   var D = window.PINDESK;
   if (!D) return;
+  // ?og: composición de 1200×630 para generar pindesk/og.png (herramientas/og.js).
+  if (/[?&]og\b/.test(location.search)) document.documentElement.classList.add('modo-og');
 
   // Iconos propios (24×24, trazo). No son logotipos de nadie: dibujos sencillos de lo que hace cada app.
   var ICONOS = {

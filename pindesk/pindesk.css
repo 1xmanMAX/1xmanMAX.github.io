@@ -240,3 +240,13 @@ a.astro{cursor:pointer}
   .sec{padding-block:64px}
   .heroe{padding:20px 0 64px}
 }
+
+/* Modo para generar og.png (herramientas/og.js abre la portada con ?og) */
+.modo-og body{overflow:hidden}
+.modo-og .cab,.modo-og .sec,.modo-og .pie-web,.modo-og .saltar,.modo-og .leyenda,.modo-og .acciones{display:none!important}
+.modo-og .heroe{height:630px;padding:0;display:flex;align-items:center;text-align:left}
+.modo-og .heroe .wrap{display:grid;grid-template-columns:560px 1fr;align-items:center;gap:24px;max-width:none;width:100%;padding:0 40px 0 24px}
+.modo-og .heroe .wrap{grid-template-rows:1fr 1fr;height:630px}
+.modo-og .sistema{--tam:560px;margin:0;grid-row:1/3;grid-column:1;align-self:center}
+.modo-og .nombre{font-size:128px;margin:0;grid-column:2;grid-row:1;align-self:end}
+.modo-og .lema{margin:18px 0 0;font-size:24px;max-width:24ch;grid-column:2;grid-row:2;align-self:start}

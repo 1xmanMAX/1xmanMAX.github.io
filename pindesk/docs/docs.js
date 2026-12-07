@@ -97,7 +97,7 @@
         puntos += hit;
       });
       if (!todo) return;
-      if (e.d.p === plat) puntos += 3;
+      if (e.d.p === plat) puntos += 8;
       lista.push({ e: e, puntos: puntos, ancla: ancla });
     });
     lista.sort(function (a, b) { return b.puntos - a.puntos; });
