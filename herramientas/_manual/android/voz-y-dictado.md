@@ -2,16 +2,21 @@
 
 Graba notas, clases y reuniones, pásalas a texto en el propio teléfono, pon subtítulos a lo que suena y haz que PinDesk te lea en voz alta.
 
-## Para qué sirve
+```escena grabar-reunion
+alt: Pantalla Grabar con el botón rojo y «Listo para grabar»; al tocarlo empieza a contar el tiempo con la onda y la transcripción de la clase de Estructuras debajo; se toca Marcar, luego Pausa (el contador se pone ámbar, «En pausa»), Seguir y Terminar; aparece «Guardando…» y después «Guardada» con «Abrir para estudiar».
+pie: Grabar, marcar lo importante, pausar en el descanso y guardar.
+```
 
-Para no tener que escribir: dictas una nota, grabas la clase con las capturas de la pizarra en su minuto, o la reunión con fotos y clips, y PinDesk lo pasa a texto sin conexión. Y al revés: te lee un PDF o un libro mientras caminas, te ayuda a ensayar un discurso con el **Teleprónter** o a practicar la pronunciación de otro idioma.
+::: situacion
+En clase de Estructuras el profesor dice «esto entra en el examen»: tocas **Marcar** y, al estudiar, vas directo a ese momento con su texto.
+:::
 
 ## Cómo se usa
 
-1. **Nota de voz**: en un chat, mantén pulsado el micrófono, habla y suelta (desliza a la izquierda para cancelar). (vídeo: grabar una nota de voz de 3 segundos y verla aparecer en el chat, 6–8 s)
+1. **Nota de voz**: en un chat, mantén pulsado el micrófono, habla y suelta (desliza a la izquierda para cancelar).
 2. **Pasarla a texto**: toca **Pasar a texto** en la nota. El texto aparece debajo del audio.
-3. **Grabar una clase o reunión**: en el chat donde quieras guardarla, toca el clip › **Grabar clase**, elige el modo y toca **Empezar a grabar**. (captura: la pantalla «Grabar clase o reunión» con los modos Audio y capturas, Pantalla y sonido y Presencial)
-4. Mientras grabas, usa la barra flotante: **Captura**, **Pausa** / **Seguir** y **Terminar**. Al terminar, la grabación entra en el chat con sus capturas y se pasa a texto sola.
+3. **Grabar una clase o reunión**: en el chat donde quieras guardarla, toca el clip › **Grabar clase** y toca el botón rojo (**Empezar a grabar**). ![La pantalla Grabar con el botón rojo y «Listo para grabar», «Guardar en: Estructuras II»](foto:grabar-reunion/001)
+4. Mientras grabas ves el tiempo, la onda y **Lo que se dice**, ya en texto. **Marcar** apunta un momento importante; pausa, sigue y para con los botones redondos. Al parar se guarda en el chat y puedes **Abrir para estudiar**. ![Grabando: 0:08, Marcar · 1 y la transcripción de la clase debajo](foto:grabar-reunion/008)
 5. **Elegir con qué se oye**: en **Ajustes › Voz › Motor de voz** eliges el motor y los idiomas. El recomendado para tu teléfono viene puesto.
 
 ## Notas de voz
@@ -48,7 +53,7 @@ Lo que se dice aparece escrito en una franja de dos líneas encima de todo, en e
 - **Lo que suena en PinDesk**: un vídeo o un audio que estés reproduciendo en la app.
 - **Otras apps**: Android te pide permiso para capturar el sonido. Solo se oye el audio, y algunas apps no lo dejan.
 
-Para que salgan encima de otras apps hace falta el permiso **Mostrar sobre otras apps**. (captura: subtítulos en vivo sobre un vídeo)
+Para que salgan encima de otras apps hace falta el permiso **Mostrar sobre otras apps**.
 
 ## Leer en voz alta
 
@@ -58,7 +63,7 @@ De fábrica lee con las voces del teléfono, sin conexión. En las opciones de l
 
 ## Teleprónter
 
-El clip › **Teleprónter**. Elige **Qué texto se va a leer** (**Escribir o pegar el texto**, **Notas del proyecto** o **Notas del chat**), ajusta la **Velocidad** (**Más lento** / **Más rápido**) y toca **Ensayar** para ver cómo baja. **Grabar** empieza tras una cuenta atrás de tres; al **Terminar**, la grabación queda en el chat con el texto por minutos. (vídeo: el texto bajando mientras se graba, 8–10 s)
+El clip › **Teleprónter**. Elige **Qué texto se va a leer** (**Escribir o pegar el texto**, **Notas del proyecto** o **Notas del chat**), ajusta la **Velocidad** (**Más lento** / **Más rápido**) y toca **Ensayar** para ver cómo baja. **Grabar** empieza tras una cuenta atrás de tres; al **Terminar**, la grabación queda en el chat con el texto por minutos.
 
 ## Pronunciar
 
@@ -95,6 +100,6 @@ Las notas de voz, las grabaciones, pasar a texto (una vez bajado el modelo), los
 
 Los audios, las capturas y las transcripciones se quedan en tu teléfono y en tus aparatos sincronizados. Pasar a texto con Vosk, Whisper, Qwen3-ASR o Google se hace dentro del teléfono. Solo salen datos si usas la nube: en la llamada con IA, el audio de cada frase que dices; con las voces de Microsoft, el texto que se lee; y si añades tu propia clave de un servicio de voz, lo que se dicta va a ese servicio.
 
-## Cómo funciona por dentro
-
+::: plegado Cómo funciona por dentro
 Las grabaciones se guardan como audio comprimido en el chat, y las capturas o fotos llevan anotado el segundo en que se hicieron, para colocarlas en su sitio. Pasar a texto se hace en una cola de fondo: un modelo de reconocimiento de voz corre en el procesador del teléfono y escribe el texto con sus tiempos. Los subtítulos usan un modelo pequeño y rápido que va escribiendo mientras oye. La lectura en voz alta manda el texto párrafo a párrafo a la voz del teléfono (o a la de Microsoft) y pide el audio como cualquier reproductor.
+:::

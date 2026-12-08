@@ -1,84 +1,68 @@
 # Tareas y recordatorios
 
-Apunta tareas escribiendo como hablas, ordénalas en listas y Kanban, y haz que PinDesk te avise o te llame a su hora.
+Apunta tareas escribiendo como hablas, ordénalas en listas y haz que PinDesk te avise a su hora.
 
-## Para qué sirve
+```escena tareas-recordatorio
+alt: Se escribe «Renovar el DNI», se mantiene pulsado Enviar, se elige Recordatorio, se giran las ruedas hasta Mañana 09:00 y se toca «Recordar mañana a las 09:00»; la tarea aparece con su hora y después en Programadas, en el apartado Mañana.
+pie: Mantén pulsado **Enviar** y elige el día y la hora con las ruedas.
+```
 
-Para no olvidar nada: lo que tienes que hacer hoy, las entregas de la semana, los materiales de la obra. Las tareas viven en listas dentro de tus chats, y la pantalla **Tareas** las junta todas. Un recordatorio puede ser una tarjeta que vibra, una llamada o un aviso escalonado.
+::: situacion
+El lunes te acuerdas de que tienes que renovar el DNI: lo escribes, mantienes pulsado Enviar, eliges «mañana a las 9» y te olvidas hasta que suene.
+:::
 
-## Cómo se usa
+## Apuntar una tarea
 
-1. Toca el mosaico **Tareas** en Funciones (o el atajo **Tarea** del icono de la app). (captura: la pantalla Tareas con varias listas y una tarea con su hora)
-2. Escribe en **Nueva tarea…** y pulsa Intro. Va al **Inbox**; desde ahí la pasas a su lista con **Mover a…**.
-3. Escribe la fecha como la dirías: «pedir cemento mañana a las 10», «entrega viernes 15:30», «examen el 20 a las 9». PinDesk reconoce la hora y te la recuerda. (vídeo: escribir «llamar al proveedor mañana a las 9 !» y ver la hora y la urgencia reconocidas, 6–8 s)
-4. Marca una tarea como hecha tocando su casilla. Las hechas se pliegan abajo (**Hechas (N)**); **Deshacer** la devuelve.
-5. Toca **Más** en una tarea para **Mover a…**, **Recordar…**, **Otra hora…**, **No recordar** o **Quitar**.
+1. Abre **Tareas** (en Funciones o el atajo **Tarea** del icono). Arriba, **Kanban** y **Horario**. ![Las listas Casa, Trabajo y Universidad en columnas](foto:tareas-kanban/001)
+2. Desliza de lado para ir a la lista que quieras: el campo de arriba cambia a «Añadir a «Universidad»…».
+3. Escribe y toca **Enviar**. Si escribes la hora («mañana a las 10», «viernes 15:30»), PinDesk la reconoce. ![La tarea «Entregar la memoria de prácticas» añadida a Universidad](foto:tareas-kanban/040)
+4. Marca la casilla cuando la hagas. Las hechas se pliegan abajo en **Hechas (N)**.
 
-## Escribir tareas con inteligencia
+```escena tareas-kanban
+alt: El tablero de Tareas se desliza de la lista Casa a Trabajo y a Universidad; se escribe «Entregar la memoria de prácticas» en el campo «Añadir a «Universidad»…» y se toca Enviar; la tarea aparece arriba de la lista.
+pie: Desliza entre listas y apunta en la que estás.
+```
 
-| Escribes | PinDesk entiende |
-|---|---|
-| «mañana a las 10», «18/10 17:00», «viernes 15:30» | Fecha y hora del recordatorio |
-| «urgente», «importante» o «!» | Urgente |
-| «muy urgente», «prioridad máxima» o «!!» | Muy urgente |
-| #obra, #examen (en cualquier sitio) | Etiquetas, que salen aparte como chapitas |
+## Que te avise a una hora
 
-## Vistas
+1. Escribe la tarea y **mantén pulsado Enviar**. Elige **Recordatorio (notificación)** o **Llamada**.
+2. Toca un atajo (**En 5 min**, **En 10 min**, **En 15 min**…) o gira las ruedas de día, hora y minutos. ![La hoja «Poner un recordatorio» con las ruedas en Mañana 09:00](foto:tareas-recordatorio/080)
+3. Toca **Recordar…**. La tarea enseña su hora y su forma de aviso. ![La tarea «Renovar el DNI» con «mañana 09:00» en la lista Casa](foto:tareas-recordatorio/082)
+4. Toca la campana de arriba para ver todo lo que va a sonar: **Programadas**, por días. ![Programadas: Hoy, Mañana y viernes, con Cambiar la hora y Quitar el aviso en cada una](foto:tareas-recordatorio/084)
 
-Arriba tienes **Kanban** y **Horario**, y la campana de **Recordatorios**.
-
-- **Lista**: todas las tareas de todos tus chats, agrupadas por lista.
-- **Kanban**: cada lista es una columna. Arrastra una tarjeta a otra columna para pasarla a esa lista («Suelta aquí una tarea para pasarla a esta lista»).
-- **Horario**: tu semana de clases. Ver [Horario](horario.md).
-- **Buscar… («hoy», «ayer»)**: busca en el texto de cada tarea y en el nombre de su lista y de su chat, sin mirar tildes.
+Si la hora elegida ya pasó, te lo dice: «Esa hora ya pasó: elige otra». En cada aviso de **Programadas** puedes **Cambiar la hora** o **Quitar el aviso**; debajo, **Más avisos y ajustes**.
 
 ## Subtareas
 
-Dentro de una tarea: **Añadir subtarea**, **Subir**, **Bajar**, **Quitar subtarea**. La tarea enseña cuántas lleva hechas.
+```escena tareas-subtareas
+alt: En la lista Universidad se toca la tarea «Práctica 4 de Estructuras»; arriba aparece el chip «Subtarea de «Práctica 4 de Estructuras»» y se escriben dos subtareas, «Cálculo de la viga continua» y «Planos de armado», que quedan debajo de la tarea con el contador 1/3.
+pie: Toca una tarea y lo que escribas entra como subtarea suya.
+```
 
-## Listas en los chats
+1. Toca el texto de una tarea. Arriba aparece «Subtarea de «…»…».
+2. Escribe y toca **Enviar**: la subtarea entra debajo, y la tarea cuenta cuántas lleva hechas.
+3. Toca la **×** del chip para volver a apuntar tareas normales.
 
-En un chat, el clip › **Lista de tareas** crea una lista allí mismo. Las tareas de un **chat compartido** se ven con quién las apuntó y se sincronizan con los demás.
+## Escribir como hablas
 
-## Recordatorios
-
-Toca la campana en Tareas. La pantalla **Recordatorios** enseña los **Próximos** y te deja crear:
-
-- **Recordatorio de llamada**: mantén pulsado, di tu recado y elige cuándo te llama (**En 10 min**, **Esta tarde (18:00)**, **Mañana 8:00** o **Fecha y hora…**). A la hora, PinDesk te llama y oyes tu propio recado.
-- **Tarea con hora**: escribe «mañana a las 10» y te avisa.
-
-Si falta algún permiso para que el aviso llegue a tiempo, la pantalla te lo dice y te deja **Permitir**: alarmas exactas, pantalla completa, batería y notificaciones. Cuando todo está bien: «Todo listo: tus recordatorios sonarán a su hora».
-
-## Niveles de aviso
-
-Cada tarea con hora puede avisar de tres formas (toca **Nivel de aviso…**):
-
-| Nivel | Cómo avisa |
+| Escribes | PinDesk entiende |
 |---|---|
-| **Tarjeta y vibración** | Una tarjeta encima de todo que vibra sin sonido hasta que la veas. |
-| **Llamada** | Te llama directamente quien te avisa, y le puedes pedir algo. |
-| **Escalonado** | Tarjetas antes de la hora, cada vez vibrando más, y a la hora una llamada con sonido. |
+| «mañana a las 10», «18/10 17:00», «viernes 15:30» | Fecha y hora del aviso |
+| «urgente», «importante» o «!» | Urgente |
+| «muy urgente» o «!!» | Muy urgente |
+| #obra, #examen | Etiquetas, en chapitas aparte |
 
-El nivel de fábrica, los avisos previos del escalonado y si la llamada final suena aunque esté «No molestar» se eligen en **Ajustes › Pinear › Avisos de las tareas**.
+## Más cosas que hace
 
-La tarjeta de aviso aparece encima de lo que estés viendo: puedes **Marcar como hecha**, **Achicar** o dejarla a un lado. Para que salga como ventana flotante hace falta el permiso **Mostrar sobre otras apps**; sin él llega como notificación.
+| Quieres | Haz esto |
+|---|---|
+| Mover, recordar o quitar una tarea | **⋮** de la tarea: **Añadir subtarea**, **Mover a…**, **Recordar…**, **Llamarme…**, **Nivel de aviso…**, **No recordar**, **Quitar** |
+| Buscar | La lupa: **Buscar… («hoy», «ayer»)**, sin mirar tildes |
+| Ver tu semana de clases | **Horario**, arriba. Ver [Horario](horario.md). |
+| Una lista dentro de un chat | En el chat, el clip › **Lista de tareas** |
 
-## Llamada secreta
+Las tareas, los avisos y las llamadas con tu propio recado funcionan sin conexión. Tus tareas viajan solo a tus aparatos y, si la lista es de un chat compartido, a las personas de ese chat.
 
-En un chat, mantén pulsada una nota de voz y toca **Llamada secreta**: a la hora elegida suena como una llamada y oyes tu recado por el auricular, como si fuera una llamada normal.
-
-## Exportar
-
-Una lista se puede compartir como página con lo pendiente y lo hecho, con sus fechas.
-
-## Sin internet
-
-Las tareas, los recordatorios, las tarjetas y las llamadas con tu propio recado funcionan sin conexión. Una llamada en la que hablas con la IA necesita internet (o el reconocedor de voz del teléfono) y el asistente configurado.
-
-## Privacidad
-
-Tus tareas se guardan en el teléfono como texto y viajan solo a tus aparatos y, si es una lista de un chat compartido, a las personas de ese chat.
-
-## Cómo funciona por dentro
-
-Cada lista es un documento de texto con casillas; la hora, la urgencia y las etiquetas van escritas dentro del propio texto, así se ven igual en el PC y en el teléfono. Las alarmas se programan con el sistema de alarmas de Android y se vuelven a poner al reiniciar el teléfono. Con el permiso de alarmas exactas suenan en punto; sin él, Android puede retrasarlas unos minutos.
+::: plegado Cómo funciona por dentro
+Cada lista es un documento de texto con casillas; la hora, la urgencia y las etiquetas van escritas dentro del propio texto, así se ven igual en el PC y en el teléfono. Los avisos se programan con el sistema de alarmas de Android y se vuelven a poner al reiniciar el teléfono. Con el permiso de alarmas exactas suenan en punto; sin él, Android puede retrasarlos unos minutos. Si falta algún permiso, **Más avisos y ajustes** te deja concederlo. El nivel de aviso (tarjeta y vibración, llamada o escalonado) se elige por tarea con **Nivel de aviso…** y el de fábrica en **Ajustes › Pinear › Avisos de las tareas**.
+:::

@@ -2,18 +2,32 @@
 
 El chat es donde se guarda todo en PinDesk: notas, fotos, voz, documentos, dibujos y tareas.
 
-## Para qué sirve
+```escena chats
+alt: En la lista de chats se abre «Reforma Calle Olmo 12», con una lista de la compra de obra, un mensaje fijado y un cuaderno con un PDF; se escribe «El electricista viene el lunes a las 8» y se toca Mandar.
+pie: Un chat por obra, asignatura o tema: notas, fotos, archivos y tareas juntos.
+```
 
-En vez de decidir carpetas antes de guardar algo, lo mandas a un chat contigo mismo, como harías en una app de mensajería. Luego lo encuentras por cuándo fue o por el buscador. **Mensajes guardados** es tu chat personal de siempre; cada chat que crees hace además de **proyecto**, con sus hojas, planos y notas.
+::: situacion
+Llevas la reforma de un piso: en el chat «Reforma Calle Olmo 12» guardas las medidas de la cocina, el PDF del presupuesto y la lista de materiales, y lo encuentras todo en un sitio.
+:::
 
 ## Cómo se usa
 
 1. En la pantalla principal, toca **Mensajes guardados** o cualquier otro chat.
-2. Escribe en **Escribe algo…** y toca **Mandar**. (captura: un chat con una nota, una foto y un PDF)
-3. Toca el clip (**Adjuntar**) para añadir una foto, un archivo, un lienzo, una lista de tareas y mucho más. Arriba de la hoja hay un buscador: escribe «pdf» o «dibujo» y te sale lo que buscas. (vídeo: tocar el clip, elegir Archivo y mandar un PDF al chat, 6–8 s)
+2. Escribe en **Escribe algo…** y toca **Mandar**. ![El chat de la reforma con el mensaje «El electricista viene el lunes a las 8» recién mandado](foto:chats/016)
+3. Toca el clip (**Adjuntar**) para añadir una foto, un archivo, un lienzo, una lista de tareas y mucho más. Arriba de la hoja hay un buscador: escribe «pdf» o «dibujo» y te sale lo que buscas.
 4. Para grabar una nota de voz, **mantén pulsado el micrófono** y habla. Suelta para mandarla; desliza a la izquierda para cancelar; desliza hacia arriba para dejarla grabando sola y luego **toca el micro para mandar**.
 5. Mantén pulsado un mensaje para ver todo lo que puedes hacer con él.
 6. Toca el título del chat para abrir su **ficha**, con todo lo del chat ordenado por tipo.
+
+## Buscar en todos tus chats
+
+```escena chats-buscar
+alt: En la lista de chats se toca la lupa, se escribe «fontanero» y sale el mensaje «Mañana viene el fontanero a las 9…» del chat Reforma Calle Olmo 12, con la palabra resaltada.
+pie: Una palabra y sale el mensaje, con su chat y su fecha.
+```
+
+Toca la lupa de la pantalla principal y escribe. Debajo filtras por **Todo**, **Fotos**, **Vídeos** o **Archivos**; toca un resultado para ir a ese mensaje.
 
 ## Qué se puede adjuntar (el clip)
 
@@ -74,6 +88,6 @@ Los chats funcionan enteros sin conexión. Solo necesitan red los chats comparti
 
 Tus chats se guardan como archivos en tu teléfono. No hay servidor de chats: entre tus aparatos viajan directamente por tu Wi‑Fi, cifrados.
 
-## Cómo funciona por dentro
-
+::: plegado Cómo funciona por dentro
 Cada chat es una carpeta con sus mensajes en orden y sus archivos al lado. Cada mensaje lleva un código único, el aparato que lo creó y su hora, para que la sincronización sepa qué es nuevo y qué ya estaba. Las anotaciones que haces sobre un documento del chat se guardan aparte y viajan con él.
+:::

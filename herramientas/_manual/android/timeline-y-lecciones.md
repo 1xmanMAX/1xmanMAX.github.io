@@ -2,22 +2,27 @@
 
 Apunta tu día minuto a minuto y guarda lo que aprendes de cada error para repasarlo.
 
-## Para qué sirve
+```escena timeline
+alt: El Timeline del martes 8 de diciembre con Motivado a las 7:40, «Llegué al campus en el bus de las 8:15», la clase de Estructuras, Comiendo, «Quedé con Lucía para estudiar el jueves» y Cansado; se escribe «Entregué la práctica 4 a tiempo» y aparece en su hora.
+pie: Tu día minuto a minuto: escribe, habla, haz una foto o di cómo estás.
+```
 
-El **Timeline** es un diario rápido: qué estás haciendo, una foto, una nota de voz o cómo te sientes, con su hora. Las **lecciones** son lo que aprendiste de algo que salió mal, para que no se repita: PinDesk te las recuerda cuando toca y te ayuda a repasarlas.
+::: situacion
+El viernes no recuerdas qué hiciste el martes: abres el Timeline y ahí está, con la hora de cada cosa y cómo te sentías.
+:::
 
 ## Cómo se usa
 
 ### Timeline
 
-1. Toca el mosaico **Timeline** en Funciones. Arriba verás «Tu día minuto a minuto». (captura: el Timeline con una nota, una foto y un estado de ánimo)
+1. Toca el mosaico **Timeline** en Funciones. Arriba verás «Tu día minuto a minuto».
 2. Elige el modo abajo: **Escribir**, **Hablar**, **Cámara** o **Estado de ánimo**.
-3. Escribe en **¿Qué estás haciendo?** y toca **Enviar**. Con **Hablar**, mantén pulsado para grabar (desliza a la izquierda para cancelar): la nota se pasa a texto sola. Con **Cámara**, toca para una foto y mantén para un vídeo, o **Adjuntar de la galería**. (vídeo: apuntar una nota hablando y elegir un estado de ánimo, 8–10 s)
+3. Escribe en **¿Qué estás haciendo?** y toca **Enviar**. Con **Hablar**, mantén pulsado para grabar (desliza a la izquierda para cancelar): la nota se pasa a texto sola. Con **Cámara**, toca para una foto y mantén para un vídeo, o **Adjuntar de la galería**.
 4. En **¿Cómo estás?** elige tu estado: **Feliz**, **Motivado**, **Concentrado**, **Estudiando**, **Trabajando**, **Cansado**, **Estresado**…
 
 ### Lecciones
 
-1. Toca la bombilla (**Lección**) en el menú de la bola flotante, el atajo **Lección** del icono, o **Hacer lección** en el menú de un mensaje. (captura: una lección nueva con Qué pasó, Por qué y La próxima vez)
+1. Toca la bombilla (**Lección**) en el menú de la bola flotante, el atajo **Lección** del icono, o **Hacer lección** en el menú de un mensaje.
 2. Escribe o dicta qué aprendiste. Con **Dictar**, cuéntalo de corrido: «pasó que…, porque…, la próxima vez…». PinDesk lo reparte en **Qué pasó**, **Por qué** y **La próxima vez**, y le propone etiquetas.
 3. Elige el área (**Construcción**, **Estudio**, **Trabajo**, **Vida diaria**) y la gravedad (**Leve**, **Importante**, **Grave**) si quieres; solo el título es obligatorio.
 4. Añade una foto o un audio si ayuda, y guarda: «💡 Lección guardada».
@@ -42,6 +47,6 @@ El Timeline y las lecciones funcionan sin conexión, incluido pasar la voz a tex
 
 Todo se guarda en tu teléfono. Las lecciones de un proyecto viajan con su chat a tus otros aparatos.
 
-## Cómo funciona por dentro
-
+::: plegado Cómo funciona por dentro
 Cada entrada del Timeline es un mensaje con su hora. Cada lección es un pequeño archivo que un mensaje del chat señala, así viaja con la sincronización sin cambiar nada más. El repaso usa cajas: cada acierto pasa la lección a una caja que se repasa con más días de separación, y cada olvido la devuelve a la primera.
+:::

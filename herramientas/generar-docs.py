@@ -724,9 +724,6 @@ def lista(ctx, lineas, i):
             # La miniatura escrita al final del paso se pone delante (a un lado de la frase).
             cuerpo = m_fin.group(1) + cuerpo[:m_fin.start()]
         mini = cuerpo.startswith('<span class="foto-tel">')
-        if ordenada and ctx.tutorial and sangria == 0 and not mini:
-            if 'class="hueco video' not in cuerpo and '<video' not in cuerpo:
-                cuerpo += marcador('vídeo', 'Vídeo de este paso')
         if mini:
             # Paso con su miniatura: la foto a un lado y la frase al otro.
             fin = cuerpo.index('</span>', cuerpo.rindex('<img')) + len('</span>')

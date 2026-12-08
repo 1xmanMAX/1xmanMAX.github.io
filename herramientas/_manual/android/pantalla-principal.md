@@ -2,15 +2,17 @@
 
 Qué hay en la primera pantalla de PinDesk y para qué sirve cada botón.
 
-## Para qué sirve
+![La pantalla principal con el interruptor Chat · Funciones, los botones de buscar y ajustes, y la lista de chats](foto:chats/001)
 
-La pantalla principal es la puerta a todo: tus chats (donde se guarda lo que apuntas), la rejilla de **Funciones** (las herramientas de PinDesk) y, si lo eliges, la lista de **Archivos**. Arriba están los botones de buscar, ajustes, cuenta y sincronizar.
+::: situacion
+Abres PinDesk y ves tus chats de siempre; un toque en **Funciones** y tienes Tareas, Horario o Capturas a mano.
+:::
 
 ## Cómo se usa
 
-1. Abre PinDesk. Arriba a la izquierda ves el interruptor **Chat · Funciones**. (captura: la pantalla principal con el interruptor Chat · Funciones y los botones de la cabecera)
+1. Abre PinDesk. Arriba a la izquierda ves el interruptor **Chat · Funciones**.
 2. Con **Chat** puesto ves la lista de chats. Toca uno para abrirlo.
-3. Toca **Funciones** para ver la rejilla de herramientas. Se queda puesta como una pestaña hasta que vuelvas a **Chat**. (vídeo: pasar de Chat a Funciones y abrir Tareas desde su mosaico, 6–8 s)
+3. Toca **Funciones** para ver la rejilla de herramientas. Se queda puesta como una pestaña hasta que vuelvas a **Chat**.
 4. Para crear un chat, toca el botón redondo **«+»** (**Chat nuevo**) de abajo y elige el tipo.
 5. Mantén pulsado un chat de la lista para ver sus acciones (cambiar el nombre, la foto, copias de seguridad, borrar…).
 
@@ -86,6 +88,6 @@ Toda la pantalla funciona sin conexión. Lo único que necesita red es comprobar
 
 La lista y el buscador miran solo lo que hay en tu teléfono. Buscar no manda nada fuera.
 
-## Cómo funciona por dentro
-
+::: plegado Cómo funciona por dentro
 La pantalla principal decide qué partes enseña (Chat, Archivos, Funciones) según las funciones que tengas activas y la pantalla que elegiste al abrir. Cada chat es una carpeta de archivos en el teléfono, con sus mensajes en orden de llegada. El buscador recorre esos mensajes con un índice en memoria y compara sin tener en cuenta las tildes.
+:::

@@ -2,16 +2,18 @@
 
 Recorta cualquier parte de la pantalla, anótala, cópiala o déjala fija encima de otras apps.
 
-## Para qué sirve
+![El menú de la bola flotante: el primer botón, recortar, captura la pantalla](foto:bola-flotante/002)
 
-Para guardar al momento lo que ves en cualquier app (un dato, un mapa, un horario, un error), sin pasar por la galería ni por otra app de edición. La captura se puede convertir en un pin flotante, anotar con el lápiz, copiar, compartir o leer su texto.
+::: situacion
+Ves en una web el horario del autobús: doble toque en la bola, recortas la tabla y la dejas fijada encima mientras escribes a quien vas a ver.
+:::
 
 ## Cómo se usa
 
 1. Ten la bola flotante en pantalla (ver [Pines y bola flotante](pines-y-bola-flotante.md)).
 2. Toca dos veces seguidas la bola. También puedes tocarla una vez y pulsar el botón de recortar del menú, usar el botón **PinDesk** de los ajustes rápidos o el atajo **Capturar** del icono de la app.
-3. La primera vez, Android pregunta si dejas a PinDesk capturar la pantalla. Acepta. (captura: el diálogo de Android para permitir la captura de pantalla)
-4. Arrastra el dedo para recortar la zona que quieres, o toca una vez para quedarte con la pantalla entera. (vídeo: doble toque en la bola, recortar una zona y pulsar Pin, 6–8 s)
+3. La primera vez, Android pregunta si dejas a PinDesk capturar la pantalla. Acepta.
+4. Arrastra el dedo para recortar la zona que quieres, o toca una vez para quedarte con la pantalla entera.
 5. En la barra que aparece, elige qué hacer:
    - **Pin**: la deja flotando encima de todo, en el mismo sitio.
    - **Anotar**: dibuja encima antes de decidir.
@@ -19,7 +21,7 @@ Para guardar al momento lo que ves en cualquier app (un dato, un mapa, un horari
    - **Copiar**: la copia al portapapeles para pegarla en otra app.
    - **Leer el texto**: reconoce el texto de la imagen y lo copia (solo si tienes el lector de texto descargado).
    - **Compartir**: la manda a otra app o a un chat de PinDesk.
-   - **Cerrar**: la descarta. (captura: la barra de la captura con Pin, Anotar, Captura larga, Copiar, Compartir y Cerrar)
+   - **Cerrar**: la descarta.
 
 ## Captura larga
 
@@ -44,10 +46,18 @@ En **Ajustes › Capturar › Leer texto (OCR)** puedes descargar **Indra** (26 
 
 ## La galería de capturas
 
-Toca el mosaico **Capturas** en Funciones (o el atajo **Capturas** del icono). Verás todas tus capturas, la más nueva primero, agrupadas por día. (captura: la galería de capturas con los filtros arriba y los colores de caducidad)
+Toca el mosaico **Capturas** en Funciones (o el atajo **Capturas** del icono). Verás todas tus capturas, la más nueva primero, agrupadas por día.
+
+```escena capturas-galeria
+alt: En la galería de Capturas se escribe «luz» en el buscador y queda solo la captura de la factura; se abre, se amplía con doble toque y se toca Texto: sale «Texto extraído» con el importe y la fecha, y el botón «Copiar texto».
+pie: Busca por lo que pone dentro de la captura, ábrela y copia su texto.
+```
+
+1. Escribe en **Buscar por nombre, fecha o texto**: encuentra también lo que pone dentro de la captura. ![La galería filtrada por «luz», con la captura de la factura](foto:capturas-galeria/006)
+2. Tócala para abrirla. Doble toque para ampliar; desliza de lado para pasar a la siguiente. ![La factura de la luz abierta en el visor, con Compartir, Editar, Texto y Eliminar abajo](foto:capturas-galeria/008)
+3. Toca **Texto** para ver el **Texto extraído** y **Copiar texto**. ![La hoja «Texto extraído» con el texto de la factura y el botón Copiar texto](foto:capturas-galeria/014)
 
 - Filtros arriba con su número: **Todas**, **Hoy**, **Esta semana**, **Conservadas**, **Se borran pronto** y, si hay, GIF y vídeos.
-- Un buscador por nombre y fecha.
 - **Elegir todo el día** para seleccionar las de un día de golpe; mantén pulsada una para elegir varias.
 - **Conservar** una captura para que no se borre sola, o **Dar 7 días más**.
 - El color de cada una avisa de cuánto le queda: gris, naranja (2–3 días), rojo (hoy o mañana) y verde si está conservada.
@@ -71,6 +81,6 @@ Capturar, anotar, copiar y pinear funcionan sin conexión. Leer el texto tambié
 
 Las capturas y su texto se quedan en tu teléfono. El reconocimiento de texto se hace en el aparato; no se manda la imagen a ningún sitio.
 
-## Cómo funciona por dentro
-
+::: plegado Cómo funciona por dentro
 PinDesk usa la función de proyección de pantalla de Android, la misma que usan las apps de grabar la pantalla. En modo rápido mantiene esa sesión abierta para que cada captura sea instantánea; en modo discreto la abre y la cierra cada vez. La captura larga compara cada fotograma con el anterior para saber cuánto has desplazado y los une sin costuras.
+:::
