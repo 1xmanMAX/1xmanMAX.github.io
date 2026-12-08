@@ -213,13 +213,14 @@ RE_CALLOUT = re.compile(r'^\[!(TIP|NOTE|WARNING|IMPORTANT|CAUTION|INFO)\]\s*', r
 RE_NEGRITA_CALLOUT = re.compile(r'^\*\*(Consejo|Nota|Importante|Atención|Atencion|Cuidado|Aviso|Truco|Ojo)(:?)\*\*:?\s*', re.I)
 TIPOS = {'tip': 'consejo', 'consejo': 'consejo', 'truco': 'consejo', 'note': 'nota', 'nota': 'nota', 'info': 'nota',
          'warning': 'aviso', 'caution': 'aviso', 'aviso': 'aviso', 'atención': 'aviso', 'atencion': 'aviso', 'cuidado': 'aviso',
-         'ojo': 'aviso', 'important': 'importante', 'importante': 'importante'}
-TITULOS = {'consejo': 'Consejo', 'nota': 'Nota', 'aviso': 'Atención', 'importante': 'Importante'}
+         'ojo': 'aviso', 'important': 'importante', 'importante': 'importante', 'situacion': 'situacion'}
+TITULOS = {'consejo': 'Consejo', 'nota': 'Nota', 'aviso': 'Atención', 'importante': 'Importante', 'situacion': 'Situación real'}
 ICONOS_AVISO = {
     'consejo': '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
     'nota': '<circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/>',
     'aviso': '<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/>',
     'importante': '<path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>',
+    'situacion': '<circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/>',
 }
 
 
@@ -245,6 +246,7 @@ class Pagina:
         self.toc = []
         self.tutorial = nombre == 'tutorial-rapido.md'
         self.diagramas = []
+        self.escenas = []
 
     def id_unico(self, texto):
         base = slug(texto)
@@ -254,6 +256,107 @@ class Pagina:
             i += 1
         self.ids.add(s)
         return s
+
+
+MEDIOS = os.path.join(RAIZ, 'pindesk', 'medios')
+_MANIFIESTO = None
+
+
+def manifiesto():
+    """pindesk/medios/medios.json: {ruta relativa a medios/: [ancho, alto]} (lo escribe el procesado de las capturas)."""
+    global _MANIFIESTO
+    if _MANIFIESTO is None:
+        ruta = os.path.join(MEDIOS, 'medios.json')
+        _MANIFIESTO = json.loads(leer(ruta)) if os.path.isfile(ruta) else {}
+    return _MANIFIESTO
+
+
+def medio_tema(ctx, relativa):
+    """La ruta (desde la página) de un medio de pindesk/medios/ y sus medidas, o None si no existe."""
+    if not os.path.isfile(os.path.join(MEDIOS, relativa)):
+        return None
+    return '../../medios/' + relativa, manifiesto().get(relativa)
+
+
+def foto_tema(ctx, spec, alt):
+    """`foto:<escena>/<NNN>`: la captura con marco de teléfono, de día y de noche (se ve la del tema elegido)."""
+    escena, _, num = spec.partition('/')
+    plat = ctx.plat or 'android'
+    partes = []
+    for tema in ('dia', 'noche'):
+        m = medio_tema(ctx, '%s/%s/%s-%s-%s.webp' % (plat, escena, escena, num, tema))
+        if m:
+            src, medidas = m
+            wh = ' width="%d" height="%d"' % tuple(medidas) if medidas else ''
+            partes.append('<img class="tema-%s" src="%s" alt="%s"%s loading="lazy" decoding="async">' % (tema, esc(src), esc(alt), wh))
+    if not partes:
+        aviso('%s/%s: captura que no existe: %s' % (ctx.plat, ctx.nombre, spec))
+        return marcador('captura', alt or spec)
+    if len(partes) == 1:
+        partes[0] = re.sub(r' class="tema-\w+"', '', partes[0])
+    return '<span class="foto-tel">%s</span>' % ''.join(partes)
+
+
+def escena_video(ctx, nombre, cuerpo):
+    """Bloque ```escena <nombre>```: el vídeo corto de la escena dentro de un teléfono (marco en CSS), con póster.
+    Líneas del cuerpo: `alt: …` (lo que se ve, para lectores de pantalla) y `pie: …` (el pie, opcional)."""
+    datos = {}
+    for l in cuerpo:
+        k, _, v = l.partition(':')
+        if v:
+            datos[k.strip().lower()] = v.strip()
+    plat = ctx.plat or 'android'
+    base = '%s/%s/%s' % (plat, nombre, nombre)
+    dia = {ext: medio_tema(ctx, '%s-dia.%s' % (base, ext)) for ext in ('webm', 'mp4')}
+    noche = {ext: medio_tema(ctx, '%s-noche.%s' % (base, ext)) for ext in ('webm', 'mp4')}
+    poster = medio_tema(ctx, '%s-dia-poster.webp' % base)
+    poster_n = medio_tema(ctx, '%s-noche-poster.webp' % base)
+    if not dia['mp4'] or not poster:
+        aviso('%s/%s: escena sin vídeo: %s' % (ctx.plat, ctx.nombre, nombre))
+        return marcador('vídeo', datos.get('alt', nombre))
+    medidas = poster[1] or [432, 936]
+    alt = datos.get('alt', '')
+    fuentes = ''
+    for ext, tipo in (('webm', 'video/webm'), ('mp4', 'video/mp4')):
+        if dia[ext]:
+            fuentes += '<source src="%s" type="%s"%s>' % (esc(dia[ext][0]), tipo, ' data-noche="%s"' % esc(noche[ext][0]) if noche[ext] else '')
+    pie = datos.get('pie')
+    ctx.escenas.append(nombre)
+    return ('<figure class="escena"><div class="telefono"><video autoplay muted loop playsinline preload="metadata" width="%d" height="%d" '
+            'poster="%s"%s aria-label="%s">%s</video></div>%s</figure>') % (
+        medidas[0], medidas[1], esc(poster[0]), ' data-poster-noche="%s"' % esc(poster_n[0]) if poster_n else '', esc(alt), fuentes,
+        '<figcaption>%s</figcaption>' % en_linea(ctx, pie) if pie else '')
+
+
+def en_accion(plat, prefijo_medios, prefijo_paginas, nivel=2):
+    """«Mírala en acción»: los vídeos destacados de herramientas/_manual/<plat>/en-accion.json
+    ([{"escena", "titulo", "texto", "pagina"}]), cada uno con su página. '' si no hay."""
+    ruta = os.path.join(MANUAL, plat, 'en-accion.json')
+    if not os.path.isfile(ruta):
+        return ''
+    items = []
+    for e in json.loads(leer(ruta)):
+        base = '%s/%s/%s' % (plat, e['escena'], e['escena'])
+        if not os.path.isfile(os.path.join(MEDIOS, base + '-dia.mp4')):
+            aviso('%s/en-accion.json: escena sin vídeo: %s' % (plat, e['escena']))
+            continue
+        med = manifiesto().get(base + '-dia-poster.webp') or [432, 936]
+        fuentes = ''
+        for ext, tipo in (('webm', 'video/webm'), ('mp4', 'video/mp4')):
+            if os.path.isfile(os.path.join(MEDIOS, '%s-dia.%s' % (base, ext))):
+                noche = '%s-noche.%s' % (base, ext)
+                fuentes += '<source src="%s%s-dia.%s" type="%s"%s>' % (prefijo_medios, base, ext, tipo,
+                                                                       ' data-noche="%s%s"' % (prefijo_medios, noche) if os.path.isfile(os.path.join(MEDIOS, noche)) else '')
+        pn = base + '-noche-poster.webp'
+        items.append('<li><a href="%s%s"><span class="telefono"><video autoplay muted loop playsinline preload="metadata" width="%d" height="%d" poster="%s%s-dia-poster.webp"%s aria-hidden="true" tabindex="-1">%s</video></span>'
+                     '<strong>%s</strong><span>%s</span></a></li>' % (
+                         prefijo_paginas, esc(e['pagina'].replace('.md', '.html')), med[0], med[1], prefijo_medios, base,
+                         ' data-poster-noche="%s%s"' % (prefijo_medios, pn) if os.path.isfile(os.path.join(MEDIOS, pn)) else '',
+                         fuentes, esc(e['titulo']), esc(e['texto'])))
+    if not items:
+        return ''
+    return ('<section class="en-accion" aria-labelledby="en-accion-t"><h%d id="en-accion-t">Mírala en acción</h%d>'
+            '<p>Situaciones reales, grabadas en la app de Android con datos de ejemplo.</p><ul>%s</ul></section>') % (nivel, nivel, ''.join(items))
 
 
 def copiar_medio(ctx, ruta):
@@ -342,6 +445,8 @@ def en_linea(ctx, t):
 
     def imagen(m):
         alt, src = html.unescape(m.group(1)), html.unescape(m.group(2)).strip()
+        if src.startswith('foto:'):
+            return guardar(foto_tema(ctx, src[5:], alt))
         medio = copiar_medio(ctx, src)
         if medio is None:
             aviso('%s/%s: imagen rota %s' % (ctx.plat, ctx.nombre, src))
@@ -434,6 +539,8 @@ def bloques(ctx, lineas):
             i = j + 1
             if lang == 'diagrama':
                 out.append(diagrama(ctx, arg or ' '.join(x.strip() for x in cuerpo if x.strip())))
+            elif lang == 'escena':
+                out.append(escena_video(ctx, arg, cuerpo))
             elif lang in ('video', 'vídeo'):
                 out.append(video(ctx, arg or ' '.join(x.strip() for x in cuerpo if x.strip())))
             else:
@@ -441,12 +548,17 @@ def bloques(ctx, lineas):
             continue
         m = re.match(r'^\s*:::\s*(\w+)?\s*(.*)$', l)
         if m and m.group(1):
-            tipo = TIPOS.get(m.group(1).lower(), 'nota')
             j, cuerpo = i + 1, []
             while j < n and not re.match(r'^\s*:::\s*$', lineas[j]):
                 cuerpo.append(lineas[j])
                 j += 1
             i = j + 1
+            if m.group(1).lower() == 'plegado':
+                # Lo técnico, plegado: se abre si se quiere leer («Cómo funciona por dentro»).
+                titulo = m.group(2).strip() or 'Más detalles'
+                out.append('<details class="plegado"><summary>%s</summary><div class="plegado-in">%s</div></details>' % (esc(titulo), bloques(ctx, cuerpo)))
+                continue
+            tipo = TIPOS.get(m.group(1).lower(), 'nota')
             out.append(caja(tipo, m.group(2).strip() or TITULOS[tipo], bloques(ctx, cuerpo)))
             continue
         m = RE_TITULO.match(l)
@@ -604,12 +716,21 @@ def lista(ctx, lineas, i):
             cuerpo = cuerpo[3:-4]
         elif cuerpo.startswith('<p>') and '<p>' not in cuerpo[3:]:
             cuerpo = cuerpo[3:].replace('</p>', '', 1)
-        if ordenada and ctx.tutorial and sangria == 0:
+        mini = cuerpo.startswith('<span class="foto-tel">')
+        if ordenada and ctx.tutorial and sangria == 0 and not mini:
             if 'class="hueco video' not in cuerpo and '<video' not in cuerpo:
                 cuerpo += marcador('vídeo', 'Vídeo de este paso')
+        if mini:
+            # Paso con su miniatura: la foto a un lado y la frase al otro.
+            fin = cuerpo.index('</span>', cuerpo.rindex('<img')) + len('</span>')
+            cuerpo = '%s<span class="paso-txt">%s</span>' % (cuerpo[:fin], cuerpo[fin:].strip())
+            partes.append('<li class="con-mini">%s</li>' % cuerpo)
+            continue
         partes.append('<li>%s</li>' % cuerpo)
     if ordenada:
         clase = 'pasos linea' if ctx.tutorial and sangria == 0 else 'pasos'
+        if any('class="con-mini"' in x for x in partes):
+            clase += ' visuales'
         return i, '<ol class="%s"%s>%s</ol>' % (clase, ' start="%d" style="counter-reset:paso %d"' % (inicio, inicio - 1) if inicio != 1 else '', ''.join(partes))
     return i, '<ul>%s</ul>' % ''.join(partes)
 
@@ -967,7 +1088,7 @@ def generar():
                     '<h1>%s</h1>' % esc(titulo_plat) + ('<p class="subtitulo">%s</p>' % esc(intro) if intro else '') +
                     ('<p class="ejemplo">Manual de ejemplo: se sustituirá por el definitivo.</p>' if de_ejemplo else '') + aviso_apple(p['id']) +
                     '<figure class="portada">%s</figure>' % portada_svg(p['id'], 'indice', titulo_plat) +
-                    tut + '<div class="ind-secs">%s</div>' % ''.join(tarjetas) + '</article></main></div>\n' +
+                    tut + en_accion(p['id'], '../../medios/', '') + '<div class="ind-secs">%s</div>' % ''.join(tarjetas) + '</article></main></div>\n' +
                     pie(prefijo) + guiones(prefijo, '../') + '</body>\n</html>\n')
         escribir(os.path.join(dir_salida, 'index.html'), html_ind)
         urls_sitemap.insert(len(urls_sitemap) - len(orden), '/pindesk/docs/%s/' % p['id'])
@@ -984,7 +1105,7 @@ def generar():
                  '<body class="docs portada-man" data-raiz="">\n' + barra_superior('../', None, plataformas, []) +
                  '<main id="contenido" class="man-inicio wrap"><nav class="migas" aria-label="Ruta"><ol><li><a href="../index.html">PinDesk</a></li><li aria-current="page">Manual</li></ol></nav>'
                  '<h1>Manual de PinDesk</h1><p class="subtitulo">Elige tu aparato. Cada manual empieza con un tutorial rápido y sigue con guías paso a paso.</p>'
-                 '<ul class="plats-man">%s</ul>%s</main>\n' % (tarjetas, estado_html(todas)) + pie('../') + guiones('../', '') + '</body>\n</html>\n')
+                 '<ul class="plats-man">%s</ul>%s%s</main>\n' % (tarjetas, en_accion('android', '../medios/', 'android/'), estado_html(todas)) + pie('../') + guiones('../', '') + '</body>\n</html>\n')
     escribir(os.path.join(SALIDA, 'index.html'), html_home)
 
     escribir(os.path.join(SALIDA, 'busqueda.js'),
