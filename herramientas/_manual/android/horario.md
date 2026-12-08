@@ -2,7 +2,10 @@
 
 Tu semana de clases, con su aula, un aviso antes de cada una y los exámenes a la vista.
 
-![La semana en Horario: Estructuras II el lunes y el miércoles a las 8:00, Construcción a las 10:15 e Inglés técnico cada tarde a las 14:00, cada asignatura con su color](foto:horario/001)
+```escena horario
+alt: La semana con Estructuras II, Construcción e Inglés técnico; se toca «+ Asignatura», se escribe «Dibujo técnico @B-3», se toca Añadir y luego un hueco del viernes a mediodía, donde aparece la clase de Dibujo técnico.
+pie: El horario es tu semana de clases en colores. Creas una asignatura con su aula, tocas la semana donde va y PinDesk te avisa antes de cada clase.
+```
 
 ::: situacion
 Empieza el cuatrimestre: metes tus cuatro asignaturas en dos minutos y el lunes, unos minutos antes de las 8:00, el móvil te recuerda que toca Estructuras en el aula A-12.

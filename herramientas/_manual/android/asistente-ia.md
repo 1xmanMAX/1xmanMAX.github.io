@@ -4,7 +4,7 @@ Pregúntale lo que quieras, pídele un dibujo, una gráfica, un plano o un docum
 
 ```escena asistente
 alt: En la lista de chats se toca la píldora de abajo a la izquierda y se abre el panel del agente con «Dime qué hacer: abre las tareas, inserta una tabla, resume esta página» y el campo «Di algo…».
-pie: La píldora del agente está en todas las pantallas: un toque y le dices qué hacer.
+pie: El agente vive en una píldora en todas las pantallas. Le dices qué hacer («abre las tareas», «resume esta página») y lo hace tocando la app por ti.
 ```
 
 ::: situacion

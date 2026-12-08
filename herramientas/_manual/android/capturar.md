@@ -50,7 +50,7 @@ Toca el mosaico **Capturas** en Funciones (o el atajo **Capturas** del icono). V
 
 ```escena capturas-galeria
 alt: En la galería de Capturas se escribe «luz» en el buscador y queda solo la captura de la factura; se abre, se amplía con doble toque y se toca Texto: sale «Texto extraído» con el importe y la fecha, y el botón «Copiar texto».
-pie: Busca por lo que pone dentro de la captura, ábrela y copia su texto.
+pie: La galería busca también por el texto que hay dentro de cada captura. La abres, la amplías y copias su texto sin teclearlo.
 ```
 
 1. Escribe en **Buscar por nombre, fecha o texto**: encuentra también lo que pone dentro de la captura. ![La galería filtrada por «luz», con la captura de la factura](foto:capturas-galeria/006)
@@ -63,6 +63,11 @@ pie: Busca por lo que pone dentro de la captura, ábrela y copia su texto.
 - El color de cada una avisa de cuánto le queda: gris, naranja (2–3 días), rojo (hoy o mañana) y verde si está conservada.
 
 Las capturas se guardan en la carpeta **Pictures/PixPin** del teléfono, así que la galería del sistema también las ve. En **Ajustes › Capturar › Días hasta borrar** eliges cuántos días se quedan antes de irse a la papelera del teléfono (o **Nunca**).
+
+```escena capturas-visor
+alt: En el visor de capturas se desliza el dedo hacia la izquierda y pasa de una captura a la siguiente.
+pie: El visor: desliza de lado para pasar de una captura a otra, como en la galería del teléfono, y abajo tienes Compartir, Editar, Texto y Eliminar.
+```
 
 ## Formato al copiar
 

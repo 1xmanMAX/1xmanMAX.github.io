@@ -2,7 +2,10 @@
 
 Elige qué partes de PinDesk ves y con qué pantalla se abre la app.
 
-![Funciones que uso: atajos de un toque (Todo, Tareas y recordatorios, Abrir archivos, Estudio), Pantalla al abrir y un interruptor por función](foto:funciones-que-uso/001)
+```escena funciones-que-uso
+alt: Funciones que uso con sus atajos Todo, Tareas y recordatorios, Abrir archivos y Estudio; se toca «Tareas y recordatorios» y la pantalla al abrir pasa a Tareas, con Chats y mensajes apagado.
+pie: Elige qué partes de PinDesk ves. Un atajo deja solo lo que usas y hace que la app se abra directamente ahí; ocultar no borra nada.
+```
 
 ::: situacion
 Solo usas PinDesk para tus tareas: tocas **Tareas y recordatorios** y desde entonces la app se abre directamente en tu lista, sin chats a la vista.

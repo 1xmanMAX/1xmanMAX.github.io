@@ -4,7 +4,7 @@ Apunta tu día minuto a minuto y guarda lo que aprendes de cada error para repas
 
 ```escena timeline
 alt: El Timeline del martes 8 de diciembre con Motivado a las 7:40, «Llegué al campus en el bus de las 8:15», la clase de Estructuras, Comiendo, «Quedé con Lucía para estudiar el jueves» y Cansado; se escribe «Entregué la práctica 4 a tiempo» y aparece en su hora.
-pie: Tu día minuto a minuto: escribe, habla, haz una foto o di cómo estás.
+pie: El Timeline es tu diario automático: cada nota, foto o estado de ánimo queda en su hora. Sirve para recordar qué hiciste y cuándo.
 ```
 
 ::: situacion

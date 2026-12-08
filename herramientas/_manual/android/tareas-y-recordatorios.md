@@ -4,7 +4,7 @@ Apunta tareas escribiendo como hablas, ordénalas en listas y haz que PinDesk te
 
 ```escena tareas-recordatorio
 alt: Se escribe «Renovar el DNI», se mantiene pulsado Enviar, se elige Recordatorio, se giran las ruedas hasta Mañana 09:00 y se toca «Recordar mañana a las 09:00»; la tarea aparece con su hora y después en Programadas, en el apartado Mañana.
-pie: Mantén pulsado **Enviar** y elige el día y la hora con las ruedas.
+pie: Un recordatorio en dos toques: mantén pulsado **Enviar**, elige día y hora con las ruedas y la tarea queda con su aviso. Todo lo que va a sonar se ve junto en **Programadas**.
 ```
 
 ::: situacion
@@ -20,10 +20,15 @@ El lunes te acuerdas de que tienes que renovar el DNI: lo escribes, mantienes pu
 
 ```escena tareas-kanban
 alt: El tablero de Tareas se desliza de la lista Casa a Trabajo y a Universidad; se escribe «Entregar la memoria de prácticas» en el campo «Añadir a «Universidad»…» y se toca Enviar; la tarea aparece arriba de la lista.
-pie: Desliza entre listas y apunta en la que estás.
+pie: El Kanban pone cada lista en una columna. Desliza hasta la que quieras y lo que escribas entra ahí.
 ```
 
 ## Que te avise a una hora
+
+```escena selector-fecha
+alt: La hoja «Poner un recordatorio» con los atajos En 5 min, En 10 min y En 15 min arriba; se giran las ruedas de día, hora y minutos hasta Mañana 09:00 y el botón cambia a «Recordar mañana a las 09:00».
+pie: El selector de fecha: tres ruedas (día, hora y minutos) y atajos de un toque. El botón dice en palabras cuándo te avisará, así no te equivocas de día.
+```
 
 1. Escribe la tarea y **mantén pulsado Enviar**. Elige **Recordatorio (notificación)** o **Llamada**.
 2. Toca un atajo (**En 5 min**, **En 10 min**, **En 15 min**…) o gira las ruedas de día, hora y minutos. ![La hoja «Poner un recordatorio» con las ruedas en Mañana 09:00](foto:tareas-recordatorio/080)
@@ -36,7 +41,7 @@ Si la hora elegida ya pasó, te lo dice: «Esa hora ya pasó: elige otra». En c
 
 ```escena tareas-subtareas
 alt: En la lista Universidad se toca la tarea «Práctica 4 de Estructuras»; arriba aparece el chip «Subtarea de «Práctica 4 de Estructuras»» y se escriben dos subtareas, «Cálculo de la viga continua» y «Planos de armado», que quedan debajo de la tarea con el contador 1/3.
-pie: Toca una tarea y lo que escribas entra como subtarea suya.
+pie: Las subtareas parten una tarea grande en pasos. Toca la tarea y lo que escribas entra debajo de ella, con su contador de hechas.
 ```
 
 1. Toca el texto de una tarea. Arriba aparece «Subtarea de «…»…».

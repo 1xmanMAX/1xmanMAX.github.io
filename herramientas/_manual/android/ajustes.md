@@ -2,7 +2,10 @@
 
 Todo lo que puedes cambiar en PinDesk, sección por sección, y cómo encontrar cualquier opción en un segundo.
 
-![La portada de Ajustes en tema oscuro: el buscador «Buscar en los ajustes» y la bienvenida con los permisos Mostrar sobre otras apps, Notificaciones y Excluir de ahorro de batería, cada uno con Conceder](foto:ajustes/001)
+```escena ajustes
+alt: La portada de Ajustes con la bienvenida y sus permisos; se toca «Buscar en los ajustes», se escribe «noche» y salen «Negro puro en modo noche», «Oscuro» y otras opciones de Aspecto.
+pie: Ajustes tiene un buscador: escribe lo que quieres cambiar y sale la opción exacta, sin recorrer menús. Arriba, la bienvenida te dice qué permisos faltan.
+```
 
 ::: situacion
 De noche la pantalla te deslumbra: escribes «noche» en el buscador de Ajustes y llegas a la opción sin recorrer ningún menú.

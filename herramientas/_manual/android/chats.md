@@ -4,7 +4,7 @@ El chat es donde se guarda todo en PinDesk: notas, fotos, voz, documentos, dibuj
 
 ```escena chats
 alt: En la lista de chats se abre «Reforma Calle Olmo 12», con una lista de la compra de obra, un mensaje fijado y un cuaderno con un PDF; se escribe «El electricista viene el lunes a las 8» y se toca Mandar.
-pie: Un chat por obra, asignatura o tema: notas, fotos, archivos y tareas juntos.
+pie: Cada chat junta, como una conversación, las notas, fotos, PDF y listas de un mismo tema. Lo que mandas se queda guardado en tu teléfono.
 ```
 
 ::: situacion
@@ -24,7 +24,7 @@ Llevas la reforma de un piso: en el chat «Reforma Calle Olmo 12» guardas las m
 
 ```escena chats-buscar
 alt: En la lista de chats se toca la lupa, se escribe «fontanero» y sale el mensaje «Mañana viene el fontanero a las 9…» del chat Reforma Calle Olmo 12, con la palabra resaltada.
-pie: Una palabra y sale el mensaje, con su chat y su fecha.
+pie: La lupa busca en todos tus chats a la vez. Escribe una palabra y sale el mensaje resaltado, con su chat y su fecha.
 ```
 
 Toca la lupa de la pantalla principal y escribe. Debajo filtras por **Todo**, **Fotos**, **Vídeos** o **Archivos**; toca un resultado para ir a ese mensaje.

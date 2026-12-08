@@ -4,7 +4,7 @@ Graba notas, clases y reuniones, pásalas a texto en el propio teléfono, pon su
 
 ```escena grabar-reunion
 alt: Pantalla Grabar con el botón rojo y «Listo para grabar»; al tocarlo empieza a contar el tiempo con la onda y la transcripción de la clase de Estructuras debajo; se toca Marcar, luego Pausa (el contador se pone ámbar, «En pausa»), Seguir y Terminar; aparece «Guardando…» y después «Guardada» con «Abrir para estudiar».
-pie: Grabar, marcar lo importante, pausar en el descanso y guardar.
+pie: Graba una clase o reunión y la pasa a texto mientras hablan. Con **Marcar** señalas lo importante y al terminar queda guardada en el chat para estudiarla.
 ```
 
 ::: situacion

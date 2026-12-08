@@ -2,7 +2,10 @@
 
 Deja imágenes, textos, notas, PDF y mini-apps flotando encima de cualquier app.
 
-![La bola flotante pegada al borde derecho de la pantalla, encima de la lista de chats](foto:bola-flotante/001) ![El menú de la bola abierto: recortar, dibujar, micrófono, lección, chincheta, ocultar pines y lista de pines](foto:bola-flotante/002)
+```escena bola-flotante
+alt: La bola flotante pegada al borde derecho, encima de la lista de chats; al tocarla se abre su menú con recortar, dibujar, micrófono, lección, chincheta, ocultar pines y lista de pines.
+pie: La bola flotante está siempre en el borde, encima de cualquier app. Un toque abre su menú: capturar, dibujar, grabar, apuntar una lección o pinear lo copiado.
+```
 
 ::: situacion
 Rellenas el formulario de la compañía de la luz y necesitas el número de la factura: lo dejas flotando en un pin encima del formulario y lo copias sin cambiar de app.
@@ -16,7 +19,10 @@ Rellenas el formulario de la compañía de la luz y necesitas el número de la f
 4. Arrástralo para moverlo, pellízcalo para cambiar su tamaño; dos dedos arriba o abajo, más o menos transparente.
 5. Mantén pulsado el pin para ver su barra: editar, más opciones y cerrar.
 
-![Un pin con el recorte de la factura de la luz flotando encima de la pantalla](foto:pin-imagen/001)
+```escena pin-imagen
+alt: Encima de un chat aparece un pin con el recorte de la factura de la luz y se arrastra hacia abajo a la izquierda.
+pie: Un pin es una ventanita que flota encima de cualquier app. Lo mueves con el dedo y lo tienes a la vista mientras trabajas en otra cosa.
+```
 
 ## La bola flotante
 

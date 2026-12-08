@@ -2,7 +2,10 @@
 
 Usa PinDesk desde el escritorio, los ajustes rápidos y los botones del teléfono, sin abrir la app.
 
-![El menú rápido abierto encima de un chat, con los botones Voz, Foto, Reunión, Tarea, IA y Lección](foto:menu-rapido/001)
+```escena menu-rapido
+alt: Encima de un chat aparece el menú rápido con Voz, Foto, Reunión, Tarea, IA y Lección, y se señala Tarea.
+pie: El menú rápido sale encima de cualquier app, desde los ajustes rápidos o la notificación de PinDesk. Sirve para grabar, hacer una foto o apuntar una tarea sin abrir la app.
+```
 
 ::: situacion
 Sales de clase y quieres apuntar la entrega del viernes: desde la barra de notificaciones abres el menú rápido, tocas **Tarea** y la escribes sin buscar la app.
