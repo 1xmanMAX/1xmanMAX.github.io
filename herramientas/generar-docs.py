@@ -515,7 +515,10 @@ def parrafo(ctx, texto):
     resto = RE_MARCA.sub('', texto).strip()
     resto = re.sub(r'\s+([.,;:])', r'\1', resto)
     salida = ''
-    if resto and not re.fullmatch(r'[.,;:\s]*', resto):
+    if resto and re.fullmatch(r'(\s*!\[[^\]]*\]\(foto:[^)\s]+\))+\s*', resto) and resto.count('](foto:') > 1:
+        # Un párrafo de solo capturas: van en fila (antes y después, día y noche…).
+        salida = '<div class="fotos-fila">%s</div>' % en_linea(ctx, resto)
+    elif resto and not re.fullmatch(r'[.,;:\s]*', resto):
         salida = '<p>%s</p>' % en_linea(ctx, resto)
     return salida + ''.join(marcas)
 
@@ -716,6 +719,10 @@ def lista(ctx, lineas, i):
             cuerpo = cuerpo[3:-4]
         elif cuerpo.startswith('<p>') and '<p>' not in cuerpo[3:]:
             cuerpo = cuerpo[3:].replace('</p>', '', 1)
+        m_fin = re.search(r'\s*(<span class="foto-tel">(?:<img [^>]*>)+</span>)$', cuerpo)
+        if m_fin and not cuerpo.startswith('<span class="foto-tel">') and '<p>' not in cuerpo:
+            # La miniatura escrita al final del paso se pone delante (a un lado de la frase).
+            cuerpo = m_fin.group(1) + cuerpo[:m_fin.start()]
         mini = cuerpo.startswith('<span class="foto-tel">')
         if ordenada and ctx.tutorial and sangria == 0 and not mini:
             if 'class="hueco video' not in cuerpo and '<video' not in cuerpo:

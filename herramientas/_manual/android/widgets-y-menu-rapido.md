@@ -2,16 +2,18 @@
 
 Usa PinDesk desde el escritorio, los ajustes rápidos y los botones del teléfono, sin abrir la app.
 
-## Para qué sirve
+![El menú rápido abierto encima de un chat, con los botones Voz, Foto, Reunión, Tarea, IA y Lección](foto:menu-rapido/001)
 
-Para apuntar una tarea, grabar una nota de voz o hacer una foto en dos segundos, o ver lo pendiente de hoy de un vistazo en el escritorio.
+::: situacion
+Sales de clase y quieres apuntar la entrega del viernes: desde la barra de notificaciones abres el menú rápido, tocas **Tarea** y la escribes sin buscar la app.
+:::
 
 ## Cómo se usa
 
-1. **Widgets**: mantén pulsado el escritorio, toca **Widgets**, busca **PinDesk** y arrastra el que quieras. (captura: el escritorio con los widgets Hoy y Tareas)
+1. **Widgets**: mantén pulsado el escritorio, toca **Widgets**, busca **PinDesk** y arrastra el que quieras.
 2. **Atajos del icono**: mantén pulsado el icono de PinDesk y elige un atajo (o arrástralo al escritorio).
 3. **Ajustes rápidos**: desliza la barra de arriba, toca el lápiz y arrastra **PinDesk** (capturar) o **Menú rápido**.
-4. **Menú rápido**: ábrelo desde los ajustes rápidos, el botón **Menú** de la notificación de PinDesk o un atajo del escritorio, y elige **Voz**, **Foto**, **Reunión**, **Tarea**, **Lección** o **IA**. (vídeo: abrir el menú rápido desde los ajustes rápidos y grabar una nota de voz de fondo, 8–10 s)
+4. **Menú rápido**: ábrelo desde los ajustes rápidos, el botón **Menú** de la notificación de PinDesk o un atajo del escritorio, y elige **Voz**, **Foto**, **Reunión**, **Tarea**, **Lección** o **IA**.
 5. Para elegir qué sale en el menú, ve a **Ajustes › Capturar › Menú rápido con los botones** › **Configurar**.
 
 ## Widgets
@@ -63,6 +65,6 @@ Todo funciona sin conexión, salvo la acción **IA**.
 
 Los widgets leen tus tareas y archivos del propio teléfono. El servicio de los botones de volumen solo mira esos botones.
 
-## Cómo funciona por dentro
-
+::: plegado Cómo funciona por dentro
 Los widgets son vistas que Android pinta en el escritorio con datos que PinDesk les pasa al cambiar algo. El botón de los ajustes rápidos y los atajos lanzan directamente la acción, sin pasar por la pantalla principal. La grabación de fondo usa un servicio con su notificación, como cualquier grabadora.
+:::

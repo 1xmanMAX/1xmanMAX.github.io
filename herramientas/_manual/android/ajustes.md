@@ -2,14 +2,16 @@
 
 Todo lo que puedes cambiar en PinDesk, sección por sección, y cómo encontrar cualquier opción en un segundo.
 
-## Para qué sirve
+![La portada de Ajustes en tema oscuro: el buscador «Buscar en los ajustes» y la bienvenida con los permisos Mostrar sobre otras apps, Notificaciones y Excluir de ahorro de batería, cada uno con Conceder](foto:ajustes/001)
 
-Para dejar PinDesk a tu gusto: cómo captura, cómo se ve, qué funciones salen, con qué te oye y quién contesta en el asistente. Ninguna opción es obligatoria: la app viene lista para usar.
+::: situacion
+De noche la pantalla te deslumbra: escribes «noche» en el buscador de Ajustes y llegas a la opción sin recorrer ningún menú.
+:::
 
 ## Cómo se usa
 
-1. Toca **Ajustes** (el icono de controles deslizantes, arriba a la derecha) en la pantalla principal. (captura: la portada de Ajustes con el buscador, las piezas de arriba y las secciones)
-2. Escribe en **Buscar en los ajustes** lo que quieres cambiar («noche», «bateria», «voz»): sale la opción exacta, aunque no escribas tildes. (vídeo: buscar «oled» y activar Negro OLED, 6–8 s)
+1. Toca **Ajustes** (el icono de controles deslizantes, arriba a la derecha) en la pantalla principal.
+2. Escribe en **Buscar en los ajustes** lo que quieres cambiar («noche», «bateria», «voz»): sale la opción exacta, aunque no escribas tildes.
 3. O entra en una sección: **Capturar**, **PDF**, **Dibujar**, **Pinear**, **Voz**, **Asistente**, **Aspecto** o **Rendimiento**.
 4. Los cambios se aplican al momento; no hay botón de guardar.
 
@@ -85,6 +87,6 @@ Todos los ajustes funcionan sin conexión. Solo bajar un modelo (el lector de te
 
 Los ajustes se guardan en el teléfono. Algunos viajan a tus otros aparatos al [sincronizar](sincronizacion.md), pero el idioma y tus claves no: las claves se guardan cifradas solo en este teléfono. En **Privacidad y datos › Qué sale del teléfono y adónde** tienes la lista completa de lo que puede salir y a dónde va.
 
-## Cómo funciona por dentro
-
+::: plegado Cómo funciona por dentro
 Cada opción está en un catálogo con su sección, sus palabras de búsqueda y lo que guarda; el buscador mira el título, la explicación y esas palabras, sin tildes. Las opciones de una función que has ocultado en **Funciones que uso** no salen. Los valores se guardan en las preferencias de la app y se leen al momento, por eso no hace falta reiniciar.
+:::

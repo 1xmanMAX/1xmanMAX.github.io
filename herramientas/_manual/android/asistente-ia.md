@@ -2,17 +2,22 @@
 
 Pregúntale lo que quieras, pídele un dibujo, una gráfica, un plano o un documento, o deja que maneje PinDesk por ti.
 
-## Para qué sirve
+```escena asistente
+alt: En la lista de chats se toca la píldora de abajo a la izquierda y se abre el panel del agente con «Dime qué hacer: abre las tareas, inserta una tabla, resume esta página» y el campo «Di algo…».
+pie: La píldora del agente está en todas las pantallas: un toque y le dices qué hacer.
+```
 
-Para resolver dudas sin salir de tus chats: resumir un PDF, explicar una zona de un plano, sacar una tabla de una foto, preparar un Excel o un Word, hacer una gráfica con tus datos o crear una pequeña herramienta. El **agente** va más allá: le pides algo hablando («crea una tarea para mañana a las 9», «abre el chat de la obra») y lo hace tocando la app por ti.
+::: situacion
+Vas cargado de bolsas y te acuerdas de que mañana hay que llamar al fontanero: tocas la píldora, le dices «apunta llamar al fontanero mañana a las 9» y la tarea queda hecha.
+:::
 
 ## Cómo se usa
 
-1. Toca el mosaico **Asistente** en Funciones. Se abre un chat que dice «Pregunta, pide un dibujo o una gráfica». (captura: el chat del asistente con una pregunta y una respuesta con una gráfica)
+1. Toca el mosaico **Asistente** en Funciones. Se abre un chat que dice «Pregunta, pide un dibujo o una gráfica».
 2. Escribe o dicta tu pregunta y envíala. Puedes adjuntar fotos, PDF y otros archivos con el clip.
 3. La respuesta llega en el chat. Debajo tienes **🔊 Escuchar** y **Reportar respuesta**; en el menú del mensaje, **Guardar como receta**.
 4. Para empezar de cero, toca **Conversación nueva**.
-5. Para usar el agente desde cualquier pantalla, toca la píldora de abajo a la izquierda: el micrófono para hablarle o «…» para escribirle. (vídeo: decirle al agente «apunta pedir cemento mañana a las 10» y ver la tarea creada, 8–10 s)
+5. Para usar el agente desde cualquier pantalla, toca la píldora de abajo a la izquierda: el micrófono para hablarle o «…» para escribirle. ![La píldora del agente, abajo a la izquierda de la lista de chats](foto:asistente/001)
 
 ## Quién contesta
 
@@ -85,6 +90,6 @@ El asistente necesita internet: tu pregunta va al proveedor de IA. Sin conexión
 
 Lo que preguntas y lo que adjuntas va al proveedor que contesta: al servicio de PinDesk si usas la cuenta, o directamente al proveedor si usas tu propia clave. Tus claves se guardan cifradas en el teléfono y no se sincronizan. Los documentos solo se mandan en trozos a la nube si activas esa opción. El agente no escucha hasta que tocas su píldora.
 
-## Cómo funciona por dentro
-
+::: plegado Cómo funciona por dentro
 El chat del asistente es un chat más de PinDesk: cada pregunta y cada respuesta son mensajes guardados en el teléfono. Al preguntar, PinDesk manda al modelo de IA tu mensaje con lo que adjuntas y la lista de herramientas que puede usar (crear un archivo, correr Python, buscar en la web…). Cuando el modelo pide una herramienta, PinDesk la ejecuta (en el teléfono o en el servicio) y le devuelve el resultado, hasta tener la respuesta. El agente funciona igual, pero sus herramientas son las acciones de la app y los botones de la pantalla.
+:::

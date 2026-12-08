@@ -1,0 +1,8 @@
+[
+  {"escena": "tareas-recordatorio", "titulo": "Que te avise mañana a las 9", "texto": "Mantén pulsado Enviar y elige el día y la hora con las ruedas.", "pagina": "tareas-y-recordatorios.md"},
+  {"escena": "tareas-kanban", "titulo": "Tus listas en columnas", "texto": "Desliza entre Casa, Trabajo y Universidad y apunta sin salir.", "pagina": "tareas-y-recordatorios.md"},
+  {"escena": "capturas-galeria", "titulo": "Encontrar la factura de la luz", "texto": "Busca «luz» y aparece la captura por el texto que tiene dentro.", "pagina": "capturar.md"},
+  {"escena": "grabar-reunion", "titulo": "Grabar la clase entera", "texto": "Marca lo importante, pausa en el descanso y se guarda en el chat.", "pagina": "voz-y-dictado.md"},
+  {"escena": "chats-buscar", "titulo": "¿Qué dijo el fontanero?", "texto": "Una palabra y encuentras el mensaje en todos tus chats.", "pagina": "chats.md"},
+  {"escena": "asistente", "titulo": "Pídeselo al agente", "texto": "La píldora está en todas las pantallas: un toque y le dices qué hacer.", "pagina": "asistente-ia.md"}
+]

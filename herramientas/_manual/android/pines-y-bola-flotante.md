@@ -2,17 +2,21 @@
 
 Deja imágenes, textos, notas, PDF y mini-apps flotando encima de cualquier app.
 
-## Para qué sirve
+![La bola flotante pegada al borde derecho de la pantalla, encima de la lista de chats](foto:bola-flotante/001) ![El menú de la bola abierto: recortar, dibujar, micrófono, lección, chincheta, ocultar pines y lista de pines](foto:bola-flotante/002)
 
-Un **pin** es una ventanita que se queda encima de lo que estés usando: la foto de un horario mientras rellenas un formulario, una lista de materiales mientras hablas con el proveedor, un plano mientras hablas por teléfono. La **bola flotante** es el mando de todo esto: está siempre a mano en el borde de la pantalla.
+::: situacion
+Rellenas el formulario de la compañía de la luz y necesitas el número de la factura: lo dejas flotando en un pin encima del formulario y lo copias sin cambiar de app.
+:::
 
 ## Cómo se usa
 
 1. Concede **Mostrar sobre otras apps** y pulsa **Comenzar** en **Ajustes** (ver [Instalar y primer arranque](instalar-y-primer-arranque.md)). Aparece la bola en el borde.
-2. Copia algo en cualquier app (un texto, un color en hexadecimal, una imagen o un archivo).
-3. Toca la bola y pulsa el botón de la chincheta (**pinear lo copiado**). El contenido aparece como pin. (vídeo: copiar un texto en el navegador y pinearlo desde la bola, 6–8 s)
-4. Arrastra el pin para moverlo, pellízcalo para cambiar su tamaño y desliza dos dedos arriba o abajo para hacerlo más o menos transparente. (captura: un pin de imagen encima de otra app)
+2. Copia algo en cualquier app: un texto, un color, una imagen o un archivo.
+3. Toca la bola y pulsa la chincheta (**pinear lo copiado**). Aparece el pin.
+4. Arrástralo para moverlo, pellízcalo para cambiar su tamaño; dos dedos arriba o abajo, más o menos transparente.
 5. Mantén pulsado el pin para ver su barra: editar, más opciones y cerrar.
+
+![Un pin con el recorte de la factura de la luz flotando encima de la pantalla](foto:pin-imagen/001)
 
 ## La bola flotante
 
@@ -82,14 +86,8 @@ Con el permiso de notificaciones, PinDesk deja una notificación fija «PinDesk 
 
 Algunos fabricantes cierran las apps en segundo plano. Concede **Excluir de ahorro de batería** en **Ajustes › Permisos** y, en teléfonos Huawei, activa también PinDesk en la gestión de ventanas flotantes del sistema.
 
-## Sin internet
+Todo funciona sin conexión. Pinear lee el portapapeles **solo cuando tú tocas el botón**, nunca de fondo. Los pines se guardan en tu teléfono.
 
-Todo funciona sin conexión.
-
-## Privacidad
-
-Pinear lee el portapapeles **solo cuando tú tocas el botón**, nunca de fondo. Los pines se guardan en tu teléfono.
-
-## Cómo funciona por dentro
-
+::: plegado Cómo funciona por dentro
 Cada pin es una ventana independiente que Android dibuja encima de las demás apps gracias al permiso de mostrarse sobre otras apps. Un servicio en primer plano las mantiene vivas aunque cierres PinDesk. Al pinear, PinDesk se pone un instante en primer plano para poder leer el portapapeles (Android solo lo permite así) y decide si lo copiado es texto, color, imagen, archivo o tabla.
+:::

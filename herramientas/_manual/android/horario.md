@@ -1,47 +1,33 @@
 # Horario de clases
 
-Tu semana de clases, con su aula, un aviso antes de cada una y las evaluaciones a la vista.
+Tu semana de clases, con su aula, un aviso antes de cada una y los exámenes a la vista.
 
-## Para qué sirve
+![La semana en Horario: Estructuras II el lunes y el miércoles a las 8:00, Construcción a las 10:15 e Inglés técnico cada tarde a las 14:00, cada asignatura con su color](foto:horario/001)
 
-Para estudiantes (o cualquiera con una agenda semanal fija): saber qué toca ahora y después, que PinDesk te avise unos minutos antes de cada clase, y tener las tareas y los exámenes de cada asignatura juntos.
+::: situacion
+Empieza el cuatrimestre: metes tus cuatro asignaturas en dos minutos y el lunes, unos minutos antes de las 8:00, el móvil te recuerda que toca Estructuras en el aula A-12.
+:::
 
 ## Cómo se usa
 
-1. Toca el mosaico **Horario** en Funciones (o la vista **Horario** dentro de Tareas). (captura: la semana con las clases de colores)
-2. Toca **Nueva asignatura** y escribe su nombre; el aula, si quieres, detrás de una @: «Geometría @A-12». Toca **Añadir**.
-3. Elige la asignatura arriba y **toca la semana** donde va. Mantén pulsada una clase para moverla. (vídeo: crear una asignatura y colocarla en dos días de la semana, 8–10 s)
-4. Toca una clase para cambiar **Empieza**, **Acaba**, **Aula**, **Avisar (minutos antes)** y su color (toca el círculo).
-5. Si ya tienes el horario escrito, usa **Como texto** y pega una clase por línea: «Lun Mie 8:00-10:00 Geometría @A-12». También puedes **Pegar una tabla**.
+1. Abre **Horario** (en Funciones, o el botón de calendario de **Tareas**).
+2. Toca **+ Asignatura** y escribe su nombre; el aula detrás de una @: «Estructuras II @A-12».
+3. Con la asignatura elegida arriba, **toca la semana** donde va. Mantén pulsada una clase para moverla.
+4. Toca una clase para cambiar **Empieza**, **Acaba**, **Aula**, **Avisar (minutos antes)** y su color.
+5. ¿Ya lo tienes escrito? **Como texto**: una clase por línea, «Lun Mie 8:00-10:00 Estructuras II @A-12». O **Pegar una tabla**.
 
-## Avisos antes de clase
+## Más cosas que hace
 
-El horario «Avisa N min antes de cada clase». Cada clase puede tener su propio aviso o usar el de todo el horario. El aviso puede ser una llamada que te lee la **Nota para la voz** de esa clase.
+| Quieres | Haz esto |
+|---|---|
+| Que te avise antes de cada clase | Ya lo hace: «Avisa N min antes de cada clase». Cada clase puede tener su propio aviso. |
+| Un recado para la próxima clase («traer el compás») | Mantén pulsada la asignatura › **Nota de voz para su próxima clase**. Se oye al contestar la llamada de aviso. |
+| Apuntar un examen | **Evaluaciones** › **Añadir evaluación**: «Examen Estructuras 23/10». Te llama unos días antes. |
+| Ver las tareas de una asignatura | Mantén pulsada la asignatura › **Tareas de…** |
+| Verla en el escritorio | El widget **Próxima clase**. Ver [Widgets y menú rápido](widgets-y-menu-rapido.md). |
 
-## Nota de voz para la próxima clase
+Funciona sin conexión. El horario se guarda en el teléfono y viaja solo a tus aparatos.
 
-Mantén pulsada una asignatura y toca **Nota de voz para su próxima clase**: grabas un recado («traer el compás») y se oirá al contestar la llamada de aviso de esa clase.
-
-## Evaluaciones
-
-En **Evaluaciones**, toca **Añadir evaluación** y escribe qué y cuándo, como en las tareas: «Examen Geometría 23/10», «Entrega de Física el jueves». PinDesk te llama unos días antes («Llaman N días antes»).
-
-## Tareas de una asignatura
-
-Mantén pulsada una asignatura para ver **Tareas de…**: sus pendientes, **Nueva tarea** y **Ver sus tareas**. **Quitar del horario** quita la asignatura de la semana; sus tareas siguen en Tareas.
-
-## El widget Próxima clase
-
-En el escritorio puedes poner el widget **Próxima clase**: la clase de ahora o la siguiente, con la hora y el aula. Ver [Widgets y menú rápido](widgets-y-menu-rapido.md).
-
-## Sin internet
-
-Funciona sin conexión.
-
-## Privacidad
-
-El horario se guarda en el teléfono y viaja solo a tus aparatos.
-
-## Cómo funciona por dentro
-
-El horario es una lista de clases por día con su hora de inicio y fin. Cada aviso se programa como una alarma del sistema, igual que los recordatorios de tareas, y se vuelve a programar cada semana. La forma «como texto» se lee línea a línea, entendiendo los días abreviados, las horas y el aula tras la @.
+::: plegado Cómo funciona por dentro
+El horario es una lista de clases por día con su hora de inicio y fin. Cada aviso se programa como una alarma del sistema, igual que los recordatorios de tareas, y se vuelve a programar cada semana. La forma «como texto» se lee línea a línea, entendiendo los días abreviados, las horas y el aula tras la @. **Quitar del horario** quita la asignatura de la semana; sus tareas siguen en Tareas.
+:::

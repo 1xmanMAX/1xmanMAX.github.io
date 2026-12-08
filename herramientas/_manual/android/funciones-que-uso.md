@@ -2,17 +2,19 @@
 
 Elige qué partes de PinDesk ves y con qué pantalla se abre la app.
 
-## Para qué sirve
+![Funciones que uso: atajos de un toque (Todo, Tareas y recordatorios, Abrir archivos, Estudio), Pantalla al abrir y un interruptor por función](foto:funciones-que-uso/001)
 
-Puede que no quieras usar los chats y solo quieras PinDesk para tus tareas, para abrir archivos o para estudiar. Con **Funciones que uso** escondes lo que no necesitas y la app se abre directamente en lo tuyo. Ocultar una función **no borra nada**: la vuelves a activar cuando quieras y todo sigue donde estaba.
+::: situacion
+Solo usas PinDesk para tus tareas: tocas **Tareas y recordatorios** y desde entonces la app se abre directamente en tu lista, sin chats a la vista.
+:::
 
 ## Cómo se usa
 
-1. Toca **Ajustes** en la cabecera de la pantalla principal y busca la tarjeta **Funciones que uso** (debajo de las secciones). También llegas desde el botón **Elegir funciones**, al pie de la rejilla de Funciones. (captura: la tarjeta Funciones que uso en Ajustes con el resumen «N de 12 activas»)
+1. Toca **Ajustes** en la cabecera de la pantalla principal y busca la tarjeta **Funciones que uso** (debajo de las secciones). También llegas desde el botón **Elegir funciones**, al pie de la rejilla de Funciones.
 2. Toca **Elegir funciones**.
 3. Si te vale uno de los **Atajos de un toque**, tócalo. El que coincide con lo que tienes elegido sale marcado.
 4. En **Pantalla al abrir**, elige con qué pantalla quieres entrar.
-5. Debajo, enciende o apaga cada función con su interruptor. (vídeo: tocar el atajo «Tareas y recordatorios» y volver a abrir la app, que entra directa en Tareas, 8–10 s)
+5. Debajo, enciende o apaga cada función con su interruptor.
 6. Vuelve atrás. Los cambios se aplican al momento.
 
 ## Atajos de un toque
@@ -72,6 +74,6 @@ Funciona sin conexión.
 
 Tu elección se guarda solo en el teléfono y no viaja a ningún sitio, ni siquiera a tus otros aparatos.
 
-## Cómo funciona por dentro
-
+::: plegado Cómo funciona por dentro
 PinDesk guarda la lista de funciones que has **apagado** (no las encendidas), así una función nueva que llegue con una actualización aparece encendida. La pantalla principal, la rejilla de Funciones, los atajos del icono, el menú rápido y la hoja de compartir consultan esa lista antes de enseñar algo. Lo que trabaja de fondo (alarmas, sincronización, grabaciones) no la mira, por eso nunca se pierde un aviso.
+:::
