@@ -34,11 +34,11 @@ El libro se abre en el visor de documentos, con el texto que se adapta a la pant
 ## Notas y texto
 
 ```escena nota-markdown
-alt: Se abre el acta del grupo con su título, los acuerdos con casillas, una tabla de plazos y una cita; se toca Escribir, se añade «(borrador el 14/12)» a una tarea y, de vuelta a la vista, la nota sale compuesta con el cambio.
-pie: Títulos, listas con casillas y tablas, compuestas al abrir. **Escribir** para cambiarlas y **Ver la nota** para volver a verla compuesta.
+alt: Se abre la nota «Acta del grupo · Práctica 3» con su título, los acuerdos con casillas, una tabla de plazos y una cita; se toca Escribir, se añade «(borrador el 14/12)» a una tarea y, de vuelta a la vista, la nota sale compuesta con el cambio.
+pie: Una nota de PinDesk se ve compuesta, con casillas y tablas. **Escribir** para cambiarla y **Ver la nota** para volver a verla.
 ```
 
-Una nota en Markdown se ve compuesta (títulos, listas, negritas) y se edita en el editor de notas. Un texto llano se ve tal cual.
+Las notas de PinDesk (en el chat de un proyecto, el clip › **Nota**) se ven compuestas, con títulos, listas con casillas y tablas, y se cambian con **Escribir**. Un .md o un texto que te mandan se abre solo para mirar: lo anotas con el riel y marcas sus casillas; para cambiar su texto tienes **Editar en Universal Editor** (ver [Integraciones](integraciones.md)). Un texto llano se ve tal cual.
 
 ## Páginas web (HTML)
 

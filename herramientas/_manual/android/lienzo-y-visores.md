@@ -150,15 +150,15 @@ pie: La luna oscurece la página; **Compartir** lo manda tal cual o con lo anota
 ### Notas con formato
 
 ```escena nota-markdown
-alt: Se abre el acta del grupo con su título, los acuerdos con casillas, una tabla de plazos y una cita; se toca Escribir, se añade «(borrador el 14/12)» a una tarea y, de vuelta a la vista, la nota sale compuesta con el cambio.
-pie: Títulos, listas con casillas y tablas, compuestas al abrir. **Escribir** para cambiarlas.
+alt: Se abre la nota «Acta del grupo · Práctica 3» con su título, los acuerdos con casillas, una tabla de plazos y una cita; se toca Escribir, se añade «(borrador el 14/12)» a una tarea y, de vuelta a la vista, la nota sale compuesta con el cambio.
+pie: Una nota de PinDesk se ve compuesta, con casillas y tablas. **Escribir** para cambiarla y **Ver la nota** para volver a verla.
 ```
 
 ### Hojas de cálculo sin Excel
 
 ```escena hoja-csv
 alt: Se abre el presupuesto de una reforma en CSV y se desliza hasta los importes; se mantiene pulsada una celda y se arrastra para elegir la fila de la partida más cara, se resalta en amarillo y, con Anotar y el lápiz, se rodea su importe.
-pie: Mantén pulsada una celda y arrastra para elegir varias: **Resaltar**, **Subrayar**, **Tachar**… Con **Anotar** escribes encima a mano.
+pie: Abre CSV y Excel en el teléfono, marca celdas y anota encima.
 ```
 
 ::: situacion
@@ -168,8 +168,8 @@ Revisas el presupuesto de la reforma y rodeas la partida más cara.
 ### Varias hojas, como en Excel
 
 ```escena hoja-excel
-alt: Se abre un libro de Excel con las notas de seis alumnos; se desliza hasta la columna de la media, calculada con su fórmula; se toca la pestaña Asistencia y después Compartir, que ofrece imagen, PDF o página web de las hojas elegidas y dice cuánto pesa.
-pie: Cambia de hoja con las pestañas de abajo. Al compartir eliges qué hojas van y en qué formato; como página web, las fórmulas siguen calculando.
+alt: Se abre un libro de Excel con las notas de seis alumnos; se desliza hasta la columna de la media, calculada con su fórmula; se toca la pestaña Asistencia y después Exportar, que ofrece imagen, PDF o página web de las hojas elegidas y dice cuánto pesa.
+pie: La media sale calculada con su fórmula y cambias de hoja con las pestañas de abajo. Con **Exportar** eliges qué hojas van y en qué formato.
 ```
 
 ### Un ZIP se abre como carpeta
