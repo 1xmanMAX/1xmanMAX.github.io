@@ -9,7 +9,7 @@ Para leer apuntes, normas, planos en PDF o cualquier documento, escribir encima 
 ## Cómo se usa
 
 1. Toca un PDF en un chat, ábrelo con el mosaico **Abrir un archivo** de Funciones o desde otra app con **Abrir con › PinDesk**. ![El PDF del tema 4 abierto, con el riel de la derecha](foto:pdf-leer/003)
-2. Desliza para pasar las páginas y pellizca para ampliar. Toca la pantalla para ver u ocultar los mandos.
+2. Desliza para pasar las páginas y pellizca para ampliar: la letra sigue nítida. Toca la pantalla para ver u ocultar los mandos. ![La fórmula de rigidez ampliada y nítida](foto:pdf-zoom/023)
 3. En el **riel de la derecha** tienes tres botones que salen en todos los visores:
    - **Marcador**: planta un marcador (con un emoji) donde estás. Mantén pulsado para quitarlo.
    - **Anotar** (lápiz): pasa de mirar a escribir encima con todas las herramientas de dibujo. Toca **Dejar de anotar** para volver a mirar.
@@ -38,7 +38,7 @@ A los lados aparecen unos mandos para dejar más espacio a la izquierda o a la d
 ## Marcar texto
 
 ```escena pdf-marcar-texto
-alt: Se mantiene pulsada una palabra y se arrastra hasta el final de la línea; en la barrita de abajo se toca Resaltar y se cambia el color; luego otra línea se marca con Ondulada.
+alt: Se mantiene pulsada la primera palabra de la definición clave y se arrastra hasta el final; en la barrita de abajo se toca Resaltar y queda en amarillo; después se elige otra línea y se marca con Ondulada.
 pie: Mantén pulsada una palabra y arrastra: **Resaltar**, **Subrayar**, **Ondulada**, **Tachar** o **Tapar**.
 ```
 
@@ -56,7 +56,7 @@ El botón **Tomar** recorta del documento una fórmula, una gráfica, una imagen
 ## Marcos e imprimir
 
 ```escena pdf-marcos-imprimir
-alt: Con «Marcos para imprimir» se enmarcan el ejercicio 3 y una tabla, que quedan como Marco 1 y Marco 2; después salen las opciones «Imprimir los marcos» e «Imprimir todo».
+alt: En la página 2, con «Marcos para imprimir» se enmarcan el ejercicio 3 y la tabla, que quedan como Marco 1 y Marco 2; al mantener pulsado el botón salen «Imprimir los marcos» e «Imprimir todo».
 pie: Enmarca el ejercicio y la tabla; **Imprimir los marcos** los saca numerados.
 ```
 

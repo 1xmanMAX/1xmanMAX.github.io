@@ -109,8 +109,15 @@ Lee, anota y marca tus PDF en el mismo sitio. Todo el detalle, en [Visor de PDF]
 ### Tus apuntes en PDF, al instante
 
 ```escena pdf-leer
-alt: En el chat «Estructuras II» se toca el PDF del tema 4; se abre con el título en la pastilla y, al deslizar, pasan las páginas con texto, fórmulas y el dibujo del pórtico nítidos.
+alt: En el chat «Estructuras II» se toca el PDF del tema 4; se abre con el título en la pastilla y, al deslizar, pasan las páginas con texto, fórmulas, tablas y el dibujo del pórtico nítidos.
 pie: Toca el PDF en el chat y se abre aquí mismo; desliza para pasar las páginas.
+```
+
+### Amplía sin que se pixele
+
+```escena pdf-zoom
+alt: Se pellizca sobre la fórmula de rigidez y la página se amplía; al pasear hasta la carga del pórtico, el texto y las flechas siguen nítidos.
+pie: El PDF se dibuja como líneas y texto: la letra pequeña sigue nítida al ampliar.
 ```
 
 ### Escribe encima del PDF
@@ -127,21 +134,21 @@ Rodeas la fórmula que entra en el examen.
 ### Resalta como con un rotulador
 
 ```escena pdf-marcar-texto
-alt: Se mantiene pulsada una palabra y se arrastra hasta el final de la línea; en la barrita de abajo se toca Resaltar y se cambia el color; luego otra línea se marca con Ondulada.
+alt: Se mantiene pulsada la primera palabra de la definición clave y se arrastra hasta el final; en la barrita de abajo se toca Resaltar y queda en amarillo; después se elige otra línea y se marca con Ondulada.
 pie: Mantén pulsada una palabra y arrastra: **Resaltar**, **Subrayar**, **Ondulada**, **Tachar** o **Tapar**.
 ```
 
 ### Vuelve a donde lo dejaste
 
 ```escena pdf-marcadores
-alt: En la página 3 se toca Marcador y se elige un emoji; desde la página 1, otro toque en Marcador y en «Hoja 3» lleva de vuelta a ella.
+alt: En la página 3 se toca Marcador y, en la fila de emojis, la estrella; desde la página 1, Marcador enseña la lista y un toque en «Hoja 3» lleva de vuelta a ella.
 pie: Un marcador con emoji en la página; un toque y vuelves a ella.
 ```
 
 ### Imprime solo lo que necesitas
 
 ```escena pdf-marcos-imprimir
-alt: Con «Marcos para imprimir» se enmarcan el ejercicio 3 y una tabla, que quedan como Marco 1 y Marco 2; después salen las opciones «Imprimir los marcos» e «Imprimir todo».
+alt: En la página 2, con «Marcos para imprimir» se enmarcan el ejercicio 3 y la tabla, que quedan como Marco 1 y Marco 2; al mantener pulsado el botón salen «Imprimir los marcos» e «Imprimir todo».
 pie: Enmarca el ejercicio y la tabla; **Imprimir los marcos** los saca numerados.
 ```
 
@@ -155,7 +162,7 @@ pie: Toca una fórmula, una gráfica o una imagen del PDF y guárdala para tus l
 ### De noche y a compartir
 
 ```escena pdf-compartir-noche
-alt: Se toca la luna de la pastilla y la página se oscurece; después Compartir abre la hoja con las formas de mandar el PDF.
+alt: Se toca la luna de la pastilla y la página se pone oscura; después Compartir abre la hoja con imagen, PDF y página web, el interruptor «Con anotaciones» y lo que pesa.
 pie: La luna oscurece la página; **Compartir** lo manda tal cual o con lo anotado.
 ```
 
