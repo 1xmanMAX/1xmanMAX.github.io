@@ -11,7 +11,7 @@ Para todo lo que no es un documento: fotos que quieres marcar, vídeos de una cl
 1. Toca una foto en un chat. Se abre en el lienzo, lista para anotar encima. ![Una foto de una pared con la grieta rodeada y el texto «Revisar fisura»](foto:lienzo-foto/001)
 2. Toca un vídeo. Toca la pantalla para pausar o seguir. (vídeo: avanzar un vídeo deslizando a un lado y subir el volumen, 6–8 s)
 3. Toca un audio para reproducirlo en el propio chat.
-4. Toca un ZIP. Se abre su carpeta («ZIP · N archivos»); toca cualquier archivo para abrirlo en su visor.
+4. Toca un ZIP. Se abre su carpeta («ZIP · N archivos»); toca cualquier archivo para abrirlo en su visor. ![La carpeta Practica3 del ZIP con Calculos, Fotos, Teoria, el acta y el LEEME](foto:zip-carpeta/003)
 
 ## Imágenes
 
