@@ -8,7 +8,7 @@ Para leer apuntes, normas, planos en PDF o cualquier documento, escribir encima 
 
 ## Cómo se usa
 
-1. Toca un PDF en un chat, ábrelo con el mosaico **Abrir un archivo** de Funciones o desde otra app con **Abrir con › PinDesk**. ![El PDF del tema 4 abierto, con el riel de la derecha](foto:pdf-leer/001)
+1. Toca un PDF en un chat, ábrelo con el mosaico **Abrir un archivo** de Funciones o desde otra app con **Abrir con › PinDesk**. ![El PDF del tema 4 abierto, con el riel de la derecha](foto:pdf-leer/003)
 2. Desliza para pasar las páginas y pellizca para ampliar. Toca la pantalla para ver u ocultar los mandos.
 3. En el **riel de la derecha** tienes tres botones que salen en todos los visores:
    - **Marcador**: planta un marcador (con un emoji) donde estás. Mantén pulsado para quitarlo.
