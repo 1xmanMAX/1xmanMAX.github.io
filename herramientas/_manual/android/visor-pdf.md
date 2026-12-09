@@ -15,7 +15,7 @@ Para leer apuntes, normas, planos en PDF o cualquier documento, escribir encima 
    - **Anotar** (lápiz): pasa de mirar a escribir encima con todas las herramientas de dibujo. Toca **Dejar de anotar** para volver a mirar.
    - **Marco**: marca partes numeradas de la página para imprimirlas o compartirlas.
 4. Anota con el lápiz y toca **Listo** arriba (o **Dejar de anotar** en el riel) para volver a leer.
-5. Usa la pastilla de arriba para **Escuchar** el texto, **Desplazar sola**, **Compartir** y cambiar entre modo día y noche (luna y sol).
+5. Usa la pastilla de arriba para **Escuchar** el texto, **Desplazar sola**, **Compartir** y cambiar entre modo día y noche (luna y sol). ![La barra de Desplazar sola con 230 palabras por minuto y la pausa](foto:pdf-desplazar-sola/004)
 
 ```escena pdf-anotar
 alt: Se toca Anotar en el riel, se subraya en rojo la definición clave y se rodea a mano la fórmula de rigidez; al tocar Listo se vuelve a leer con lo anotado encima de la hoja.
@@ -33,7 +33,7 @@ Cada función del visor, en su vídeo corto: [Lienzo y visores](lienzo-y-visores
 | **Compartir** | El PDF tal cual, con lo anotado, solo los marcos o como página web. Ver [Compartir y abrir con PinDesk](compartir-y-abrir-con.md). |
 | Luna / sol | Modo noche (página oscura) o día. Se recuerda en este teléfono. |
 
-Con **Desplazar sola**, abajo sale una barra con la velocidad en palabras por minuto, **−** y **+** para cambiarla, la pausa y a qué hora terminarás de leer. ![La barra de Desplazar sola con 230 palabras por minuto y la pausa](foto:pdf-desplazar-sola/004) ![La barra en pausa: «Terminas en menos de 1 min»](foto:pdf-desplazar-sola/005)
+Con **Desplazar sola**, abajo sale una barra con la velocidad en palabras por minuto, **−** y **+** para cambiarla, la pausa y a qué hora terminarás de leer.
 
 A los lados aparecen unos mandos para dejar más espacio a la izquierda o a la derecha del documento y un candado para bloquear el desplazamiento lateral.
 

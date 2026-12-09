@@ -69,7 +69,7 @@ En un cuaderno: **+ Añadir hoja**, **Insertar hoja debajo**, **Subir hoja**, **
 - **Piezas**: componentes que guardas tal como están (★) para reutilizarlos.
 - En [Comunidad](integraciones.md) puedes descargar figuras de otras personas.
 
-![El menú Más del lienzo con el papel, Tablas de coordenadas y Hoja adhesiva](foto:lienzo-menu/005) ![Una hoja adhesiva con «Entregar el viernes»](foto:lienzo-menu/062) ![La galería de Piezas de anotar: nota adhesiva, pegatina, sello, visto bueno…](foto:lienzo-menu/066)
+![El menú Más del lienzo con el papel, Tablas de coordenadas y Hoja adhesiva](foto:lienzo-menu/005) ![La galería de Piezas de anotar: nota adhesiva, pegatina, sello, visto bueno…](foto:lienzo-menu/066)
 
 ## Varios lienzos a la vez
 
