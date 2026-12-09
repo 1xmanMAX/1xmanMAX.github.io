@@ -174,7 +174,7 @@ pie: Navega por sus carpetas y abre cada archivo con su visor, sin descomprimir 
 
 ## Qué formatos abre PinDesk
 
-La columna «En vídeo» dice qué está grabado en esta página. Lo demás funciona igual en la app: toca el formato para ver sus pasos.
+La columna «En vídeo» dice qué tiene ya su vídeo en este manual. Lo demás funciona igual en la app: toca el formato para ver sus pasos.
 
 | Formato | Extensiones | En vídeo |
 |---|---|---|
@@ -192,7 +192,7 @@ La columna «En vídeo» dice qué está grabado en esta página. Lo demás func
 | [Modelos estructurales](modelos-estructurales.md) | .e2k, .s2k… | No |
 | [Croquis 3D](croquis-3d.md) | .obj | No |
 | [Cronogramas y presupuestos](cronogramas-y-presupuestos.md) | .mpp, .xer, .bc3 | No |
-| [Puntos de replanteo](replanteo.md) | .csv | No |
+| [Puntos de replanteo](replanteo.md) | .txt, .csv | Sí |
 
 Todo lo de esta página funciona sin conexión. Los archivos y lo que anotas se quedan en tu teléfono y viajan solo a tus aparatos al sincronizar.
 

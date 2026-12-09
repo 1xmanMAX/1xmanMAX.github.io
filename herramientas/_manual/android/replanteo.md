@@ -2,6 +2,15 @@
 
 Lleva tus puntos de replanteo al campo, márcalos como hechos y apunta lo que tomas con la estación total.
 
+```escena replanteo-puntos
+alt: Se abre un archivo de puntos de una parcela y salen en el plano con su nombre; se cambian las etiquetas para ver código y cota, se abre la leyenda de códigos, se toca el punto 17 y salen su norte, su este y su cota; con Medir, de 7 a 9 salen la distancia horizontal e inclinada, el desnivel, la pendiente y el azimut.
+pie: Los puntos del topógrafo, en el plano y con sus códigos. Toca uno para ver sus coordenadas o mide entre dos con **Medir**.
+```
+
+::: situacion
+Compruebas en el móvil los puntos que tomó el topógrafo.
+:::
+
 ## Para qué sirve
 
 Para el trabajo de topografía en obra: ver en el teléfono la lista de puntos que hay que replantear, saber cuáles faltan, calcular desde la estación el azimut y la distancia a cada uno, y apuntar los puntos que vas tomando para exportarlos luego a Civil 3D.
@@ -11,7 +20,7 @@ Para el trabajo de topografía en obra: ver en el teléfono la lista de puntos q
 ### Replantear puntos
 
 1. Manda a un chat el archivo de puntos (.txt o .csv con nombre, norte, este, cota y código, por ejemplo en formato PNEZD de Civil 3D).
-2. Un .txt de puntos se abre directamente en la pantalla de replanteo. Un .csv se abre como tabla: mantén pulsado el mensaje (o usa el menú **⋮** de la tabla) y toca **Ver puntos en plano**. (captura: la pantalla de replanteo con los puntos en el plano y el contador de hechos)
+2. Un .txt de puntos se abre directamente en la pantalla de replanteo. Un .csv se abre como tabla: mantén pulsado el mensaje (o usa el menú **⋮** de la tabla) y toca **Ver puntos en plano**. ![Los puntos de una parcela en el plano, con su nombre](foto:replanteo-puntos/001)
 3. PinDesk te enseña el **Formato detectado** (columnas, separador, cabecera). Si el dibujo sale girado o en espejo, toca el **Orden de las coordenadas** para cambiarlo.
 4. Cambia entre **Plano** y **Lista**. En la lista filtra por **Todos**, **Faltan** o **Hechos**, o usa **Buscar punto por nombre**.
 5. Toca un punto y luego **Marcar hecho**. El contador dice «N de M hechos». **Siguiente que falta** te lleva al próximo. (vídeo: marcar un punto como hecho y pasar al siguiente, 6–8 s)
@@ -33,6 +42,7 @@ Elige la **Estación** y el **Punto atrás**. Para cada punto verás el **Azimut
 - **Malla**: sin malla, automática según el zoom o fija.
 - **Unir puntos**: sin unir, en el orden del archivo o en el orden en que los toques. **Borrar el trazo** lo quita.
 - **Etiquetas**: ninguna, nombre, nombre y código, o nombre, código y cota. **Leyenda de códigos** con sus colores.
+- **Medir** (la regla de arriba): toca dos puntos y verás la distancia horizontal e inclinada, el desnivel, la pendiente y el azimut.
 - **Ver todos los puntos**, **Ver como tabla**, **Ver como texto** y **Ver en 3D** (con la superficie del terreno).
 - **Vista de satélite** de fondo, con el sistema de coordenadas elegido (menú **⋮**). Ver [Planos georreferenciados](planos-georreferenciados.md).
 
