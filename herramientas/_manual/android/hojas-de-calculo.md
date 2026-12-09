@@ -8,11 +8,16 @@ Para consultar un presupuesto, una lista de materiales o una tabla de datos que 
 
 ## Cómo se usa
 
-1. Toca la hoja de cálculo en un chat o ábrela con **Abrir un archivo** o **Abrir con › PinDesk**. (captura: el presupuesto del chat Ejemplos abierto en el visor de hojas)
+1. Toca la hoja de cálculo en un chat o ábrela con **Abrir un archivo** o **Abrir con › PinDesk**. ![El presupuesto de una reforma en CSV abierto en el visor de hojas](foto:hoja-csv/001)
 2. Desliza para recorrer las celdas y pellizca para ampliar.
 3. Cambia de hoja con las pestañas de abajo, como en Excel.
-4. Toca una celda para ver lo que se puede hacer con ella: **Copiar**, leer su nota o ver su lista. (vídeo: cambiar de hoja y copiar una celda, 6–8 s)
+4. Toca una celda para ver lo que se puede hacer con ella: **Copiar**, leer su nota o ver su lista.
 5. Toca **Anotar** en el riel de la derecha para escribir encima; **Marcador** y **Marco** funcionan como en los demás visores.
+
+```escena hoja-csv
+alt: Se abre el presupuesto de una reforma en CSV con sus partidas e importes en columnas; se toca una celda y sale su menú con Copiar; luego, con Anotar, se rodea la partida más cara.
+pie: Toca una celda para copiarla y anota encima con el riel, como en un PDF.
+```
 
 ## Formatos
 

@@ -4,5 +4,8 @@
   {"escena": "capturas-galeria", "titulo": "Encontrar la factura de la luz", "texto": "Busca «luz» y aparece la captura por el texto que tiene dentro.", "pagina": "capturar.md"},
   {"escena": "grabar-reunion", "titulo": "Grabar la clase entera", "texto": "Marca lo importante, pausa en el descanso y se guarda en el chat.", "pagina": "voz-y-dictado.md"},
   {"escena": "chats-buscar", "titulo": "¿Qué dijo el fontanero?", "texto": "Una palabra y encuentras el mensaje en todos tus chats.", "pagina": "chats.md"},
-  {"escena": "asistente", "titulo": "Pídeselo al agente", "texto": "La píldora está en todas las pantallas: un toque y le dices qué hacer.", "pagina": "asistente-ia.md"}
+  {"escena": "asistente", "titulo": "Pídeselo al agente", "texto": "La píldora está en todas las pantallas: un toque y le dices qué hacer.", "pagina": "asistente-ia.md"},
+  {"escena": "pdf-anotar", "titulo": "Subraya el PDF del examen", "texto": "Toca el lápiz, rodea la fórmula y «Listo»: queda guardado en el PDF.", "pagina": "lienzo-y-visores.md"},
+  {"escena": "lienzo-figuras", "titulo": "Un esquema limpio sin regla", "texto": "Rectángulos, círculos y flechas exactos con «Figuras perfectas».", "pagina": "lienzo-y-visores.md"},
+  {"escena": "lienzo-foto", "titulo": "Marca la grieta en la foto", "texto": "La foto se abre lista para anotar; la original no se toca.", "pagina": "lienzo-y-visores.md"}
 ]

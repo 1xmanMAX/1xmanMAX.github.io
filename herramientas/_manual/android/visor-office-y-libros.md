@@ -33,6 +33,11 @@ El libro se abre en el visor de documentos, con el texto que se adapta a la pant
 
 ## Notas y texto
 
+```escena nota-markdown
+alt: Se abre el acta del grupo: título, asistentes, tareas con casillas, una tabla de plazos y una cita; se toca Escribir, se añade texto, se guarda y se vuelve a ver la nota compuesta.
+pie: Títulos, listas con casillas y tablas, compuestas al abrir. **Escribir** para cambiarlas y **Ver la nota** para volver a verla compuesta.
+```
+
 Una nota en Markdown se ve compuesta (títulos, listas, negritas) y se edita en el editor de notas. Un texto llano se ve tal cual.
 
 ## Páginas web (HTML)

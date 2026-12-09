@@ -8,11 +8,18 @@ El lienzo es una mesa infinita para dibujar, calcar o resolver un ejercicio. El 
 
 ## Cómo se usa
 
-1. En Funciones toca **Nuevo lienzo** (o en un chat, el clip › **Lienzo**). PinDesk pregunta **¿Qué quieres crear?**: **Lienzo** («Una mesa infinita para dibujar») o **Cuaderno** («Hojas A4 de cuaderno, una debajo de otra»). (captura: el diálogo ¿Qué quieres crear? con Lienzo y Cuaderno)
+1. En Funciones toca **Nuevo lienzo** (o en un chat, el clip › **Lienzo**). PinDesk pregunta **¿Qué quieres crear?**: **Lienzo** («Una mesa infinita para dibujar») o **Cuaderno** («Hojas A4 de cuaderno, una debajo de otra»). ![El diálogo «¿Qué quieres crear?» con Lienzo y Cuaderno](foto:lienzo-crear/001)
 2. Dibuja con un dedo o con el lápiz. Con **dos dedos** mueves y amplías el papel: nunca dibujan.
-3. Elige la herramienta en la barra: **Lápiz**, **Grafito**, **Marcador**, **Borrador**, **Rectángulo**, **Elipse**, **Flecha**, **Línea**, **Texto**, **Cota**… (vídeo: dibujar un rectángulo con el segundo dedo apoyado para que salga perfecto, y acotarlo, 8–10 s)
-4. Para deshacer, toca la pantalla **con dos dedos a la vez**. Rehacer está en la barra de arriba, junto a deshacer.
+3. Elige la herramienta en la barra: **Lápiz**, **Grafito**, **Marcador**, **Borrador**, **Rectángulo**, **Elipse**, **Flecha**, **Línea**, **Texto**, **Cota**…
+4. Para deshacer, toca la pantalla **con dos dedos a la vez** o toca **Deshacer** abajo; **Rehacer** está a su lado.
 5. Lo que dibujas se guarda solo, en el chat de donde vino.
+
+```escena lienzo-dibujar
+alt: Se toca Editar y Lápiz y se dibuja a mano la curva de momentos; se cambia el color a rojo y el grosor para subrayar, se resalta la curva con Marcador y se borra un tramo con Borrador.
+pie: **Lápiz** con presión, **Marcador** para resaltar y **Borrador**. El color y el grosor, en el panel lateral.
+```
+
+Cada función del lienzo y de los visores, en su vídeo corto: [Lienzo y visores](lienzo-y-visores.md).
 
 ## Herramientas
 
@@ -30,14 +37,29 @@ Algunas tienen más opciones en la barra de estilo (color con **Cuentagotas**, *
 
 ## Figuras perfectas y el imán
 
+```escena lienzo-figuras
+alt: Con Rectángulo, Elipse, Flecha, Línea y Nube de revisión se dibuja el esquema de un pórtico; con «Figuras perfectas» activado el círculo sale redondo.
+pie: Rectángulo, elipse, flecha, línea y nube de revisión. Con **Figuras perfectas** el círculo sale redondo y el cuadrado, cuadrado.
+```
+
 - Mientras dibujas una figura, **apoya un segundo dedo**: el trazo sale exacto (círculo, cuadrado, 45°). También hay un interruptor **Figuras perfectas**.
 - El **Imán** hace que el dedo se pegue a esquinas, puntos medios, centros, intersecciones, el eje y los bordes. Se configura en **Ajustes › Dibujar › Imán**.
 
 ## Medir con la escala
 
+```escena lienzo-medir
+alt: Con Escalar se traza el borde del salón y en «¿Cuánto mide de verdad?» se escribe 4,20 m y se toca Calibrar; después se acota el otro lado y la cota sale en metros.
+pie: Calibra con una medida que sepas y las cotas salen en metros.
+```
+
 Calibra la escala trazando una raya sobre algo cuya medida conozcas y escríbela (**Calibrar**). Desde ahí, las cotas salen en esa unidad. **Quitar la escala** vuelve a píxeles.
 
 ## Cuadernos
+
+```escena lienzo-cuaderno
+alt: En un cuaderno se escriben dos líneas a mano, se toca «+ Añadir hoja» y aparece una segunda hoja A4 debajo; en «Papel del cuaderno…» se elige Cuadros.
+pie: Añade hojas, cambia la pauta (lisa, cuadros, rayas o puntos) y compártelo como PDF.
+```
 
 En un cuaderno: **+ Añadir hoja**, **Insertar hoja debajo**, **Subir hoja**, **Bajar hoja**, **Quitar hoja**, **Papel de esta hoja…** (tamaño y pauta), **Ver la hoja entera**, **Ir a la primera hoja** e **Ir a la última hoja**. En Funciones, **Cuadernos** reúne todos los cuadernos de todos tus chats.
 
@@ -66,6 +88,11 @@ En la baraja, mantén pulsada una tarjeta para reordenarla. **Guardar grupo** ap
 En cualquier visor, el botón **Anotar** del riel abre estas mismas herramientas. El toque de dos dedos deshace y el de tres rehace también ahí. Qué herramientas salen en cada sitio se elige en **Ajustes › Dibujar**: **Herramientas en todos los sitios**, **Barra del lienzo**, **Barra del pin**, **Barra de la pantalla**, **Barra del lector**, **Barra del plano**, etc. **Modo guía** añade un lápiz azul para líneas de referencia, y **Mano con la que dibujas** coloca los paneles en el lado contrario a tu mano.
 
 ## Compartir un dibujo
+
+```escena lienzo-compartir
+alt: Se toca Compartir en la pastilla y sale la hoja «Compartir» con los formatos Imagen, PDF, SVG, Página web y Archivo editable; al elegir uno se ve cuánto pesa.
+pie: Con el lienzo abierto, **Compartir** en la pastilla: imagen, PDF, SVG, página web o el archivo editable. Luego eliges la app con la que mandarlo.
+```
 
 Desde el chat (mantener pulsado › **Compartir**): **Compartir como imagen**, **Compartir como PDF**, **Como página web** o **Editable (.pindesk)**. Ver [Compartir y abrir con PinDesk](compartir-y-abrir-con.md).
 

@@ -8,12 +8,17 @@ Para todo lo que no es un documento: fotos que quieres marcar, vídeos de una cl
 
 ## Cómo se usa
 
-1. Toca una foto en un chat. Se abre en el lienzo, lista para anotar encima. (captura: una foto abierta con la barra de dibujo)
+1. Toca una foto en un chat. Se abre en el lienzo, lista para anotar encima. ![Una foto de una pared con la grieta rodeada y el texto «Revisar fisura»](foto:lienzo-foto/001)
 2. Toca un vídeo. Toca la pantalla para pausar o seguir. (vídeo: avanzar un vídeo deslizando a un lado y subir el volumen, 6–8 s)
 3. Toca un audio para reproducirlo en el propio chat.
 4. Toca un ZIP. Se abre su carpeta («ZIP · N archivos»); toca cualquier archivo para abrirlo en su visor.
 
 ## Imágenes
+
+```escena lienzo-foto
+alt: Una foto de una pared con una grieta se abre desde el chat; se rodea la grieta con una nube de revisión, se dibuja una flecha y se escribe «Revisar fisura».
+pie: Una foto del chat se abre lista para anotar; la original no se toca.
+```
 
 Formatos: .png, .jpg, .jpeg, .webp, .gif, .bmp, .heic y .heif. Una foto se abre en el editor de lienzos con todas las herramientas de [Dibujo y anotación](lienzo-y-cuadernos.md). Lo que dibujes se guarda aparte; la foto original no se toca.
 
@@ -34,6 +39,11 @@ Formatos: .mp4, .m4v, .3gp, .webm, .mkv y .mov.
 Las notas de voz y los audios se reproducen en el chat, con una barra compacta de lo que suena que te sigue por la app. Con **Música** (en el clip) puedes guardar una canción con su letra y verla como karaoke. Ver [Voz, reuniones y clases](voz-y-dictado.md).
 
 ## Carpetas ZIP
+
+```escena zip-carpeta
+alt: Se abre la entrega de la práctica en ZIP: arriba «ZIP · 5 archivos» y su árbol de carpetas; se entra en Teoria y se toca el PDF, que se abre en el visor.
+pie: Un ZIP se abre como carpeta: navega por ella y abre cada archivo con su visor, sin descomprimir nada a mano.
+```
 
 Un ZIP del chat se abre como una carpeta solo para mirar: su árbol de carpetas y archivos. Cada archivo se abre con su visor, y lo que necesita (por ejemplo, las referencias de un plano o su ortofoto) se saca a su lado para que funcione. Si el ZIP es un eTransmit de AutoCAD, arriba sale su **Plano principal**. Por seguridad, los archivos con rutas peligrosas no se muestran.
 

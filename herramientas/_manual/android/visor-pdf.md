@@ -8,14 +8,21 @@ Para leer apuntes, normas, planos en PDF o cualquier documento, escribir encima 
 
 ## Cómo se usa
 
-1. Toca un PDF en un chat, ábrelo con el mosaico **Abrir un archivo** de Funciones o desde otra app con **Abrir con › PinDesk**. (captura: un PDF abierto con el riel de la derecha)
+1. Toca un PDF en un chat, ábrelo con el mosaico **Abrir un archivo** de Funciones o desde otra app con **Abrir con › PinDesk**. ![El PDF del tema 4 abierto, con el riel de la derecha](foto:pdf-leer/001)
 2. Desliza para pasar las páginas y pellizca para ampliar. Toca la pantalla para ver u ocultar los mandos.
 3. En el **riel de la derecha** tienes tres botones que salen en todos los visores:
    - **Marcador**: planta un marcador (con un emoji) donde estás. Mantén pulsado para quitarlo.
    - **Anotar** (lápiz): pasa de mirar a escribir encima con todas las herramientas de dibujo. Toca **Dejar de anotar** para volver a mirar.
    - **Marco**: marca partes numeradas de la página para imprimirlas o compartirlas.
-4. Anota con el lápiz y toca **Dejar de anotar**. Verás «Anotación guardada en el PDF». (vídeo: abrir un PDF, tocar Anotar, subrayar una línea a mano y dejar de anotar, 8–10 s)
+4. Anota con el lápiz y toca **Dejar de anotar**. Verás «Anotación guardada en el PDF».
 5. Usa la pastilla de arriba para **Escuchar** el texto, **Desplazar sola**, **Compartir** y cambiar entre modo día y noche (luna y sol).
+
+```escena pdf-anotar
+alt: Se toca Anotar en el riel, se subraya la definición clave y se rodea a mano la fórmula de rigidez; al tocar Listo aparece «Anotación guardada en el PDF».
+pie: Toca **Anotar** en el riel, subraya o rodea, y **Listo**. Lo anotado se guarda en el PDF.
+```
+
+Cada función del visor, en su vídeo corto: [Lienzo y visores](lienzo-y-visores.md).
 
 ## La pastilla de arriba
 
@@ -30,13 +37,28 @@ A los lados aparecen unos mandos para dejar más espacio a la izquierda o a la d
 
 ## Marcar texto
 
+```escena pdf-marcar-texto
+alt: Se mantiene pulsada una palabra y se arrastra hasta el final de la línea; en la barrita de abajo se toca Resaltar y se cambia el color; luego otra línea se marca con Ondulada.
+pie: Mantén pulsada una palabra y arrastra: **Resaltar**, **Subrayar**, **Ondulada**, **Tachar** o **Tapar**.
+```
+
 Mantén pulsada la primera palabra y arrastra hasta donde quieras: la selección te va siguiendo, también entre páginas. Abajo aparece una barrita para **Resaltar**, **Subrayar**, **Ondulada**, **Tachar**, **Tapar** o **Copiar**, y elegir el **Color**. **Quitar la marca** la borra. Las marcas viajan a tus otros aparatos con el resto de lo anotado.
 
 ## Tomar: fórmulas, gráficas e imágenes
 
+```escena pdf-tomar
+alt: Se toca Tomar en el riel y después la fórmula de momentos; queda recuadrada como Fórmula y, al guardarla, sale «Guardado en Mías».
+pie: Toca una fórmula, una gráfica o una imagen del PDF y guárdala para tus lienzos o cópiala como texto.
+```
+
 El botón **Tomar** recorta del documento una fórmula, una gráfica, una imagen o un trozo de texto. Toca lo que quieres o arrastra para enmarcarlo (**Rectángulo** o **Lazo**; **Agrupar más** o **Agrupar menos** ajusta qué se coge). Luego elige: **Copiar texto**, **Copiar imagen**, **Guardar en Mías** (para usarla en tus lienzos) o compartir, con **Colores originales**, **En negro**, **En blanco** o **Sin fondo blanco**. En una página escaneada se recorta como imagen. El dibujo del botón se cambia manteniéndolo pulsado o en **Ajustes › PDF › Icono de Tomar**.
 
 ## Marcos e imprimir
+
+```escena pdf-marcos-imprimir
+alt: Con «Marcos para imprimir» se enmarcan el ejercicio 3 y una tabla, que quedan como Marco 1 y Marco 2; después salen las opciones «Imprimir los marcos» e «Imprimir todo».
+pie: Enmarca el ejercicio y la tabla; **Imprimir los marcos** los saca numerados.
+```
 
 Con **Marco**, arrastra sobre la página para marcar partes numeradas («Marco 1», «Marco 2»…). Desde el menú puedes **Imprimir los marcos** o **Imprimir todo**, y mostrar u ocultar la lista de marcos y de marcadores para saltar a cada uno.
 

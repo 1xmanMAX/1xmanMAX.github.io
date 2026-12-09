@@ -27,6 +27,7 @@ PinDesk para Android junta en tus chats todo lo que usas a diario: capturas que 
 
 ## Visores
 
+- [Lienzo y visores, en vídeo](lienzo-y-visores.md)
 - [Visor de PDF](visor-pdf.md)
 - [Word, PowerPoint, libros y notas](visor-office-y-libros.md)
 - [Hojas de cálculo](hojas-de-calculo.md)
@@ -40,6 +41,7 @@ PinDesk para Android junta en tus chats todo lo que usas a diario: capturas que 
 
 ## Dibujo y anotación
 
+- [Lienzo y visores](lienzo-y-visores.md)
 - [Lienzo, cuadernos y anotación](lienzo-y-cuadernos.md)
 - [Croquis 3D](croquis-3d.md)
 
