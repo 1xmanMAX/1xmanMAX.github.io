@@ -10,14 +10,23 @@ Para consultar un presupuesto, una lista de materiales o una tabla de datos que 
 
 1. Toca la hoja de cálculo en un chat o ábrela con **Abrir un archivo** o **Abrir con › PinDesk**. ![El presupuesto de una reforma en CSV abierto en el visor de hojas](foto:hoja-csv/001)
 2. Desliza para recorrer las celdas y pellizca para ampliar.
-3. Cambia de hoja con las pestañas de abajo, como en Excel.
+3. Cambia de hoja con las pestañas de abajo, como en Excel. ![La pestaña Asistencia de un libro de Excel con dos hojas](foto:hoja-excel/013)
 4. Toca una celda para ver lo que se puede hacer con ella: **Copiar**, leer su nota o ver su lista.
 5. Toca **Anotar** en el riel de la derecha para escribir encima; **Marcador** y **Marco** funcionan como en los demás visores.
 
 ```escena hoja-csv
-alt: Se abre el presupuesto de una reforma en CSV con sus partidas e importes en columnas; se toca una celda y sale su menú con Copiar; luego, con Anotar, se rodea la partida más cara.
-pie: Toca una celda para copiarla y anota encima con el riel, como en un PDF.
+alt: Se abre el presupuesto de una reforma en CSV y se desliza hasta los importes; se mantiene pulsada una celda y se arrastra para elegir la fila de la partida más cara, se resalta en amarillo y, con Anotar y el lápiz, se rodea su importe.
+pie: Mantén pulsada una celda y arrastra para marcar varias; con **Anotar** escribes encima a mano, como en un PDF.
 ```
+
+```escena hoja-excel
+alt: Se abre un libro de Excel con las notas de seis alumnos; se desliza hasta la columna de la media, calculada con su fórmula; se toca la pestaña Asistencia y después Compartir, que ofrece imagen, PDF o página web de las hojas elegidas y dice cuánto pesa.
+pie: Cambia de hoja con las pestañas de abajo. Al compartir eliges qué hojas van y en qué formato; como página web, las fórmulas siguen calculando.
+```
+
+## Marcar celdas
+
+Mantén pulsada una celda y arrastra para elegir varias. Abajo sale una barra con los colores y **Resaltar**, **Subrayar**, **Ondulada**, **Tachar**, **Tapar** o **Círculo a mano**; **Quitar la marca** la borra.
 
 ## Formatos
 

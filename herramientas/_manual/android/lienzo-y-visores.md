@@ -150,20 +150,27 @@ pie: La luna oscurece la página; **Compartir** lo manda tal cual o con lo anota
 ### Notas con formato
 
 ```escena nota-markdown
-alt: Se abre el acta del grupo: título, asistentes, tareas con casillas, una tabla de plazos y una cita; se toca Escribir, se añade texto, se guarda y se vuelve a ver la nota compuesta.
+alt: Se abre el acta del grupo con su título, los acuerdos con casillas, una tabla de plazos y una cita; se toca Escribir, se añade «(borrador el 14/12)» a una tarea y, de vuelta a la vista, la nota sale compuesta con el cambio.
 pie: Títulos, listas con casillas y tablas, compuestas al abrir. **Escribir** para cambiarlas.
 ```
 
 ### Hojas de cálculo sin Excel
 
 ```escena hoja-csv
-alt: Se abre el presupuesto de una reforma en CSV con sus partidas e importes en columnas; se toca una celda y sale su menú con Copiar; luego, con Anotar, se rodea la partida más cara.
-pie: Abre CSV y libros de Excel en el teléfono, toca una celda para copiarla y anota encima.
+alt: Se abre el presupuesto de una reforma en CSV y se desliza hasta los importes; se mantiene pulsada una celda y se arrastra para elegir la fila de la partida más cara, se resalta en amarillo y, con Anotar y el lápiz, se rodea su importe.
+pie: Mantén pulsada una celda y arrastra para elegir varias: **Resaltar**, **Subrayar**, **Tachar**… Con **Anotar** escribes encima a mano.
 ```
 
 ::: situacion
 Revisas el presupuesto de la reforma y rodeas la partida más cara.
 :::
+
+### Varias hojas, como en Excel
+
+```escena hoja-excel
+alt: Se abre un libro de Excel con las notas de seis alumnos; se desliza hasta la columna de la media, calculada con su fórmula; se toca la pestaña Asistencia y después Compartir, que ofrece imagen, PDF o página web de las hojas elegidas y dice cuánto pesa.
+pie: Cambia de hoja con las pestañas de abajo. Al compartir eliges qué hojas van y en qué formato; como página web, las fórmulas siguen calculando.
+```
 
 ### Un ZIP se abre como carpeta
 
@@ -182,7 +189,7 @@ La columna «En vídeo» dice qué tiene ya su vídeo en este manual. Lo demás 
 | [Notas y texto](visor-office-y-libros.md) | .md, .txt, .srt… | Sí, la nota |
 | [Word y PowerPoint](visor-office-y-libros.md) | .docx, .pptx… | No |
 | [Libros y páginas web](visor-office-y-libros.md) | .epub, .html | No |
-| [Hojas de cálculo](hojas-de-calculo.md) | .csv, .xlsx, .ods… | Sí, el CSV |
+| [Hojas de cálculo](hojas-de-calculo.md) | .csv, .xlsx, .ods… | Sí |
 | [Imágenes](imagenes-video-zip.md) | .jpg, .png, .heic… | Sí |
 | [ZIP](imagenes-video-zip.md) | .zip | Sí |
 | [Vídeo y audio](imagenes-video-zip.md) | .mp4, .mov… | No |
