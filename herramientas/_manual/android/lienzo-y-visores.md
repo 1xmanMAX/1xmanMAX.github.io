@@ -24,28 +24,28 @@ Empieza la clase de Estructuras: abres un cuaderno y tomas apuntes a mano.
 ### Dibuja como en papel
 
 ```escena lienzo-dibujar
-alt: Se toca Editar y Lápiz y se dibuja a mano la curva de momentos; se cambia el color a rojo y el grosor para subrayar, se resalta la curva con Marcador y se borra un tramo con Borrador.
+alt: Con Lápiz se dibuja a mano la curva de momentos y se escribe «Mmax»; en rojo y más grueso se subraya, con Marcador se resalta el fondo de la curva y con Borrador se quita una raya de más.
 pie: **Lápiz** con presión, **Marcador** para resaltar y **Borrador**. El color y el grosor, en el panel lateral.
 ```
 
 ### Figuras exactas
 
 ```escena lienzo-figuras
-alt: Con Rectángulo, Elipse, Flecha, Línea y Nube de revisión se dibuja el esquema de un pórtico; con «Figuras perfectas» activado el círculo sale redondo.
+alt: Con «Figuras perfectas» activado se dibujan un rectángulo, un círculo redondo, una flecha, una línea y una nube de revisión.
 pie: Rectángulo, elipse, flecha, línea y nube de revisión. Con **Figuras perfectas** el círculo sale redondo y el cuadrado, cuadrado.
 ```
 
 ### Rotula y numera
 
 ```escena lienzo-texto
-alt: Con Texto se toca junto al pórtico y se escribe «Pórtico A»; después, con Numerar, tres toques en los nudos ponen 1, 2 y 3.
+alt: Con Texto se toca encima del pórtico y se escribe «Pórtico A»; después, con Numerar, tres toques en los nudos ponen 1, 2 y 3.
 pie: Toca donde va el texto y escribe. **Numerar** pone 1, 2, 3 con cada toque.
 ```
 
 ### Mide sobre el dibujo
 
 ```escena lienzo-medir
-alt: Con Escalar se traza el borde del salón y en «¿Cuánto mide de verdad?» se escribe 4,20 m y se toca Calibrar; después se acota el otro lado y la cota sale en metros.
+alt: Con Escalar se traza el lado de arriba del salón; en «¿Cuánto mide de verdad?» se escribe 4,20 m y se toca Calibrar; después se acotan los lados y las cotas salen en metros.
 pie: Calibra con una medida que sepas y las cotas salen en metros.
 ```
 
@@ -56,10 +56,17 @@ alt: Con Seleccionar se toca un rectángulo y aparecen sus asas; se arrastra a o
 pie: Toca para elegir, arrastra para mover y tira de una esquina para escalar. **Deshacer** y **Rehacer**, abajo.
 ```
 
+### Acércate sin perderte
+
+```escena lienzo-zoom
+alt: Se pellizca con dos dedos para ampliar el pórtico hasta el 287 %, se pasea con los dos dedos y Encuadrar lo devuelve entero a la vista.
+pie: Pellizca para ampliar y pasea con dos dedos; **Encuadrar** lo trae todo a la vista.
+```
+
 ### Marca lo que importa en una foto
 
 ```escena lienzo-foto
-alt: Una foto de una pared con una grieta se abre desde el chat; se rodea la grieta con una nube de revisión, se dibuja una flecha y se escribe «Revisar fisura».
+alt: Una foto de una pared con una grieta se abre desde el chat; se rodea la grieta con una nube de revisión roja, se dibuja una flecha y se escribe «Revisar fisura».
 pie: Una foto del chat se abre lista para anotar; la original no se toca.
 ```
 
@@ -70,22 +77,29 @@ En la visita de obra marcas la grieta y se la mandas al aparejador.
 ### Cuaderno de hojas A4
 
 ```escena lienzo-cuaderno
-alt: En un cuaderno se escriben dos líneas a mano, se toca «+ Añadir hoja» y aparece una segunda hoja A4 debajo; en «Papel del cuaderno…» se elige Cuadros.
-pie: Añade hojas, cambia la pauta (lisa, cuadros, rayas o puntos) y compártelo como PDF.
+alt: En un cuaderno de cuadros se escribe a mano «Estructuras II · Cross», se toca «+ Añadir hoja» y, al alejar, se ven dos hojas A4 («Hoja 1 de 2»); en Más › «Papel del cuaderno…» se elige rayas y se aplica.
+pie: Añade hojas A4 y cambia la pauta: lisa, cuadros, rayas, puntos y más.
+```
+
+### Más cosas: hoja adhesiva y piezas
+
+```escena lienzo-menu
+alt: En Más sale el menú del lienzo con el tipo, el papel, Tablas de coordenadas y Hoja adhesiva; se escribe «Entregar el viernes» en una hoja adhesiva y se inserta; después, en Piezas, se elige una pegatina y se pone en el dibujo.
+pie: Una **Hoja adhesiva** para lo que no puedes olvidar y **Piezas** para anotar: pegatinas, sellos, bocadillos, visto bueno…
 ```
 
 ### Compártelo como quieras
 
 ```escena lienzo-compartir
-alt: Se toca Compartir en la pastilla y sale la hoja «Compartir» con los formatos Imagen, PDF, SVG, Página web y Archivo editable; al elegir uno se ve cuánto pesa.
-pie: Imagen, PDF, SVG, página web o el archivo editable para seguir en otro aparato. Luego eliges la app con la que mandarlo.
+alt: Se toca Compartir en la pastilla y sale la hoja con los formatos; se elige Dibujo SVG y, al deslizar, aparecen Página web (HTML) y PinDesk (.pindesk); abajo, cuánto pesa.
+pie: Dibujo SVG, página web o el archivo de PinDesk para seguir en otro aparato. Ves cuánto pesa antes de mandarlo.
 ```
 
 ### Imprime por páginas
 
 ```escena lienzo-imprimir
-alt: Se mantiene pulsado «Marcos para imprimir» y sale «Qué imprimir» con Lienzo completo, Página 1 y Página 2, y el botón Imprimir.
-pie: Cada **Hoja** del lienzo es una página. Eliges cuáles y PinDesk las manda a la impresora del teléfono.
+alt: Un lienzo con dos láminas; se mantiene pulsado «Marcos para imprimir» y sale «Qué imprimir» con Lienzo completo, «Página 1 · Lámina 1» y «Página 2 · Lámina 2»; se marca Lienzo completo.
+pie: Cada **Hoja** del lienzo es una página. Eliges cuáles y tocas **Imprimir**; sigue el diálogo de impresión del teléfono.
 ```
 
 ## Visor de PDF
