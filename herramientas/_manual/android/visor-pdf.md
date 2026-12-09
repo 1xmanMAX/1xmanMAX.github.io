@@ -14,12 +14,12 @@ Para leer apuntes, normas, planos en PDF o cualquier documento, escribir encima 
    - **Marcador**: planta un marcador (con un emoji) donde estás. Mantén pulsado para quitarlo.
    - **Anotar** (lápiz): pasa de mirar a escribir encima con todas las herramientas de dibujo. Toca **Dejar de anotar** para volver a mirar.
    - **Marco**: marca partes numeradas de la página para imprimirlas o compartirlas.
-4. Anota con el lápiz y toca **Dejar de anotar**. Verás «Anotación guardada en el PDF».
+4. Anota con el lápiz y toca **Listo** arriba (o **Dejar de anotar** en el riel) para volver a leer.
 5. Usa la pastilla de arriba para **Escuchar** el texto, **Desplazar sola**, **Compartir** y cambiar entre modo día y noche (luna y sol).
 
 ```escena pdf-anotar
-alt: Se toca Anotar en el riel, se subraya la definición clave y se rodea a mano la fórmula de rigidez; al tocar Listo aparece «Anotación guardada en el PDF».
-pie: Toca **Anotar** en el riel, subraya o rodea, y **Listo**. Lo anotado se guarda en el PDF.
+alt: Se toca Anotar en el riel, se subraya en rojo la definición clave y se rodea a mano la fórmula de rigidez; al tocar Listo se vuelve a leer con lo anotado encima de la hoja.
+pie: Toca **Anotar** en el riel, subraya o rodea, y **Listo**: lo anotado se queda encima de la hoja.
 ```
 
 Cada función del visor, en su vídeo corto: [Lienzo y visores](lienzo-y-visores.md).
@@ -32,6 +32,8 @@ Cada función del visor, en su vídeo corto: [Lienzo y visores](lienzo-y-visores
 | **Desplazar sola** | Las páginas avanzan solas; con **Más deprisa** y **Más despacio** ajustas el ritmo, y **Dejar de desplazar** lo para. |
 | **Compartir** | El PDF tal cual, con lo anotado, solo los marcos o como página web. Ver [Compartir y abrir con PinDesk](compartir-y-abrir-con.md). |
 | Luna / sol | Modo noche (página oscura) o día. Se recuerda en este teléfono. |
+
+Con **Desplazar sola**, abajo sale una barra con la velocidad en palabras por minuto, **−** y **+** para cambiarla, la pausa y a qué hora terminarás de leer. ![La barra de Desplazar sola con 230 palabras por minuto y la pausa](foto:pdf-desplazar-sola/004) ![La barra en pausa: «Terminas en menos de 1 min»](foto:pdf-desplazar-sola/005)
 
 A los lados aparecen unos mandos para dejar más espacio a la izquierda o a la derecha del documento y un candado para bloquear el desplazamiento lateral.
 
@@ -47,8 +49,8 @@ Mantén pulsada la primera palabra y arrastra hasta donde quieras: la selección
 ## Tomar: fórmulas, gráficas e imágenes
 
 ```escena pdf-tomar
-alt: Se toca Tomar en el riel y después la fórmula de momentos; queda recuadrada como Fórmula y, al guardarla, sale «Guardado en Mías».
-pie: Toca una fórmula, una gráfica o una imagen del PDF y guárdala para tus lienzos o cópiala como texto.
+alt: Se toca Tomar en el riel y arriba sale «Toca una fórmula, una gráfica o una imagen; arrastra para enmarcar»; se arrastra sobre la fórmula de momentos, queda recuadrada como Fórmula y, al tocar Guardar, sale «Guardado en Mías».
+pie: Enmarca una fórmula, una gráfica o una imagen del PDF y guárdala en **Mías** para usarla en tus lienzos.
 ```
 
 El botón **Tomar** recorta del documento una fórmula, una gráfica, una imagen o un trozo de texto. Toca lo que quieres o arrastra para enmarcarlo (**Rectángulo** o **Lazo**; **Agrupar más** o **Agrupar menos** ajusta qué se coge). Luego elige: **Copiar texto**, **Copiar imagen**, **Guardar en Mías** (para usarla en tus lienzos) o compartir, con **Colores originales**, **En negro**, **En blanco** o **Sin fondo blanco**. En una página escaneada se recorta como imagen. El dibujo del botón se cambia manteniéndolo pulsado o en **Ajustes › PDF › Icono de Tomar**.

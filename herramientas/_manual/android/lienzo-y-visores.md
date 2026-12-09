@@ -123,8 +123,8 @@ pie: El PDF se dibuja como líneas y texto: la letra pequeña sigue nítida al a
 ### Escribe encima del PDF
 
 ```escena pdf-anotar
-alt: Se toca Anotar en el riel, se subraya la definición clave y se rodea a mano la fórmula de rigidez; al tocar Listo aparece «Anotación guardada en el PDF».
-pie: Toca **Anotar** en el riel, subraya o rodea, y **Listo**. Lo anotado se guarda en el PDF.
+alt: Se toca Anotar en el riel, se subraya en rojo la definición clave y se rodea a mano la fórmula de rigidez; al tocar Listo se vuelve a leer con lo anotado encima de la hoja.
+pie: Toca **Anotar** en el riel, subraya o rodea, y **Listo**: lo anotado se queda encima de la hoja.
 ```
 
 ::: situacion
@@ -155,8 +155,8 @@ pie: Enmarca el ejercicio y la tabla; **Imprimir los marcos** los saca numerados
 ### Llévate la fórmula
 
 ```escena pdf-tomar
-alt: Se toca Tomar en el riel y después la fórmula de momentos; queda recuadrada como Fórmula y, al guardarla, sale «Guardado en Mías».
-pie: Toca una fórmula, una gráfica o una imagen del PDF y guárdala para tus lienzos o cópiala como texto.
+alt: Se toca Tomar en el riel y arriba sale «Toca una fórmula, una gráfica o una imagen; arrastra para enmarcar»; se arrastra sobre la fórmula de momentos, queda recuadrada como Fórmula y, al tocar Guardar, sale «Guardado en Mías».
+pie: Enmarca una fórmula, una gráfica o una imagen del PDF y guárdala en **Mías** para usarla en tus lienzos.
 ```
 
 ### De noche y a compartir
