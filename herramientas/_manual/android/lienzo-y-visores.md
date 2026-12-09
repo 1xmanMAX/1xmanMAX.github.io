@@ -28,10 +28,6 @@ alt: Se toca Editar y Lápiz y se dibuja a mano la curva de momentos; se cambia 
 pie: **Lápiz** con presión, **Marcador** para resaltar y **Borrador**. El color y el grosor, en el panel lateral.
 ```
 
-::: situacion
-Resuelves el ejercicio 3 a mano y resaltas el máximo del diagrama de momentos.
-:::
-
 ### Figuras exactas
 
 ```escena lienzo-figuras
@@ -178,25 +174,25 @@ pie: Navega por sus carpetas y abre cada archivo con su visor, sin descomprimir 
 
 ## Qué formatos abre PinDesk
 
-La columna «En vídeo aquí» dice qué está grabado en esta página. Lo demás funciona igual en la app; sus pasos están en su página.
+La columna «En vídeo» dice qué está grabado en esta página. Lo demás funciona igual en la app: toca el formato para ver sus pasos.
 
-| Formato | Extensiones | En vídeo aquí | Página |
-|---|---|---|---|
-| PDF | .pdf | Sí: leer, anotar, marcar texto, marcadores, marcos, tomar y compartir | [Visor de PDF](visor-pdf.md) |
-| Notas y texto | .md, .txt, .log, .srt… | Sí, la nota Markdown | [Word, PowerPoint, libros y notas](visor-office-y-libros.md) |
-| Word y PowerPoint | .docx, .pptx y sus variantes | No, todavía | [Word, PowerPoint, libros y notas](visor-office-y-libros.md) |
-| Libros y páginas web | .epub, .html, .svg | No, todavía | [Word, PowerPoint, libros y notas](visor-office-y-libros.md) |
-| Hojas de cálculo | .csv, .tsv, .xlsx, .xls, .ods… | Sí, el CSV | [Hojas de cálculo](hojas-de-calculo.md) |
-| Imágenes | .jpg, .png, .webp, .heic… | Sí, anotar una foto | [Imágenes, vídeo, audio y ZIP](imagenes-video-zip.md) |
-| ZIP | .zip | Sí | [Imágenes, vídeo, audio y ZIP](imagenes-video-zip.md) |
-| Vídeo y audio | .mp4, .webm, .mov… | No, todavía | [Imágenes, vídeo, audio y ZIP](imagenes-video-zip.md) |
-| Lienzos | .excalidraw | Sí, todo el lienzo | [Lienzo, cuadernos y anotación](lienzo-y-cuadernos.md) |
-| Planos CAD, también georreferenciados | .dwg, .dxf | No, todavía | [Planos CAD](planos-cad.md) · [Planos georreferenciados](planos-georreferenciados.md) |
-| Modelos 3D y BIM | .ifc, .rvt, .rfa | No, todavía | [Modelos 3D y BIM](modelos-3d-bim.md) |
-| Modelos estructurales | .e2k, .s2k, .std… | No, todavía | [Modelos estructurales](modelos-estructurales.md) |
-| Croquis 3D | .obj | No, todavía | [Croquis 3D](croquis-3d.md) |
-| Cronogramas y presupuestos de obra | .mpp, .xer, .xml, .bc3 | No, todavía | [Cronogramas y presupuestos](cronogramas-y-presupuestos.md) |
-| Puntos de replanteo | .csv de puntos | No, todavía | [Replanteo y levantamiento](replanteo.md) |
+| Formato | Extensiones | En vídeo |
+|---|---|---|
+| [PDF](visor-pdf.md) | .pdf | Sí |
+| [Notas y texto](visor-office-y-libros.md) | .md, .txt, .srt… | Sí, la nota |
+| [Word y PowerPoint](visor-office-y-libros.md) | .docx, .pptx… | No |
+| [Libros y páginas web](visor-office-y-libros.md) | .epub, .html | No |
+| [Hojas de cálculo](hojas-de-calculo.md) | .csv, .xlsx, .ods… | Sí, el CSV |
+| [Imágenes](imagenes-video-zip.md) | .jpg, .png, .heic… | Sí |
+| [ZIP](imagenes-video-zip.md) | .zip | Sí |
+| [Vídeo y audio](imagenes-video-zip.md) | .mp4, .mov… | No |
+| [Lienzos](lienzo-y-cuadernos.md) | .excalidraw | Sí |
+| [Planos CAD](planos-cad.md) y [georreferenciados](planos-georreferenciados.md) | .dwg, .dxf | No |
+| [Modelos 3D y BIM](modelos-3d-bim.md) | .ifc, .rvt | No |
+| [Modelos estructurales](modelos-estructurales.md) | .e2k, .s2k… | No |
+| [Croquis 3D](croquis-3d.md) | .obj | No |
+| [Cronogramas y presupuestos](cronogramas-y-presupuestos.md) | .mpp, .xer, .bc3 | No |
+| [Puntos de replanteo](replanteo.md) | .csv | No |
 
 Todo lo de esta página funciona sin conexión. Los archivos y lo que anotas se quedan en tu teléfono y viajan solo a tus aparatos al sincronizar.
 
