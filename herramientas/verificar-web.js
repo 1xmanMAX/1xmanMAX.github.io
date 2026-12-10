@@ -103,7 +103,7 @@ function sinAncla(u) { return u.split('#')[0]; }
   console.log(`Desbordes y consola: ${pindesk.length} páginas × 2 anchos × 2 temas.`);
 
   // 3. Botón de tema: alterna, se recuerda y respeta el sistema
-  for (const ruta of ['/pindesk/', '/pindesk/docs/windows/tutorial-rapido.html']) {
+  for (const ruta of ['/pindesk-android.html', '/pindesk/docs/windows/tutorial-rapido.html']) {
     const c = await nav.newContext({ viewport: { width: 390, height: 800 }, colorScheme: 'light' });
     const pg = await c.newPage();
     await pg.goto(BASE + ruta, { waitUntil: 'networkidle' });
@@ -143,13 +143,13 @@ function sinAncla(u) { return u.split('#')[0]; }
   // 5. Capturas (deviceScaleFactor 2)
   if (CAPTURAS) {
     const fotos = [
-      ['web-portada-claro-1440.png', '/pindesk/', 1440, 'light', true],
-      ['web-portada-oscuro-1440.png', '/pindesk/', 1440, 'dark', true],
-      ['web-portada-claro-390.png', '/pindesk/', 390, 'light', true],
-      ['web-portada-oscuro-390.png', '/pindesk/', 390, 'dark', true],
-      ['web-sistema-solar.png', '/pindesk/', 1440, 'dark', '#sistema'],
-      ['web-plataformas.png', '/pindesk/', 1440, 'light', '#descargar'],
-      ['web-plataformas-oscuro-390.png', '/pindesk/', 390, 'dark', '#descargar'],
+      ['web-portada-claro-1440.png', '/pindesk-android.html', 1440, 'light', true],
+      ['web-portada-oscuro-1440.png', '/pindesk-android.html', 1440, 'dark', true],
+      ['web-portada-claro-390.png', '/pindesk-android.html', 390, 'light', true],
+      ['web-portada-oscuro-390.png', '/pindesk-android.html', 390, 'dark', true],
+      ['web-sistema-solar.png', '/pindesk-android.html', 1440, 'dark', '#sistema'],
+      ['web-plataformas.png', '/pindesk-android.html', 1440, 'light', '#descargar'],
+      ['web-plataformas-oscuro-390.png', '/pindesk-android.html', 390, 'dark', '#descargar'],
       ['web-manual-diagrama.png', '/pindesk/docs/windows/sincronizar.html', 1440, 'light', true],
       ['web-manual-diagrama-oscuro-390.png', '/pindesk/docs/windows/sincronizar.html', 390, 'dark', true],
       ['web-tutorial-rapido.png', '/pindesk/docs/windows/tutorial-rapido.html', 1440, 'dark', true],

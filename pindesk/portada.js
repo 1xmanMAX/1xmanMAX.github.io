@@ -2,6 +2,7 @@
 (function () {
   'use strict';
   var D = window.PINDESK;
+  var RAIZ = (document.body && document.body.dataset.raiz) || '';
   if (!D) return;
   // ?og: composición de 1200×630 para generar pindesk/og.png (herramientas/og.js).
   if (/[?&]og\b/.test(location.search)) document.documentElement.classList.add('modo-og');
@@ -109,7 +110,7 @@
         var externo = /play\.google|apps\.apple|microsoft\.com|docs\.google/.test(d.url);
         return '<a class="btn' + (d.principal ? ' btn-pri' : '') + '" href="' + esc(d.url) + '"' + (externo ? ' target="_blank" rel="noopener"' : ' rel="noopener"') + '>' + (d.principal ? flecha : '') + esc(d.texto) + '</a>';
       }).join('');
-      var base = 'docs/' + p.id + '/';
+      var base = RAIZ + 'docs/' + p.id + '/';
       return '<article class="plat' + (p.estado === 'disponible' ? ' destacada' : '') + '" id="plataforma-' + esc(p.id) + '">' +
         '<div class="plat-cab"><span class="plat-ico">' + svg(PLATAFORMAS[p.id] || ICONOS.generico, ' stroke-width="1.6"') + '</span><span class="chapa ' + esc(p.estado) + '">' + esc(p.estado_texto) + '</span></div>' +
         '<h3>' + esc(p.nombre) + '</h3>' + (p.subtitulo ? '<p class="sub">' + esc(p.subtitulo) + '</p>' : '') +
@@ -124,7 +125,7 @@
   var man = document.getElementById('lista-manual');
   if (man) {
     man.innerHTML = (D.plataformas || []).map(function (p) {
-      return '<li><a href="docs/' + esc(p.id) + '/">Manual de ' + esc(p.nombre) + (p.subtitulo && p.id === 'ios' ? ' (' + esc(p.subtitulo) + ')' : '') + ' <span>' + esc(p.estado_texto) + ' →</span></a></li>';
+      return '<li><a href="' + RAIZ + 'docs/' + esc(p.id) + '/">Manual de ' + esc(p.nombre) + (p.subtitulo && p.id === 'ios' ? ' (' + esc(p.subtitulo) + ')' : '') + ' <span>' + esc(p.estado_texto) + ' →</span></a></li>';
     }).join('');
   }
 })();

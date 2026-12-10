@@ -1116,7 +1116,7 @@ def generar():
              '/* Índice de búsqueda del manual. Generado por herramientas/generar-docs.py: no editar a mano. */\n'
              'window.PINDESK_BUSQUEDA = ' + json.dumps(indice_busqueda, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
-    sitemap_y_robots(['/pindesk/', '/pindesk/docs/'] + urls_sitemap)
+    sitemap_y_robots(['/pindesk-android.html', '/pindesk/docs/'] + urls_sitemap)
     print('Manual generado: %d páginas en %d plataformas. Avisos: %d' % (len(indice_busqueda), len(resumen_plats), len(AVISOS)))
 
 
