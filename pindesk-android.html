@@ -90,8 +90,8 @@ section.block{padding-block:72px;border-top:1px solid var(--rule)}
     <h1>PinDesk</h1>
     <p class="lead">Captura, anota y fija notas flotantes. Un cuaderno con lienzos, proyectos con planos, voz a texto y croquis 3D. Sin cuentas obligatorias y tus datos se quedan en tu equipo.</p>
     <div class="ctas">
-      <a class="btn btn-red" id="bajarYa" href="https://github.com/1xmanMAX/PINDESK-/releases/latest/download/PinDesk-Android.apk" rel="noopener" download data-umami-event="descarga" data-umami-event-plataforma="Android">Descargar para Android</a>
-      <a class="btn btn-play" href="https://play.google.com/apps/testing/com.mairumax.pindesk" rel="noopener" target="_blank" data-umami-event="google-play" data-umami-event-lugar="portada"><svg class="play-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 3.5v17l14.5-8.5z" fill="currentColor"/></svg><span><small>Beta en</small>Google Play</span></a>
+      <a class="btn btn-red" id="bajarYa" href="https://docs.google.com/forms/d/e/1FAIpQLScV5xaEKkghAeARZw1SuG2TuPGh3jhuaHnh40RUKfPrSs4CbQ/viewform?usp=header" rel="noopener" target="_blank" data-umami-event="beta-formulario" data-umami-event-lugar="portada">Únete a la beta</a>
+      <a class="btn btn-play" href="https://docs.google.com/forms/d/e/1FAIpQLScV5xaEKkghAeARZw1SuG2TuPGh3jhuaHnh40RUKfPrSs4CbQ/viewform?usp=header" rel="noopener" target="_blank" data-umami-event="google-play" data-umami-event-lugar="portada"><svg class="play-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 3.5v17l14.5-8.5z" fill="currentColor"/></svg><span><small>Únete a la beta en</small>Google Play</span></a>
       <a class="otros" href="#beta">Ser beta tester</a>
       <a class="otros" href="#descargar">Otros equipos</a>
     </div>
@@ -110,9 +110,9 @@ section.block{padding-block:72px;border-top:1px solid var(--rule)}
       <div>
         <p class="intro">Prueba PinDesk antes que nadie desde <b>Google Play</b>: las versiones nuevas te llegan solas, como cualquier app, y tus comentarios deciden qué mejoramos primero.</p>
         <ol class="steps">
-          <li><b>Abre el enlace de pruebas</b> desde tu teléfono Android, con la misma cuenta de Google que usas en Play Store.</li>
-          <li><b>Toca «Ser probador»</b> (o «Become a tester») para unirte al programa.</li>
-          <li><b>Descarga PinDesk de Google Play</b> con el botón que aparece; puede tardar unos minutos en salir la primera vez.</li>
+          <li><b>Rellena el formulario</b> con la cuenta de Google que usas en Play Store.</li>
+          <li><b>Te enviamos el enlace de pruebas</b> de Google Play a tu correo.</li>
+          <li><b>Ábrelo desde tu teléfono</b>, toca «Ser probador» y descarga PinDesk desde Google Play.</li>
         </ol>
       </div>
       <aside class="beta-card">
@@ -122,7 +122,7 @@ section.block{padding-block:72px;border-top:1px solid var(--rule)}
           <li>Android 10 o superior.</li>
           <li>Actualizaciones automáticas desde Play Store.</li>
         </ul>
-        <a class="btn btn-play" href="https://play.google.com/apps/testing/com.mairumax.pindesk" rel="noopener" target="_blank" data-umami-event="google-play" data-umami-event-lugar="beta"><svg class="play-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 3.5v17l14.5-8.5z" fill="currentColor"/></svg><span><small>Descargar en</small>Google Play</span></a>
+        <a class="btn btn-play" href="https://docs.google.com/forms/d/e/1FAIpQLScV5xaEKkghAeARZw1SuG2TuPGh3jhuaHnh40RUKfPrSs4CbQ/viewform?usp=header" rel="noopener" target="_blank" data-umami-event="google-play" data-umami-event-lugar="beta"><svg class="play-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 3.5v17l14.5-8.5z" fill="currentColor"/></svg><span><small>Únete a la beta en</small>Google Play</span></a>
       </aside>
     </div>
   </div>
@@ -135,17 +135,6 @@ section.block{padding-block:72px;border-top:1px solid var(--rule)}
   </div>
 </section>
 
-<section class="block">
-  <div class="wrap">
-    <h2>Instalar el APK directo (sin Play Store)</h2>
-    <ol class="steps">
-      <li><b>Descarga el APK</b> desde el teléfono con el botón de Android.</li>
-      <li><b>Ábrelo</b> desde las notificaciones o la carpeta Descargas.</li>
-      <li><b>Permite instalar</b> apps de este origen cuando Android lo pida, y toca Instalar.</li>
-    </ol>
-    <p class="note">PinDesk (antes PixPin Max) todavía está en desarrollo: algunas funciones pueden cambiar o fallar. Las versiones nuevas se instalan encima de la anterior sin perder tus datos.</p>
-  </div>
-</section>
 </main>
 
 <footer class="foot">
@@ -201,7 +190,9 @@ section.block{padding-block:72px;border-top:1px solid var(--rule)}
     rows[p.id] = { li, info, action };
   });
 
+  // Descargas directas en pausa (10-dic-2026): Android va por la beta de Google Play y Windows por Microsoft Store.
   const enable = (p, rel, asset) => {
+    return;
     const r = rows[p.id];
     const a = el('a', { class: 'btn btn-red', href: asset.browser_download_url, rel: 'noopener', download: '' }, `Descargar`);
     a.setAttribute('aria-label', `Descargar PinDesk para ${p.name}`);

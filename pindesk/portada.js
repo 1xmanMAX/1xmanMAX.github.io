@@ -106,7 +106,7 @@
           return '<span class="btn" role="link" aria-disabled="true">' + esc(d.texto) + ' <small>· Próximamente</small></span>';
         }
         var flecha = svg('<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>', ' width="18" height="18"');
-        var externo = /play\.google|apps\.apple|microsoft\.com/.test(d.url);
+        var externo = /play\.google|apps\.apple|microsoft\.com|docs\.google/.test(d.url);
         return '<a class="btn' + (d.principal ? ' btn-pri' : '') + '" href="' + esc(d.url) + '"' + (externo ? ' target="_blank" rel="noopener"' : ' rel="noopener"') + '>' + (d.principal ? flecha : '') + esc(d.texto) + '</a>';
       }).join('');
       var base = 'docs/' + p.id + '/';

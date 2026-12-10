@@ -14,14 +14,13 @@ window.PINDESK = /*DATOS:INICIO*/{
       "id": "windows",
       "nombre": "Windows",
       "subtitulo": "PC con Windows",
-      "estado": "disponible",
-      "estado_texto": "Disponible",
+      "estado": "proximamente",
+      "estado_texto": "Próximamente",
       "requisito": "Windows 10 (21H2 o posterior) y Windows 11, de 64 bits",
       "descargas": [
         {
           "texto": "Descargar",
-          "url": "https://github.com/1xmanMAX/PINDESK-/releases/latest/download/PinDesk-Windows-x64-Setup.exe",
-          "principal": true
+          "url": null
         },
         {
           "texto": "Microsoft Store",
@@ -38,13 +37,9 @@ window.PINDESK = /*DATOS:INICIO*/{
       "requisito": "Android 10 o posterior",
       "descargas": [
         {
-          "texto": "Descargar APK",
-          "url": "https://github.com/1xmanMAX/PINDESK-/releases/latest/download/PinDesk-Android.apk",
+          "texto": "Únete a la beta de Google Play",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScV5xaEKkghAeARZw1SuG2TuPGh3jhuaHnh40RUKfPrSs4CbQ/viewform?usp=header",
           "principal": true
-        },
-        {
-          "texto": "Google Play (prueba cerrada)",
-          "url": "https://play.google.com/apps/testing/com.mairumax.pindesk"
         }
       ]
     },
