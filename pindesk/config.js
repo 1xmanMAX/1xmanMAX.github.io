@@ -14,17 +14,14 @@ window.PINDESK = /*DATOS:INICIO*/{
       "id": "windows",
       "nombre": "Windows",
       "subtitulo": "PC con Windows",
-      "estado": "proximamente",
-      "estado_texto": "Próximamente",
+      "estado": "disponible",
+      "estado_texto": "Gratis",
       "requisito": "Windows 10 (21H2 o posterior) y Windows 11, de 64 bits",
       "descargas": [
         {
-          "texto": "Descargar",
-          "url": null
-        },
-        {
           "texto": "Microsoft Store",
-          "url": null
+          "url": "https://apps.microsoft.com/detail/9NKVP3K59V66",
+          "principal": true
         }
       ]
     },
@@ -33,7 +30,7 @@ window.PINDESK = /*DATOS:INICIO*/{
       "nombre": "Android",
       "subtitulo": "Teléfonos y tabletas",
       "estado": "beta",
-      "estado_texto": "Beta",
+      "estado_texto": "Beta · Gratis",
       "requisito": "Android 10 o posterior",
       "descargas": [
         {

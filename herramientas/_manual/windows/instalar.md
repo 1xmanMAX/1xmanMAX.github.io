@@ -59,7 +59,7 @@ Si junto a `pindesk.exe` hay un archivo `pindesk.toml`, PinDesk guarda todos sus
 
 ### ¿Y la Microsoft Store?
 
-Por ahora PinDesk para Windows se instala con este instalador. La versión de la Microsoft Store está preparada, pero todavía no está publicada.
+PinDesk ya está en la Microsoft Store, gratis: [PinDesk en la Microsoft Store](https://apps.microsoft.com/detail/9NKVP3K59V66). Desde allí se instala con un clic y la Store se encarga de las actualizaciones.
 
 ## Sin internet
 
