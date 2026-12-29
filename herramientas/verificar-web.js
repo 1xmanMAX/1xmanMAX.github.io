@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
 
 const BASE = (process.argv[2] || 'http://127.0.0.1:8765').replace(/\/$/, '');
 const CAPTURAS = process.argv[3] || '';
-const INICIO = ['/', '/pindesk/', '/pindesk/docs/', '/apps.html', '/pixpin.html', '/pindesk-android.html', '/pindesk-privacidad.html', '/pindesk-terminos.html', '/sitemap.xml', '/robots.txt'];
+const INICIO = ['/', '/pindesk/', '/pindesk/docs/', '/apps.html', '/pixpin.html', '/pindesk-android.html', '/pindesk-privacidad.html', '/pindesk-borrar-cuenta.html', '/pindesk-terminos.html', '/sitemap.xml', '/robots.txt'];
 const fallos = [];
 const falla = (m) => { fallos.push(m); console.log('FALLO: ' + m); };
 
